@@ -25,7 +25,7 @@ export default function SolucionesNfcPage() {
             <p className="text-sm font-semibold uppercase tracking-[.16em] text-[#d6b4f4]">Soluciones NFC</p>
             <h1 className="mt-4 max-w-[16ch] font-heading text-5xl font-semibold">Un toque para seguir en contacto.</h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-[#e0d2e7]">Acerca un celular compatible a una tarjeta o llavero NFC. Al tocar la notificación, tu cliente puede abrir tu perfil, consultar un catálogo o escribirte por WhatsApp.</p>
-            <div className="mt-7 flex flex-wrap items-center gap-5"><Button href="#formatos">Elegir un formato</Button><Link href="/nfc-demo" className="font-semibold underline underline-offset-4">Ver la tarjeta en 3D ↗</Link></div>
+            <div className="mt-7 flex flex-wrap items-center gap-5"><Button href="#formatos">Elegir un formato</Button><Link href="/nfc-demo" className="font-semibold underline underline-offset-4">Ver la tarjeta en 3D ↗</Link><Link href="/smart-objects" className="font-semibold underline underline-offset-4">Explorar Smart Objects</Link></div>
           </div>
           <Link href="/hotelcaribeplaza" data-funnel-event="case_open" className="group block overflow-hidden rounded-3xl bg-[#dfcdec] text-[#2d1e35]">
             <div className="relative grid aspect-[1.7] place-items-center bg-[radial-gradient(ellipse_at_top_left,#f6f0fb,#c7abd7)]">

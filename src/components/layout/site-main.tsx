@@ -5,6 +5,7 @@ import Link from "next/link";
 import { IntroLoader } from "./intro-loader";
 import type { ReactNode } from "react";
 
+import { isSmartObjectsPage } from "@/lib/smart-objects-paths";
 import { isCompanyPage } from "@/lib/company-pages";
 
 export function SiteMain({ children }: { children: ReactNode }) {
@@ -12,7 +13,7 @@ export function SiteMain({ children }: { children: ReactNode }) {
   const companyPage = isCompanyPage(path);
 
   return (
-    <main id="contenido-principal" tabIndex={-1} data-company-page={companyPage || undefined} className="flex-1 pt-[76px]">
+    <main id="contenido-principal" tabIndex={-1} data-company-page={companyPage || undefined} className={isSmartObjectsPage(path) ? "flex-1" : "flex-1 pt-[76px]"}>
       {companyPage && <IntroLoader key={path} />}
       {children}
       {companyPage && path !== "/" && (
