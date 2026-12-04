@@ -1,6 +1,7 @@
 import { apiError, apiOk } from "@/lib/api/response";
 import { getSmartObjectsCaptureConfig } from "@/lib/smart-objects-capture";
 import { parseSmartObjectsLead } from "@/lib/smart-objects-lead";
+import { saveSmartObjectsLeadToSheets } from "@/lib/smart-objects-sheets";
 
 export const runtime = "nodejs";
 
@@ -50,12 +51,20 @@ export async function POST(request: Request) {
   }
 
   try {
+    const storedLead = { ...lead, createdAt: new Date().toISOString(), status: "Nuevo" as const };
+    if (config.kind === "sheets") {
+      if (await saveSmartObjectsLeadToSheets(config, storedLead)) {
+        return apiOk({ id: lead.id }, { status: 201 });
+      }
+      return storageUnconfirmed();
+    }
+
     const response = await fetch(config.url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         secret: config.secret,
-        lead: { ...lead, createdAt: new Date().toISOString(), status: "Nuevo" },
+        lead: storedLead,
       }),
       cache: "no-store",
       signal: AbortSignal.timeout(15_000),
@@ -65,8 +74,12 @@ export async function POST(request: Request) {
       return apiOk({ id: lead.id }, { status: 201 });
     }
   } catch {
-    // A retry keeps the same ID in case Apps Script committed before the timeout.
+    // A retry keeps the same ID in case storage committed before the timeout.
   }
 
+  return storageUnconfirmed();
+}
+
+function storageUnconfirmed() {
   return apiError(502, "GOOGLE_SHEETS_NOT_CONFIRMED", "No pudimos confirmar el guardado. Puedes reintentar o continuar por WhatsApp.");
 }

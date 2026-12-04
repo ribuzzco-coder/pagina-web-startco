@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import * as crypto from "node:crypto";
 import vm from "node:vm";
 import ts from "typescript";
 
@@ -45,7 +46,7 @@ function request(body = lead, site = "same-origin") {
   });
 }
 
-function routeHandler(getSmartObjectsCaptureConfig, fetch) {
+function routeHandler(getSmartObjectsCaptureConfig, fetch, saveSmartObjectsLeadToSheets) {
   return loadTypescript("src/app/api/smart-objects/leads/route.ts", {
     Response,
     AbortSignal,
@@ -53,6 +54,7 @@ function routeHandler(getSmartObjectsCaptureConfig, fetch) {
     fetch,
     require(path) {
       if (path === "@/lib/smart-objects-lead") return leadParser;
+      if (path === "@/lib/smart-objects-sheets") return { saveSmartObjectsLeadToSheets };
       if (path === "@/lib/smart-objects-capture") return { getSmartObjectsCaptureConfig };
       if (path === "@/lib/api/response") return {
         apiOk: (data, init) => Response.json({ ok: true, data }, init),
@@ -85,7 +87,7 @@ test("reports missing setup, unconfirmed storage and a matching receipt accurate
   const missing = routeHandler(() => null);
   assert.equal((await missing(request())).status, 503);
 
-  const config = () => ({ url: endpoint, secret: "fictitious-test" });
+  const config = () => ({ kind: "script", url: endpoint, secret: "fictitious-test" });
   const unconfirmed = routeHandler(config, async () => Response.json({ ok: true, id: "different" }));
   assert.equal((await unconfirmed(request())).status, 502);
 
@@ -103,4 +105,66 @@ test("reports missing setup, unconfirmed storage and a matching receipt accurate
   const response = await confirmed(request());
   assert.equal(response.status, 201);
   assert.deepEqual(await response.json(), { ok: true, data: { id: lead.id } });
+});
+
+test("routes Sheets credentials to direct storage and requires confirmation", async () => {
+  const config = { kind: "sheets", spreadsheetId: "test-crm", email: "qa@example.com", privateKey: "test" };
+  const disabled = () => { throw new Error("Unexpected Apps Script call"); };
+  const unavailable = routeHandler(() => config, disabled, async () => false);
+  assert.equal((await unavailable(request())).status, 502);
+
+  const confirmed = routeHandler(() => config, disabled, async (actualConfig, storedLead) => {
+    assert.equal(actualConfig, config);
+    assert.equal(storedLead.id, lead.id);
+    assert.equal(storedLead.source, "cartagena");
+    assert.equal(storedLead.decisionMakerChannel, lead.decisionMakerChannel);
+    return true;
+  });
+  assert.equal((await confirmed(request())).status, 201);
+});
+
+test("Sheets stores literal strings and confirms a duplicate after an atomic batch conflict", async () => {
+  const config = { spreadsheetId: "test-crm", email: "qa@example.com", privateKey: "test" };
+  const storedLead = {
+    ...leadParser.parseSmartObjectsLead(lead),
+    notes: "=1+1",
+    createdAt: new Date().toISOString(),
+    status: "Nuevo",
+  };
+  let marker;
+  let batchCalls = 0;
+  const { saveSmartObjectsLeadToSheets } = loadTypescript("src/lib/smart-objects-sheets.ts", {
+    AbortSignal, Buffer, URLSearchParams,
+    require(path) {
+      if (path === "server-only") return {};
+      if (path === "node:crypto") return { ...crypto, sign: () => Buffer.from("test-signature") };
+      throw new Error(`Unexpected dependency: ${path}`);
+    },
+    async fetch(url, options) {
+      if (url === "https://oauth2.googleapis.com/token") {
+        return Response.json({ access_token: "test-token" });
+      }
+      assert.equal(options.headers.Authorization, "Bearer test-token");
+      if (url.includes("?")) {
+        return Response.json({ sheets: [{ properties: { sheetId: 42, title: "Leads web" } }] });
+      }
+      if (url.endsWith(":batchUpdate")) {
+        const [markerRequest, appendRequest] = JSON.parse(options.body).requests;
+        marker = markerRequest.createDeveloperMetadata.developerMetadata;
+        const { sheetId, rows } = appendRequest.appendCells;
+        assert.equal(marker.metadataValue, lead.id);
+        assert.equal(sheetId, 42);
+        assert.equal(rows[0].values.length, 22);
+        assert.deepEqual(rows[0].values[12].userEnteredValue, { stringValue: "=1+1" });
+        assert.deepEqual(rows[0].values[8].userEnteredValue, { stringValue: lead.whatsapp });
+        batchCalls += 1;
+        return Response.json({}, { status: batchCalls === 1 ? 200 : 400 });
+      }
+      assert.ok(url.endsWith(`/developerMetadata/${marker.metadataId}`));
+      return Response.json(marker);
+    },
+  });
+  assert.equal(await saveSmartObjectsLeadToSheets(config, storedLead), true);
+  assert.equal(await saveSmartObjectsLeadToSheets(config, storedLead), true);
+  assert.equal(batchCalls, 2);
 });
