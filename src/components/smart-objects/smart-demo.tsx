@@ -4,14 +4,13 @@ import { useId, useState } from "react";
 import { demos, type DemoArchetype, type DemoLocale } from "./demo-content";
 import styles from "./smart-demo.module.css";
 
-export function SmartDemo({ archetype }: { archetype: DemoArchetype }) {
-  return <DemoPreview key={archetype} archetype={archetype} />;
-}
-
-function DemoPreview({ archetype }: { archetype: DemoArchetype }) {
+export function SmartDemo({ archetype, activeIndex, onModuleChange }: {
+  archetype: DemoArchetype;
+  activeIndex: number;
+  onModuleChange: (index: number) => void;
+}) {
   const panelId = useId();
   const [locale, setLocale] = useState<DemoLocale>("es");
-  const [activeIndex, setActiveIndex] = useState(0);
   const demo = demos[archetype][locale];
   const activeModule = demo.modules[activeIndex];
   const spanish = locale === "es";
@@ -38,7 +37,7 @@ function DemoPreview({ archetype }: { archetype: DemoArchetype }) {
               type="button"
               aria-controls={panelId}
               aria-pressed={index === activeIndex}
-              onClick={() => setActiveIndex(index)}
+              onClick={() => onModuleChange(index)}
             >
               {module.label}
             </button>

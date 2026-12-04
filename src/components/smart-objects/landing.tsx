@@ -4,9 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { SITE_CONFIG } from "@/lib/site-config";
-import { archetypes, campaigns, sectors, type Archetype, type Campaign } from "./content";
+import { archetypes, campaignLink, campaigns, sectors, type Archetype, type Campaign } from "./content";
 import { LeadForm } from "./lead-form";
-import { SmartDemo } from "./smart-demo";
+import { CustomerJourney } from "./customer-journey";
 import styles from "./landing.module.css";
 
 const process = [
@@ -20,18 +20,24 @@ const process = [
 
 const customization = ["Forma y color", "Logotipo y relieve", "Dimensiones y ubicación", "Funcionalidad y módulos", "Identidad digital e idiomas", "Cantidad de piezas"];
 
-export function SmartObjectsLanding({ campaign, automaticAvailable }: { campaign: Campaign; automaticAvailable: boolean }) {
-  const [archetype, setArchetype] = useState<Archetype>("guest");
+export function SmartObjectsLanding({ campaign, automaticAvailable, initialArchetype }: { campaign: Campaign; automaticAvailable: boolean; initialArchetype?: Archetype }) {
+  const [archetype, setArchetype] = useState(initialArchetype ?? "guest");
   const [shareMessage, setShareMessage] = useState("");
   const isCartagena = campaign === "cartagena";
   const config = campaigns[campaign];
   const sector = sectors[archetype];
-  const shareUrl = new URL(`/${campaign}`, SITE_CONFIG.url).href;
+  const shareUrl = new URL(campaignLink(campaign, archetype), SITE_CONFIG.url).href;
+
+  function selectSector(next: Archetype) {
+    setArchetype(next);
+    setShareMessage("");
+    window.history.replaceState(null, "", campaignLink(campaign, next) + window.location.hash);
+  }
 
   async function share() {
     try {
       if (navigator.share) {
-        await navigator.share({ title: config.title, url: shareUrl });
+        await navigator.share({ title: `${sector.name}${isCartagena ? " Cartagena" : ""} | RiBuzz`, url: shareUrl });
       } else {
         await navigator.clipboard.writeText(shareUrl);
         setShareMessage("Enlace copiado.");
@@ -64,13 +70,13 @@ export function SmartObjectsLanding({ campaign, automaticAvailable }: { campaign
             <h1 id="smart-title">Tu negocio.<br /><em>A un toque<br className={styles.desktopBreak} /> de distancia.</em></h1>
             <p className={styles.intro}>{config.hero}</p>
             <div className={styles.actions}>
-              <a className={styles.primary} href="#soluciones">Descubre tu solución <span aria-hidden="true">↓</span></a>
+              <a className={styles.primary} href="#soluciones">Prueba la experiencia <span aria-hidden="true">↓</span></a>
               <button type="button" className={styles.secondary} onClick={share}>Compartir <span className={styles.arrow} aria-hidden="true" /></button>
             </div>
             <p className={styles.shareStatus} aria-live="polite">{shareMessage}</p>
           </div>
           <figure className={styles.heroVisual}>
-            <Image src="/images/smart-objects/hero.webp" alt="Pieza escultórica de inspiración arquitectónica en una recepción" fill sizes="(min-width: 950px) 54vw, 100vw" preload />
+            <Image src="/images/smart-objects/hero-experience.webp" alt="Tres conceptos de piezas NFC para un hotel, un restaurante y una tienda" fill sizes="(min-width: 950px) 54vw, 100vw" preload />
             <figcaption>Concepto de diseño · NFC + QR</figcaption>
           </figure>
         </section>
@@ -81,7 +87,7 @@ export function SmartObjectsLanding({ campaign, automaticAvailable }: { campaign
             <legend className={styles.srOnly}>Elige tu tipo de negocio</legend>
             {archetypes.map((option) => (
               <label key={option} className={styles.choice}>
-                <input type="radio" name="smart-archetype" value={option} checked={option === archetype} onChange={() => setArchetype(option)} />
+                <input type="radio" name="smart-archetype" value={option} checked={option === archetype} onChange={() => selectSector(option)} />
                 <span className={styles.choiceContent}>
                   <strong>{sectors[option].choice}</strong><small>{sectors[option].name}</small>
                 </span>
@@ -89,6 +95,20 @@ export function SmartObjectsLanding({ campaign, automaticAvailable }: { campaign
               </label>
             ))}
           </fieldset>
+        </section>
+
+        <section id="experiencia" className={styles.section} aria-labelledby="demo-title">
+          <div className={styles.sectionHead}>
+            <div>
+              <p className={styles.eyebrow}>Experiencia digital</p>
+              <h2 id="demo-title">Vive la experiencia como cliente.</h2>
+            </div>
+            <div>
+              <p>Simula el acceso y recorre la experiencia que abriría tu cliente. Cambia de negocio para probar otra escena.</p>
+              <a className={styles.textLink} href="#contacto">{sector.cta} <span className={styles.arrow} aria-hidden="true" /></a>
+            </div>
+          </div>
+          <CustomerJourney key={archetype} archetype={archetype} />
         </section>
 
         <section className={styles.section} aria-labelledby="object-title">
@@ -114,20 +134,6 @@ export function SmartObjectsLanding({ campaign, automaticAvailable }: { campaign
           </div>
           <p className={styles.fine}>Conceptos de diseño. Definimos la forma y la integración NFC con cada negocio.</p>
           <p className={styles.placement}>{sector.placement}</p>
-        </section>
-
-        <section id="experiencia" className={styles.section} aria-labelledby="demo-title">
-          <div className={styles.sectionHead}>
-            <div>
-              <p className={styles.eyebrow}>Experiencia digital</p>
-              <h2 id="demo-title">Pruébalo desde tu celular.</h2>
-            </div>
-            <div>
-              <p>Si llegaste desde una pieza NFC, ya probaste el primer paso. Explora lo que tus clientes podrían abrir con ese mismo toque.</p>
-              <a className={styles.textLink} href="#contacto">{sector.cta} <span className={styles.arrow} aria-hidden="true" /></a>
-            </div>
-          </div>
-          <SmartDemo key={archetype} archetype={archetype} />
         </section>
 
         <section className={styles.section} aria-labelledby="portfolio-title">

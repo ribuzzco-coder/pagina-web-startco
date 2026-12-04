@@ -1,0 +1,25 @@
+.journey { --journey-accent: #f5b585; min-width: 0; }
+.journey[data-sector="menu"] { --journey-accent: #e6bbf1; }
+.journey[data-sector="store"] { --journey-accent: #dce5a2; }
+.steps { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.steps li { padding: .35rem .8rem; border: 1px solid #55416a; border-radius: 999px; color: #d9cde4; }
+.steps [aria-current] { background: var(--journey-accent); color: #21132a; border-color: transparent; font-weight: 700; }
+.activation { display: grid; align-items: center; gap: 1.25rem; padding-bottom: .5rem; }
+.sceneImage { position: relative; margin: 0; overflow: hidden; aspect-ratio: 1.35; border-radius: 1rem; background: #30213e; }
+.sceneImage img { object-fit: cover; }
+.sceneImage figcaption { position: absolute; bottom: .65rem; left: .65rem; background: #160d23ee; border-radius: 999px; padding: .35rem .65rem; font-size: .72rem; }
+.scene h3 { font-size: clamp(1.35rem, 4vw, 2.2rem); line-height: 1.12; font-weight: 650; margin-bottom: .6rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .9rem .5rem; }
+.buttons button { min-height: 46px; border: 1px solid #806a96; border-radius: 999px; padding: .5rem .85rem; font: inherit; font-weight: 650; cursor: pointer; }
+.buttons button:hover { border-color: var(--journey-accent); }
+.buttons:not(:has([aria-pressed="true"])) button:first-child, .buttons [aria-pressed="true"] { background: var(--journey-accent); color: #21132a; border-color: transparent; }
+.caption, .status { font-size: .85rem; }
+.status:not(:empty) { margin-block: .6rem; color: var(--journey-accent); }
+.experience { margin-top: 1rem; }
+.experience > .buttons { margin-bottom: 1rem; }
+.outcome { margin-top: 1rem; border: 1px solid #55416a; border-radius: 1rem; padding: 1rem; background: #21152e; }
+.outcome h4 { font-weight: 700; color: var(--journey-accent); }
+.outcome p + h4, .outcome .caption { margin-top: .65rem; }
+@media (min-width: 850px) {
+  .activation:has(figure) { grid-template-columns: 1fr 1.05fr; gap: 2rem; }
+}

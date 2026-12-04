@@ -3,13 +3,13 @@ import { SITE_CONFIG } from "@/lib/site-config";
 
 export const campaigns = {
   cartagena: {
-    title: "Smart Objects Cartagena · NFC para hoteles, restaurantes y tiendas",
+    title: "Smart Objects Cartagena · Prueba la experiencia NFC",
     label: "Cartagena, Colombia",
     description: "Diseñamos objetos NFC y QR a medida para hoteles, restaurantes y tiendas de Cartagena. Explora una demo y descubre qué puede hacer una pieza para tu negocio.",
     hero: "Diseñamos piezas para hoteles, mesas y vitrinas de Cartagena. Un toque con el celular abre una experiencia digital con la identidad de tu negocio.",
   },
   "smart-objects": {
-    title: "Smart Objects · Diseño físico y experiencias NFC",
+    title: "Smart Objects · Tu marca a un toque",
     label: "Diseño a medida",
     description: "RiBuzz diseña objetos físicos personalizados que conectan tu marca con experiencias digitales mediante NFC y QR.",
     hero: "Diseñamos piezas físicas que llevan tu identidad al espacio y conectan a tus clientes con una experiencia digital al acercar el celular o escanear el QR.",
@@ -18,21 +18,39 @@ export const campaigns = {
 
 export type Campaign = keyof typeof campaigns;
 
-export function campaignMetadata(campaign: Campaign): Metadata {
-  const { title, description } = campaigns[campaign];
-  const url = `/${campaign}`;
+const sectorSlugs = { guest: "hotel", menu: "restaurante", store: "tienda" } as const;
+
+export function getSharedSector(sector: string | string[] | undefined): Archetype | undefined {
+  return archetypes.find((key) => sectorSlugs[key] === sector);
+}
+
+export function campaignLink(campaign: Campaign, archetype?: Archetype) {
+  return `/${campaign}${archetype ? `?sector=${sectorSlugs[archetype]}` : ""}`;
+}
+
+export function campaignMetadata(campaign: Campaign, archetype?: Archetype): Metadata {
+  const config = campaigns[campaign];
+  const title = archetype
+    ? `${sectors[archetype].name}${campaign === "cartagena" ? " Cartagena" : ""} · Prueba la experiencia`
+    : config.title;
+  const description = archetype ? sectors[archetype].value : config.description;
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: campaignLink(campaign) },
     openGraph: {
       title: `${title} | RiBuzz`,
       description,
-      url,
+      url: campaignLink(campaign, archetype),
       siteName: SITE_CONFIG.name,
       locale: "es_CO",
       type: "website",
-      images: [{ url: "/images/smart-objects/og.jpg", width: 1200, height: 630, alt: "Concepto escultórico RiBuzz Smart Objects" }],
+      images: [{
+        url: `/images/smart-objects/preview-${archetype ?? campaign}-v2.jpg`,
+        width: 1200,
+        height: 630,
+        alt: archetype ? `Escena conceptual de ${sectors[archetype].name}` : "Tres piezas escultóricas de RiBuzz Smart Objects",
+      }],
     },
   };
 }
