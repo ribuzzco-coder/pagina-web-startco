@@ -46,7 +46,7 @@ function request(body = lead, site = "same-origin") {
   });
 }
 
-function routeHandler(getSmartObjectsCaptureConfig, fetch, saveSmartObjectsLeadToSheets) {
+function routeHandler(getSmartObjectsCaptureConfig, fetch, saveSmartObjectsLeadToSheets, saveSmartObjectsLeadToSupabase = async () => "unavailable") {
   return loadTypescript("src/app/api/smart-objects/leads/route.ts", {
     Response,
     AbortSignal,
@@ -54,6 +54,7 @@ function routeHandler(getSmartObjectsCaptureConfig, fetch, saveSmartObjectsLeadT
     fetch,
     require(path) {
       if (path === "@/lib/smart-objects-lead") return leadParser;
+      if (path === "@/lib/smart-objects-supabase") return { saveSmartObjectsLeadToSupabase };
       if (path === "@/lib/smart-objects-sheets") return { saveSmartObjectsLeadToSheets };
       if (path === "@/lib/smart-objects-capture") return { getSmartObjectsCaptureConfig };
       if (path === "@/lib/api/response") return {
@@ -167,4 +168,16 @@ test("Sheets stores literal strings and confirms a duplicate after an atomic bat
   assert.equal(await saveSmartObjectsLeadToSheets(config, storedLead), true);
   assert.equal(await saveSmartObjectsLeadToSheets(config, storedLead), true);
   assert.equal(batchCalls, 2);
+});
+
+test("prefers Supabase and never falls back after an unconfirmed write", async () => {
+  const fallback = () => { throw new Error("Unexpected Sheets fallback"); };
+  const confirmed = routeHandler(fallback, undefined, undefined, async (payload) => {
+    assert.equal(payload.id, lead.id);
+    assert.equal(payload.source, lead.source);
+    return "saved";
+  });
+  assert.equal((await confirmed(request())).status, 201);
+  const unconfirmed = routeHandler(fallback, undefined, undefined, async () => "unconfirmed");
+  assert.equal((await unconfirmed(request())).status, 502);
 });

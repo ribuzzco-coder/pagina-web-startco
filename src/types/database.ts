@@ -168,6 +168,28 @@ export type Database = {
         };
         Relationships: [];
       };
+      smart_objects_leads: {
+        Row: {
+          id: string;
+          created_at: string;
+          source: string;
+          archetype: string;
+          establishment: string;
+          status: string;
+          details: Json;
+        };
+        Insert: {
+          id: string;
+          created_at?: string;
+          source: string;
+          archetype: string;
+          establishment: string;
+          status?: string;
+          details: Json;
+        };
+        Update: Partial<Database["public"]["Tables"]["smart_objects_leads"]["Insert"]>;
+        Relationships: [];
+      };
       nfc_requests: {
         Row: {
           add_on: string;

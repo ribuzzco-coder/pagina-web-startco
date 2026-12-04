@@ -9,7 +9,13 @@ Abre el archivo privado **RiBuzz Smart Objects | CRM comercial** en Google Sheet
 
 Para la jornada de Cartagena, filtra **Orden de visita** en Prospectos y sigue los números por sector. Guarda observaciones y próximas acciones en Visitas. Si hablas con un intermediario, basta el canal comercial público o autorizado y puedes registrar que no hay información del decisor. Conserva el acceso al CRM dentro del equipo comercial.
 
-## Activar el envío automático sin Apps Script
+## Activar el guardado automático en Supabase
+
+Aplica la migración `smart_objects_leads` al proyecto que usa RiBuzz en producción. La aplicación reutiliza `NEXT_PUBLIC_SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` desde el servidor. No hace falta una variable adicional. La tabla acepta inserciones desde la API de servidor, bloquea el acceso directo de visitantes y usa el ID del lead para evitar duplicados al reintentar.
+
+Tras aplicar la migración y desplegar, verifica un envío desde cada landing en la tabla `public.smart_objects_leads`. Supabase es el destino principal cuando la tabla está activa. El CRM de Google Sheets sigue disponible para registrar visitas manualmente. Los nuevos leads guardados en Supabase no se copian automáticamente a la hoja.
+
+## Conexión alternativa directa a Google Sheets
 
 1. En Google Cloud, habilita **Google Sheets API** y usa una cuenta de servicio que pueda acceder al CRM. Comparte únicamente el archivo del CRM con el correo de la cuenta de servicio como **Editor**.
 2. Configura estas variables privadas en el servidor de Next.js. En local puedes usar `.env.local` y reiniciar la aplicación.

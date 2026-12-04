@@ -3,6 +3,8 @@ import { getSmartObjectsCaptureConfig } from "@/lib/smart-objects-capture";
 import { parseSmartObjectsLead } from "@/lib/smart-objects-lead";
 import { saveSmartObjectsLeadToSheets } from "@/lib/smart-objects-sheets";
 
+import { saveSmartObjectsLeadToSupabase } from "@/lib/smart-objects-supabase";
+
 export const runtime = "nodejs";
 
 const maximumBodyBytes = 16_384;
@@ -43,6 +45,14 @@ export async function POST(request: Request) {
   const lead = parseSmartObjectsLead(fields);
   if (!lead) {
     return apiError(400, "INVALID_PAYLOAD", "Revisa los campos obligatorios y el formato de contacto.");
+  }
+
+  try {
+    const result = await saveSmartObjectsLeadToSupabase(lead);
+    if (result === "saved") return apiOk({ id: lead.id }, { status: 201 });
+    if (result === "unconfirmed") return storageUnconfirmed();
+  } catch {
+    return storageUnconfirmed();
   }
 
   const config = getSmartObjectsCaptureConfig();
