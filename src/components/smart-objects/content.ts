@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { smartObjectsCampaignPaths } from "@/lib/smart-objects-paths";
 
 export const campaigns = {
   cartagena: {
@@ -25,7 +26,7 @@ export function getSharedSector(sector: string | string[] | undefined): Archetyp
 }
 
 export function campaignLink(campaign: Campaign, archetype?: Archetype) {
-  return `/${campaign}${archetype ? `?sector=${sectorSlugs[archetype]}` : ""}`;
+  return `${smartObjectsCampaignPaths[campaign]}${archetype ? `?sector=${sectorSlugs[archetype]}` : ""}`;
 }
 
 export function campaignMetadata(campaign: Campaign, archetype?: Archetype): Metadata {

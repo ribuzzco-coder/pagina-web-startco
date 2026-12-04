@@ -181,7 +181,7 @@ export function SmartObjectsLanding({ campaign, automaticAvailable, initialArche
       </div>
       <footer className={styles.footer}>
         <Link href="/">RiBuzz</Link>
-        <Link href={isCartagena ? "/smart-objects" : "/cartagena"}>{isCartagena ? "Smart Objects" : "Campaña Cartagena"}</Link>
+        <Link href={campaignLink(isCartagena ? "smart-objects" : "cartagena")}>{isCartagena ? "Smart Objects" : "Campaña Cartagena"}</Link>
         <Link href="/politica-de-privacidad">Privacidad</Link>
       </footer>
     </div>
