@@ -9,7 +9,7 @@ import styles from "./journey.module.css";
 const journeys = {
   guest: { destination: "Guía del hotel", start: 0 },
   menu: { destination: "Carta digital", start: 1 },
-  store: { destination: "Catálogo de la tienda", start: 1 },
+  store: { destination: "Catálogo de la tienda", start: 0 },
 } as const;
 
 export function CustomerJourney({ archetype }: { archetype: Archetype }) {

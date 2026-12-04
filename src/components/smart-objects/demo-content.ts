@@ -29,7 +29,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           entries: [
             { title: "Entrada y salida", description: "Check-in desde las 3:00 p. m. · Salida hasta las 12:00 p. m." },
             { title: "Red Wi-Fi", description: "Selecciona la red de huéspedes y solicita la clave en recepción." },
-            { title: "Recepción", description: "Este módulo puede abrir el canal de recepción del hotel." },
+            { title: "Recepción", description: "Encuéntranos en el patio de entrada, todos los días." },
           ],
         },
         {
@@ -38,7 +38,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           intro: "Da visibilidad a los servicios que el huésped puede descubrir después de llegar.",
           entries: [
             { title: "Desayuno en el patio", description: "Todos los días de 7:00 a 10:30 a. m." },
-            { title: "Servicio a la habitación", description: "Un espacio para mostrar la carta y el canal de pedidos del hotel." },
+            { title: "Servicio a la habitación", description: "Consulta la carta de la habitación de 12:00 a 9:00 p. m." },
             { title: "Recorre el barrio", description: "Selección del equipo de recepción de cafés, galerías y paseos cercanos." },
           ],
         },
@@ -47,8 +47,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Vuelve a Casa Brisa",
           intro: "Una ruta clara desde el recuerdo de una buena estadía hasta la siguiente reserva.",
           entries: [
-            { title: "Consulta disponibilidad", description: "Aquí se puede conectar el motor de reservas o el canal directo del hotel." },
-            { title: "Comparte tu experiencia", description: "Este espacio puede enlazar al perfil de reseñas del alojamiento." },
+            { title: "Consulta disponibilidad", description: "Pregunta en recepción por fechas y tipos de habitación." },
+            { title: "Comparte tu experiencia", description: "Cuéntanos qué disfrutaste y cómo podemos mejorar." },
           ],
         },
       ],
@@ -65,7 +65,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           entries: [
             { title: "Arrival and departure", description: "Check in from 3:00 p.m. · Check out by noon." },
             { title: "Wi-Fi", description: "Select the guest network and ask the front desk for the password." },
-            { title: "Front desk", description: "This module can open the hotel’s front desk contact channel." },
+            { title: "Front desk", description: "Find us in the entrance courtyard every day." },
           ],
         },
         {
@@ -74,7 +74,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           intro: "Discover more of what the hotel has to offer after check-in.",
           entries: [
             { title: "Breakfast in the courtyard", description: "Every day from 7:00 to 10:30 a.m." },
-            { title: "Room service", description: "See where the hotel’s menu and ordering channel can live." },
+            { title: "Room service", description: "The in-room menu is available from noon to 9:00 p.m." },
             { title: "Explore the neighborhood", description: "Front desk picks for nearby cafés, galleries, and walks." },
           ],
         },
@@ -83,8 +83,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Come back to Casa Brisa",
           intro: "Give guests a direct path from a memorable stay to their next visit.",
           entries: [
-            { title: "Check availability", description: "Connect the hotel’s booking engine or direct reservations channel here." },
-            { title: "Share your experience", description: "This space can link to the property’s review page." },
+            { title: "Check availability", description: "Ask at the front desk about dates and room types." },
+            { title: "Share your experience", description: "Tell us what you enjoyed and what we could improve." },
           ],
         },
       ],
@@ -128,8 +128,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Planea la próxima visita",
           intro: "La experiencia de mesa también puede conectar con reservas y eventos.",
           entries: [
-            { title: "Reserva de mesa", description: "Este módulo puede llevar al canal de reservas del restaurante." },
-            { title: "Eventos privados", description: "Presenta el espacio, la capacidad y un canal para consultar." },
+            { title: "Reserva de mesa", description: "Servicio de almuerzo y cena. Pregunta por mesas en la terraza." },
+            { title: "Eventos privados", description: "Celebra en nuestra terraza con un menú para compartir." },
           ],
         },
       ],
@@ -171,8 +171,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Plan your next visit",
           intro: "Connect the table experience to reservations and events.",
           entries: [
-            { title: "Book a table", description: "This module can open the restaurant’s reservations channel." },
-            { title: "Private events", description: "Show the space, capacity, and where to enquire." },
+            { title: "Book a table", description: "Join us for lunch or dinner. Ask about a table on the terrace." },
+            { title: "Private events", description: "Celebrate on our terrace with a menu made for sharing." },
           ],
         },
       ],
@@ -189,7 +189,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Lo que encontraste en tienda",
           intro: "Productos de muestra · Explora detalles y variantes.",
           entries: [
-            { title: "Bolso Marea", description: "Bolso tejido de asa corta. Tonos arena y coral.", detail: "$165.000" },
+            { title: "Bolso Marea", description: "Bolso de cuero de asa corta. Tono avellana.", detail: "$165.000" },
             { title: "Aretes Orilla", description: "Par de acabado dorado con forma orgánica.", detail: "$89.000" },
           ],
         },
@@ -207,8 +207,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Vuelve a comprar desde casa",
           intro: "El cliente puede retomar la conversación después del viaje.",
           entries: [
-            { title: "Asesoría por WhatsApp", description: "Conecta el canal comercial para consultar disponibilidad o variantes." },
-            { title: "Compra en línea", description: "Enlaza el e-commerce y muestra las condiciones de envío disponibles." },
+            { title: "Asesoría por WhatsApp", description: "Consulta colores disponibles y tiempos de entrega." },
+            { title: "Compra en línea", description: "Envíos nacionales. Consulta el costo según tu ciudad." },
           ],
         },
       ],
@@ -223,7 +223,7 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Find what you saw in store",
           intro: "Sample products · Explore details and options.",
           entries: [
-            { title: "Marea bag", description: "Short-handle woven bag. Sand and coral colors.", detail: "$165,000" },
+            { title: "Marea bag", description: "Short-handle leather bag in hazelnut.", detail: "$165,000" },
             { title: "Orilla earrings", description: "Organic-shaped pair with a gold-tone finish.", detail: "$89,000" },
           ],
         },
@@ -241,8 +241,8 @@ export const demos: Record<DemoArchetype, Record<DemoLocale, Demo>> = {
           heading: "Shop again from home",
           intro: "Give customers a way to reconnect after their trip.",
           entries: [
-            { title: "WhatsApp assistance", description: "Connect your business channel for availability and product questions." },
-            { title: "Shop online", description: "Link to your shop and share the available shipping options." },
+            { title: "WhatsApp assistance", description: "Ask about available colors and delivery times." },
+            { title: "Shop online", description: "Domestic shipping available. Ask about rates for your city." },
           ],
         },
       ],
