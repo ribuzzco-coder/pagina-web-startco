@@ -1,25 +1,28 @@
 .journey { --journey-accent: #f5b585; min-width: 0; }
 .journey[data-sector="menu"] { --journey-accent: #e6bbf1; }
 .journey[data-sector="store"] { --journey-accent: #dce5a2; }
-.steps { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
-.steps li { padding: .35rem .8rem; border: 1px solid #55416a; border-radius: 999px; color: #d9cde4; }
-.steps [aria-current] { background: var(--journey-accent); color: #21132a; border-color: transparent; font-weight: 700; }
-.activation { display: grid; align-items: center; gap: 1.25rem; padding-bottom: .5rem; }
-.sceneImage { position: relative; margin: 0; overflow: hidden; aspect-ratio: 1.35; border-radius: 1rem; background: #30213e; }
-.sceneImage img { object-fit: cover; }
-.sceneImage figcaption { position: absolute; bottom: .65rem; left: .65rem; background: #160d23ee; border-radius: 999px; padding: .35rem .65rem; font-size: .72rem; }
-.scene h3 { font-size: clamp(1.35rem, 4vw, 2.2rem); line-height: 1.12; font-weight: 650; margin-bottom: .6rem; }
-.buttons { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .9rem .5rem; }
-.buttons button { min-height: 46px; border: 1px solid #806a96; border-radius: 999px; padding: .5rem .85rem; font: inherit; font-weight: 650; cursor: pointer; }
-.buttons button:hover { border-color: var(--journey-accent); }
-.buttons:not(:has([aria-pressed="true"])) button:first-child, .buttons [aria-pressed="true"] { background: var(--journey-accent); color: #21132a; border-color: transparent; }
-.caption, .status { font-size: .85rem; }
-.status:not(:empty) { margin-block: .6rem; color: var(--journey-accent); }
-.experience { margin-top: 1rem; }
-.experience > .buttons { margin-bottom: 1rem; }
-.outcome { margin-top: 1rem; border: 1px solid #55416a; border-radius: 1rem; padding: 1rem; background: #21152e; }
-.outcome h4 { font-weight: 700; color: var(--journey-accent); }
-.outcome p + h4, .outcome .caption { margin-top: .65rem; }
-@media (min-width: 850px) {
-  .activation:has(figure) { grid-template-columns: 1fr 1.05fr; gap: 2rem; }
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .38rem; margin-bottom: .65rem; }
+.flow li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .25rem; min-height: 72px; padding: .4rem .25rem; border: 1px solid #55416a; border-radius: .65rem; color: #e5dcec; text-align: center; font-size: clamp(.71rem, 2vw, .95rem); line-height: 1.2; }
+.flow li svg { width: 20px; height: 20px; }
+.flow li[aria-current] { color: #21132a; border-color: transparent; background: var(--journey-accent); font-weight: 700; }
+.simulator { border: 1px solid #55416a; border-radius: 1rem; background: linear-gradient(135deg, #1b112a, #281b3b); overflow: hidden; }
+.stage { min-height: 126px; display: flex; align-items: center; justify-content: center; gap: .8rem; color: var(--journey-accent); }
+.piece, .phone { display: grid; place-items: center; }
+.piece { width: 68px; height: 52px; border-radius: 21px 21px 9px 9px; background: var(--journey-accent); color: #281730; }
+.phone { width: 54px; height: 86px; border: 2px solid currentColor; border-radius: 12px; background: #160e23; transform: rotate(9deg); transition: transform 250ms ease; }
+.stage[data-active="true"] .phone { transform: translateX(-9px); }
+.signal { opacity: .65; }
+.stage[data-active="true"] .signal { opacity: 1; }
+.controls { display: flex; justify-content: center; flex-wrap: wrap; gap: .45rem; padding: 0 .65rem .85rem; }
+.primary, .secondary, .notification { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 44px; border: 1px solid #806a96; border-radius: .7rem; padding: .45rem .65rem; font: inherit; font-size: .89rem; cursor: pointer; }
+.primary, .notification { background: var(--journey-accent); border-color: transparent; color: #21132a; font-weight: 700; }
+.controls button svg { flex: 0 0 19px; width: 19px; height: 19px; }
+.notification { justify-content: space-between; width: min(100%, 20rem); text-align: left; }
+.notification span { flex: 1; display: grid; }
+.notification small { font-weight: 500; }
+.preview > button { margin-top: .7rem; }
+@media (min-width: 750px) {
+  .stage { min-height: 155px; gap: 1.35rem; }
+  .flow li { flex-direction: row; min-height: 54px; gap: .55rem; }
 }
+@media (prefers-reduced-motion: reduce) { .phone { transition: none; } }

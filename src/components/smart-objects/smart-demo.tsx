@@ -26,8 +26,7 @@ export function SmartDemo({ archetype, activeIndex, onModuleChange }: {
           </div>
         </div>
         <p className={styles.brand}>{demo.brand}</p>
-        <p className={styles.tagline}>{demo.tagline}</p>
-        <p className={styles.disclosure}>{spanish ? "Demostración interactiva · Marca y datos ficticios" : "Interactive demo · Fictional brand and sample data"}</p>
+        <p className={styles.disclosure}>{spanish ? "Datos de muestra" : "Sample data"}</p>
       </header>
       <div className={styles.interface}>
         <div className={styles.modules} role="group" aria-label={spanish ? "Módulos de la demostración" : "Demo modules"}>
@@ -45,7 +44,6 @@ export function SmartDemo({ archetype, activeIndex, onModuleChange }: {
         </div>
         <div id={panelId} className={styles.panel} aria-live="polite" aria-atomic="true">
           <h3>{activeModule.heading}</h3>
-          <p className={styles.intro}>{activeModule.intro}</p>
           <ul className={styles.entries}>
             {activeModule.entries.map(({ title, description, detail }) => (
               <li key={title}>

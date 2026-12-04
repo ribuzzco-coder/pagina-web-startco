@@ -145,7 +145,7 @@ export function LeadForm({ source, archetype, interests, automaticAvailable }: L
     <section id="contacto" className={styles.section} aria-labelledby="smart-objects-contact-heading">
       <div className={styles.intro}>
         <h2 id="smart-objects-contact-heading">Diseñemos una experiencia para tu negocio.</h2>
-        <p>Cuéntanos dónde iría la pieza y qué te gustaría que tus clientes pudieran hacer al tocarla.</p>
+        <p>Cuéntanos qué debería abrir tu pieza.</p>
       </div>
 
       <form ref={formRef} method="post" onSubmit={submit} className={styles.form} aria-busy={submission.status === "loading"}>
@@ -197,7 +197,7 @@ export function LeadForm({ source, archetype, interests, automaticAvailable }: L
             <textarea name="notes" rows={3} maxLength={LEAD_BOUNDS.notes} />
           </label>
           <fieldset className={styles.group}>
-            <legend>¿Eres la persona encargada de tomar decisiones sobre este tipo de soluciones?</legend>
+            <legend>¿Tomas la decisión de compra?</legend>
             <div className={styles.options}>
               <label className={styles.option}>
                 <input type="radio" name="decision" value="yes" checked={decision === "yes"} onChange={() => setDecision("yes")} required />
@@ -211,7 +211,7 @@ export function LeadForm({ source, archetype, interests, automaticAvailable }: L
           </fieldset>
           {decision === "no" && (
             <div className={styles.decisionDetails}>
-              <p>Si conoces a la persona encargada, puedes compartir un canal comercial público o autorizado.</p>
+              <p>Comparte solo un canal público o autorizado.</p>
               {!noDetails && (
                 <div className={styles.grid}>
                   <label className={styles.field}>
@@ -248,7 +248,7 @@ export function LeadForm({ source, archetype, interests, automaticAvailable }: L
         </fieldset>
 
         {!automaticAvailable && (
-          <p className={styles.notice}>El envío automático no está disponible. Puedes continuar la conversación por WhatsApp.</p>
+          <p className={styles.notice}>Por ahora recibimos solicitudes por WhatsApp.</p>
         )}
         <div className={styles.actions}>
           {automaticAvailable && (
