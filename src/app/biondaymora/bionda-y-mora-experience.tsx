@@ -17,7 +17,19 @@ type LeadForm = {
 type Prize = { id: string; label: string; validationCode: string; shopifyCode?: string; redemptionUrl?: string };
 const EMPTY_FORM: LeadForm = { name: "", email: "", phone: "", birthday: "", shoeSize: "", purchaseStatus: "interested", productInterest: "", consent: false, whatsappConsent: false };
 const SYMBOLS: Record<string, string> = { scarf: "PAÑOLETA", accessory: "ACCESORIO", "voucher-50000": "$50.000" };
-const PRIZE_LABELS = ["Pañoleta de regalo", "Accesorio de regalo", "Bono de $50.000 para tu siguiente compra"];
+const PRIZES = [
+  { id: "scarf", name: "Pañoleta", detail: "Un detalle para llevar contigo" },
+  { id: "accessory", name: "Accesorio", detail: "Un acento para tu estilo" },
+  { id: "voucher-50000", name: "$50.000", detail: "Para tu próxima compra" },
+] as const;
+
+function PrizeIcon({ kind, className = "" }: { kind: string; className?: string }) {
+  return <svg className={className} viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    {kind === "scarf" ? <><path d="M13 8c4 3 18 3 22 0l-5 15 4 17-10-6-10 6 4-17-5-15Z"/><path d="M18 23c4 3 8 3 12 0M19 13l5 4 5-4"/></>
+      : kind === "accessory" ? <><path d="M11 8c1 12 5 20 13 23 8-3 12-11 13-23"/><path d="M24 31c-5 0-8 3-8 6 0 3 3 5 8 5s8-2 8-5c0-3-3-6-8-6Z"/><path d="M24 34v5"/></>
+      : <><path d="M8 13h32v8c-3 0-5 2-5 3s2 3 5 3v8H8v-8c3 0 5-2 5-3s-2-3-5-3v-8Z"/><path d="M24 13v22" strokeDasharray="2 3"/><path d="M17 19v10M31 19v10"/></>}
+  </svg>;
+}
 
 function normalizePhone(value: string) {
   const digits = value.replace(/\D/g, "");
@@ -74,7 +86,8 @@ function ScratchTile({ symbol, index, onReveal, revealed }: { symbol: string; in
 
   return <div className={`${styles.scratchTile} ${revealed ? styles.scratchTileRevealed : ""}`}>
     <span className={styles.scratchNumber}>0{index + 1}</span>
-    <strong>{symbol}</strong>
+    <PrizeIcon kind={symbol} className={styles.tileIcon} />
+    <strong>{SYMBOLS[symbol]}</strong>
     {!revealed && <canvas ref={canvasRef} className={styles.scratchCanvas} aria-hidden="true" onPointerDown={event => { drawing.current = true; event.currentTarget.setPointerCapture(event.pointerId); scratch(event); }} onPointerMove={scratch} onPointerUp={() => { drawing.current = false; }} />}
     {!revealed && <button type="button" className={styles.scratchAccessible} onClick={onReveal} aria-label={`Revelar casilla ${index + 1}`}>Revelar casilla {index + 1}</button>}
   </div>;
@@ -135,7 +148,7 @@ export function BiondaYMoraExperience() {
   }
 
   const firstName = form.name.trim().split(/\s+/)[0] || "tú";
-  const symbols = prize ? [SYMBOLS[prize.id], prize.id === "scarf" ? "ACCESORIO" : "PAÑOLETA", SYMBOLS[prize.id]] : [];
+  const symbols = prize ? [prize.id, prize.id === "scarf" ? "accessory" : "scarf", prize.id] : [];
   const complete = revealed.length === 3;
 
   useEffect(() => {
@@ -150,7 +163,7 @@ export function BiondaYMoraExperience() {
     {step === "form" ? <section className={styles.formStage}>
       <div className={styles.photoPanel}><Image src="/images/biondaymora/site/hero-2026-mobile.jpg" alt="Botas y accesorios Bionda y Mora" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.photo} /><div className={styles.photoShade} /><div className={styles.photoCopy}><p className={styles.eyebrowLight}>Experiencia de feria</p><h1>Raspa y gana <span>algo para ti.</span></h1><p>Regístrate, revela tres casillas y encuentra el par ganador. Tu premio estará listo para redimir por WhatsApp con la marca.</p><a href="#bionda-form" className={styles.heroAction}>Quiero participar ↓</a></div></div>
       <div className={styles.formPanel} id="bionda-form"><div className={styles.formCard}><span className={styles.formNumber}>01</span><p className={styles.eyebrow}>Tu entrada al juego</p><h2>Queremos conocerte</h2><p className={styles.formIntro}>Una participación por celular. Descubre tu premio en menos de un minuto.</p>
-        <div className={styles.incentiveStrip}><span>Premios posibles</span><p>{PRIZE_LABELS.join(" · ")}</p><small>Redime tu premio por WhatsApp hasta el 31 de enero de 2027.</small></div>
+        <div className={styles.prizeShowcase}><div className={styles.prizeShowcaseHeading}><span>Hay un regalo para ti</span><span aria-hidden="true">✳</span></div><div className={styles.prizeCards}>{PRIZES.map(item => <div className={styles.prizeCard} key={item.id}><PrizeIcon kind={item.id} className={styles.prizeIcon} /><strong>{item.name}</strong><small>{item.detail}</small></div>)}</div><p>Descúbrelo al raspar. Redime hasta el 31 de enero de 2027.</p></div>
         <form className={styles.form} onSubmit={submit} noValidate>
           <label className={styles.field}><span>Nombre</span><input autoComplete="name" value={form.name} onChange={e => update("name", e.target.value)} placeholder="¿Cómo te llamas?" aria-invalid={!!errors.name} />{errors.name && <small>{errors.name}</small>}</label>
           <label className={styles.field}><span>WhatsApp / celular</span><input type="tel" inputMode="tel" autoComplete="tel" value={form.phone} onChange={e => update("phone", e.target.value)} placeholder="+57 300 000 0000" aria-invalid={!!errors.phone} />{errors.phone && <small>{errors.phone}</small>}</label>
@@ -169,13 +182,13 @@ export function BiondaYMoraExperience() {
       </div></div>
     </section> : <section className={styles.scratchStage}>
       <div className={styles.scratchIntro}><p className={styles.eyebrow}>Tu momento de suerte</p><h1>Hola, {firstName}. <span>Descubre tu par.</span></h1><p>Desliza el dedo sobre cada casilla. Dos símbolos iguales revelan tu premio.</p><div className={styles.scratchLegend}><span>01. Raspa tres casillas</span><span>02. Encuentra el par</span><span>03. Redime tu premio</span></div></div>
-      <div className={styles.scratchArea}><div className={styles.scratchBoard}><p>BIONDA &amp; MORA <span>RASPA Y GANA</span></p><div className={styles.scratchGrid}>{symbols.map((symbol, index) => <ScratchTile key={index} symbol={symbol} index={index} revealed={revealed.includes(index)} onReveal={() => reveal(index)} />)}</div><small>{complete ? "¡Encontraste el par!" : `${revealed.length} de 3 casillas reveladas · Desliza o toca «Revelar casilla»`}</small></div>
+      <div className={styles.scratchArea}><div className={styles.scratchBoard}><p>BIONDA &amp; MORA <span>RASPA Y GANA</span></p><div className={styles.scratchProgress} role="progressbar" aria-label="Casillas reveladas" aria-valuenow={revealed.length} aria-valuemin={0} aria-valuemax={3}><span style={{ width: `${revealed.length / 3 * 100}%` }} /></div><div className={styles.scratchGrid}>{symbols.map((symbol, index) => <ScratchTile key={index} symbol={symbol} index={index} revealed={revealed.includes(index)} onReveal={() => reveal(index)} />)}</div><small>{complete ? "¡Encontraste el par!" : `${revealed.length} de 3 casillas reveladas · Desliza o toca «Revelar casilla»`}</small></div>
         {complete && prize && <div className={styles.resultCard} ref={resultRef} aria-live="polite">
           <p className={styles.resultKicker}>Tu par ganador</p>
-          <h2>{prize.label}</h2>
-          <p>Redime tu premio desde hoy hasta el 31 de enero de 2027. Escríbenos por WhatsApp con tu código para coordinarlo.</p>
+          <PrizeIcon kind={prize.id} className={styles.resultIcon} /><h2>{prize.label}</h2>
+          <p>Redime tu premio hasta el 31 de enero de 2027. Escríbenos por WhatsApp; verificaremos tu premio con el celular que registraste.</p>
           <strong>{prize.validationCode}</strong>
-          <a className={styles.redemptionAction} href={`https://wa.me/573153827248?text=${encodeURIComponent(`Hola, gané ${prize.label} en el raspa y gana de Bionda y Mora. Mi código es ${prize.validationCode}. Quiero redimir mi premio antes del 31 de enero de 2027.`)}`} target="_blank" rel="noopener noreferrer">Enviar mensaje para redimir →</a>
+          <a className={styles.redemptionAction} href={`https://wa.me/573153827248?text=${encodeURIComponent(`Hola, soy ${form.name.trim() || firstName}. Gané ${prize.label} en el raspa y gana de Bionda y Mora. El código del premio es ${prize.validationCode}. Quiero redimirlo antes del 31 de enero de 2027.`)}`} target="_blank" rel="noopener noreferrer">Enviar mensaje para redimir →</a>
         </div>}
       </div>
     </section>}

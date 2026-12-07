@@ -110,14 +110,14 @@ export async function POST(request: Request) {
           .update(`bionda-gift-v2:${parsed.data.phone.replace(/\D/g, "")}`).digest("hex")
       : null;
     const biondaPrizes = [
-      { id: "scarf", label: "Pañoleta de regalo" },
-      { id: "accessory", label: "Accesorio de regalo" },
-      { id: "voucher-50000", label: "Bono de $50.000 para tu siguiente compra" },
+      { id: "scarf", label: "Pañoleta de regalo", validationCode: "BYM-PANOLETA-2027" },
+      { id: "accessory", label: "Accesorio de regalo", validationCode: "BYM-ACCESORIO-2027" },
+      { id: "voucher-50000", label: "Bono de $50.000 para tu siguiente compra", validationCode: "BYM-BONO50-2027" },
     ] as const;
     const biondaPrize = biondaAssignment ? biondaPrizes[parseInt(biondaAssignment.slice(0, 8), 16) % biondaPrizes.length] : null;
     const awardedPrize = biondaAssignment && biondaPrize ? {
       ...biondaPrize,
-      validationCode: `BYM-${biondaAssignment.slice(8, 20).toUpperCase()}`,
+      validationCode: biondaPrize.validationCode,
     } : prize;
 
     const payload = {
