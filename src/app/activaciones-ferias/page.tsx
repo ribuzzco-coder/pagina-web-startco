@@ -36,6 +36,47 @@ const cases = [
   },
 ];
 
+const digitalProjects = [
+  {
+    name: "KYND",
+    description: "Vitrina digital de moda para explorar colecciones y canales de compra.",
+    image: "/images/brand-landings/kynd/hero-striped-top.jpg",
+    href: "/kynd",
+  },
+  {
+    name: "Fiammata",
+    description: "Landing de joyería artesanal con colecciones y contacto directo.",
+    image: "/images/fiammata/rotar-1.webp",
+    href: "/fiammata",
+  },
+  {
+    name: "Arkos Wear",
+    description: "Caso de investigación y propuesta para la página de inicio de una tienda de moda.",
+    image: "/portafolio-comercial/assets/arkos-home-capture.webp",
+    href: "/proyectos/arkos-wear",
+  },
+];
+
+function ProjectCards({ projects, threeColumns = false }: { projects: typeof cases; threeColumns?: boolean }) {
+  return (
+    <ul className={threeColumns ? styles.digitalCases : undefined}>
+      {projects.map(({ name, description, image, href }) => (
+        <li key={href}>
+          <Link href={href} target="_blank" rel="noopener noreferrer" prefetch={false} aria-label={`${name}, abrir proyecto en otra pestaña`}>
+            <div className={styles.caseImage}>
+              <Image src={image} fill sizes={threeColumns ? "(min-width: 850px) 33vw, 100vw" : "(min-width: 640px) 50vw, 100vw"} alt="" />
+            </div>
+            <div className={styles.caseCopy}>
+              <div><h4>{name}</h4><p>{description}</p></div>
+              <FlowIcon name="open" />
+            </div>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 const stages = [
   { icon: "store", title: "Definimos el objetivo", copy: "Acordamos a quién quieres llegar y qué debería pasar después de la feria." },
   { icon: "tap", title: "Diseñamos la dinámica", copy: "Elegimos la mecánica, los premios, sus probabilidades y las reglas de redención." },
@@ -96,22 +137,11 @@ export default function FairActivationsPage() {
         <FairActivationLab />
 
         <section className={styles.cases} id="casos" aria-labelledby="cases-title">
-          <h2 id="cases-title">Activaciones publicadas</h2>
-          <ul>
-            {cases.map(({ name, description, image, href }) => (
-              <li key={href}>
-                <Link href={href} target="_blank" rel="noopener noreferrer" prefetch={false} aria-label={`${name}, ver experiencia en otra pestaña`}>
-                  <div className={styles.caseImage}>
-                    <Image src={image} fill sizes="(min-width: 700px) 50vw, 95vw" alt="" />
-                  </div>
-                  <div className={styles.caseCopy}>
-                    <div><h3>{name}</h3><p>{description}</p></div>
-                    <FlowIcon name="open" />
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <h2 id="cases-title">Lo que hacemos para marcas</h2>
+          <h3 className={styles.caseGroup}>Activaciones de feria</h3>
+          <ProjectCards projects={cases} />
+          <h3 className={styles.caseGroup}>Páginas y proyectos digitales</h3>
+          <ProjectCards projects={digitalProjects} threeColumns />
         </section>
 
         <section className={styles.contact} aria-labelledby="contact-title">
