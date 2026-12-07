@@ -115,3 +115,6 @@
 }
 
 @media (max-width: 540px) { .processNav { display: none !important; } }
+
+.ideaActions { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .9rem; }
+.ideaActions a[href="#demo"] { color: var(--accent); font-weight: 700; }

@@ -227,3 +227,37 @@
 }
 
 .playButton svg { width: 18px; height: 18px; flex: 0 0 18px; }
+
+.choices { display: flex; flex-wrap: wrap; gap: .2rem; }
+.choices button { flex: 1 1 auto; }
+.hint { color: #6b4e45; text-align: center; font-size: .8rem; line-height: 1.35; }
+.reelStage, .giftStage, .quiz { width: min(100%, 24rem); }
+.reelStage { border-radius: 1rem; background: #f8e8df; border: 1px solid #e0b8a9; padding: .75rem; }
+.reels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; background: #8c2f24; border: 3px solid #ba6652; padding: .4rem; border-radius: .65rem; }
+.reel { min-height: clamp(48px, 16vw, 84px); display: grid; place-items: center; overflow: hidden; border-radius: .45rem; background: linear-gradient(#e9c8b4, #fff7e8 25%, #fff7e8 72%, #edcfbd); color: #8c2f24; }
+.reel svg { width: clamp(22px, 8vw, 38px); height: auto; }
+.reel { position: relative; }
+.reelStrip { position: absolute; inset-inline: 0; display: grid; justify-items: center; gap: 20px; animation: reelScroll .32s linear infinite; }
+.reel:nth-child(2) .reelStrip { animation-delay: -.09s; }
+.reel:nth-child(3) .reelStrip { animation-delay: -.17s; }
+.reelStage .hint { margin-top: .55rem; }
+@keyframes reelScroll {
+  from { transform: translateY(-46%); }
+  to { transform: translateY(46%); }
+}
+.segment[data-winner="true"] span { outline: 2px solid currentColor; outline-offset: 3px; border-radius: .2rem; }
+.quiz { display: grid; gap: .5rem; }
+.quiz legend { padding-bottom: .45rem; color: #532b22; font-weight: 700; }
+.quiz label { display: flex; align-items: center; min-height: 46px; gap: .5rem; border: 1px solid #e2c3b0; padding: .4rem .6rem; border-radius: .55rem; cursor: pointer; }
+.quiz label:has(input:checked) { background: #f6e3d5; border-color: #9b3026; }
+.quiz input { accent-color: #9b3026; }
+.giftStage { display: grid; justify-items: center; gap: .4rem; padding: .9rem; background: #f8e8df; border-radius: .82rem; border: 1px solid #e0b8a9; text-align: center; }
+.giftIcon { width: 60px; height: 40px; margin-top: 18px; background: #ae3c2d; border-radius: 0 0 .35rem .35rem; position: relative; }
+.giftIcon::before { content: ""; width: 68px; height: 11px; border-radius: 3px; background: #c54e3e; position: absolute; left: -4px; top: -8px; transition: transform .24s ease; }
+.giftIcon::after { content: ""; background: #efc28d; width: 8px; height: 48px; position: absolute; left: calc(50% - 4px); bottom: 0; }
+.giftIcon span { border: 2px solid #9b3026; border-radius: 50% 50% 0; width: 12px; height: 12px; position: absolute; top: -19px; left: 25px; transform: rotate(40deg); }
+.giftStage[data-open="true"] .giftIcon::before { transform: translate(-12px, -9px) rotate(-16deg); }
+@media (prefers-reduced-motion: reduce) {
+  .reelStrip { animation: none; }
+  .giftIcon::before { transition: none; }
+}

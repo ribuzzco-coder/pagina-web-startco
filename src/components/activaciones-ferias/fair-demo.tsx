@@ -1,11 +1,12 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { FairGames, type FairGameResult } from "./fair-games";
+import { FairGames } from "./fair-games";
+import type { FairGame, FairGameResult } from "./game-content";
 import { MerchantPreview } from "./merchant-preview";
 import styles from "./fair.module.css";
 
-export function FairDemo() {
+export function FairDemo({ initialGame }: { initialGame: FairGame }) {
   const [view, setView] = useState<"visitor" | "merchant">("visitor");
   const [result, setResult] = useState<FairGameResult | null>(null);
   const merchantTab = useRef<HTMLButtonElement>(null);
@@ -24,7 +25,7 @@ export function FairDemo() {
         <button type="button" ref={merchantTab} aria-controls="demo-marca" aria-pressed={view === "merchant"} onClick={() => setView("merchant")}>Vista marca</button>
       </div>
       <div id="demo-visitante" hidden={view !== "visitor"}>
-        <FairGames onResult={setResult} onReset={() => setResult(null)} />
+        <FairGames initialGame={initialGame} onResult={setResult} onReset={() => setResult(null)} />
         {result && <button className={styles.demoNext} type="button" onClick={() => { setView("merchant"); merchantTab.current?.focus(); }}>Ver qué recibe la marca <span aria-hidden="true">→</span></button>}
       </div>
       <div id="demo-marca" hidden={view !== "merchant"}>

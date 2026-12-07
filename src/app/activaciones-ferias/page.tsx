@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ActivationIdeas } from "@/components/activaciones-ferias/activation-ideas";
-import { FairDemo } from "@/components/activaciones-ferias/fair-demo";
+import { FairActivationLab } from "@/components/activaciones-ferias/fair-activation-lab";
 import { FlowIcon } from "@/components/smart-objects/flow-icon";
 import styles from "@/components/activaciones-ferias/fair.module.css";
 import { createPageMetadata } from "@/lib/metadata";
@@ -94,15 +93,7 @@ export default function FairActivationsPage() {
           </div>
         </section>
 
-        <ActivationIdeas />
-
-        <div className={styles.demoSection}>
-          <div>
-            <h2>Así se vive en el stand</h2>
-            <p>Juega como visitante. Después cambia a la vista de marca para ver cómo el resultado se convierte en una oportunidad de seguimiento.</p>
-          </div>
-          <FairDemo />
-        </div>
+        <FairActivationLab />
 
         <section className={styles.cases} id="casos" aria-labelledby="cases-title">
           <h2 id="cases-title">Activaciones publicadas</h2>

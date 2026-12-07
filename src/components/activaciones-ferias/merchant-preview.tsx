@@ -3,7 +3,7 @@
 import { useState } from "react";
 import styles from "./merchant-preview.module.css";
 
-type GameResult = { game: "ruleta" | "raspa"; reward: string };
+import { gameLabels, type FairGameResult } from "./game-content";
 
 const customerJourneys = {
   acquisition: {
@@ -20,9 +20,7 @@ const customerJourneys = {
   },
 };
 
-const gameLabels = { ruleta: "Ruleta", raspa: "Raspa y gana" };
-
-export function MerchantPreview({ result }: { result: GameResult | null }) {
+export function MerchantPreview({ result }: { result: FairGameResult | null }) {
   const [customer, setCustomer] = useState<keyof typeof customerJourneys>("acquisition");
   const [email, setEmail] = useState(false);
   const [whatsapp, setWhatsApp] = useState(false);
@@ -80,7 +78,7 @@ export function MerchantPreview({ result }: { result: GameResult | null }) {
         <ol className={styles.timeline}>
           <li>
             <strong>Identifica el origen</strong>
-            <span>{result ? `El contacto queda asociado a la feria y a la jugada de ${gameLabels[result.game].toLowerCase()}.` : "Prueba un juego para completar el registro de ejemplo."}</span>
+            <span>{result ? `El contacto queda asociado a la feria y a la dinámica ${gameLabels[result.game]}.` : "Prueba un juego para completar el registro de ejemplo."}</span>
           </li>
           <li>
             <strong>Prepara el seguimiento</strong>
