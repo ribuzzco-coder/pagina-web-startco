@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
-import { isSmartObjectsPage } from "@/lib/smart-objects-paths";
+import { hasStandaloneLandingLayout } from "@/lib/smart-objects-paths";
 
 type RouteVisibilityProps = {
   children: ReactNode;
@@ -38,7 +38,7 @@ export function RouteVisibility({
   ],
 }: RouteVisibilityProps) {
   const pathname = usePathname();
-  const shouldHide = isSmartObjectsPage(pathname) || hiddenPrefixes.some((prefix) => pathname.startsWith(prefix));
+  const shouldHide = hasStandaloneLandingLayout(pathname) || hiddenPrefixes.some((prefix) => pathname.startsWith(prefix));
 
   if (shouldHide) {
     return null;

@@ -1,3 +1,5 @@
+export const fairActivationPath = "/activaciones-ferias";
+
 export const smartObjectsCampaignPaths = {
   "smart-objects": "/smart-objects",
   cartagena: "/experiencia-nfc",
@@ -5,6 +7,6 @@ export const smartObjectsCampaignPaths = {
 
 export const smartObjectsPaths: readonly string[] = Object.values(smartObjectsCampaignPaths);
 
-export function isSmartObjectsPage(path: string) {
-  return smartObjectsPaths.includes(path);
+export function hasStandaloneLandingLayout(path: string) {
+  return path === fairActivationPath || smartObjectsPaths.includes(path);
 }

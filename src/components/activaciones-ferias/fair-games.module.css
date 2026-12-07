@@ -1,0 +1,229 @@
+.games {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  color: #291c19;
+  background: #fff;
+  border: 1px solid #e8d9cc;
+  border-radius: 1.25rem;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(100%, 24rem);
+  padding: 0.25rem;
+  border-radius: 0.75rem;
+  background: #f7efe7;
+}
+
+.choices button, .playButton {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.6rem;
+  border: 0;
+  border-radius: 0.55rem;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: inherit;
+  cursor: pointer;
+}
+
+.choices button[aria-pressed="true"] {
+  color: #84291f;
+  background: #fff;
+  box-shadow: 0 1px 4px #291c1916;
+}
+
+.choices button:focus-visible, .playButton:focus-visible {
+  outline: 2px solid #84291f;
+  outline-offset: 3px;
+}
+
+.wheelStage {
+  position: relative;
+  width: min(76%, 15.5rem);
+  aspect-ratio: 1;
+  margin: 0.45rem 0 0.1rem;
+}
+
+.wheel {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  isolation: isolate;
+  overflow: hidden;
+  border: 0.35rem solid #fff4de;
+  border-radius: 50%;
+  background: conic-gradient(
+    #f6d3aa 0deg 60deg, #ae412f 60deg 120deg, #fae5bf 120deg 180deg,
+    #922e25 180deg 240deg, #f4c79a 240deg 300deg, #b74b34 300deg
+  );
+  box-shadow: 0 0 0 1px #bc715d, 0 0.55rem 1.4rem #83392523;
+  transition: transform 1.6s cubic-bezier(0.12, 0.64, 0.1, 1);
+}
+
+.pointer {
+  position: absolute;
+  z-index: 2;
+  top: -0.6rem;
+  left: 50%;
+  width: 1.25rem;
+  height: 1.6rem;
+  background: #681e19;
+  transform: translateX(-50%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.segment {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 11%;
+  color: #542018;
+  font-size: clamp(0.65rem, 3.2vw, 0.92rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.segment:nth-child(even) {
+  color: #fff8ee;
+}
+
+.hub {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24%;
+  aspect-ratio: 1;
+  border: 0.22rem solid #fff9ef;
+  border-radius: 50%;
+  background: #9b3026;
+  box-shadow: 0 0 1rem #4518104d;
+}
+
+.hub span, .sparkle {
+  display: block;
+  width: 52%;
+  aspect-ratio: 1;
+  background: #ffe6b8;
+  clip-path: polygon(50% 0, 61% 37%, 100% 50%, 61% 63%, 50% 100%, 39% 63%, 0 50%, 39% 37%);
+}
+
+.scratchStage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 24rem);
+  min-height: 13.5rem;
+  overflow: hidden;
+  border: 1px solid #f0d6b4;
+  border-radius: 1rem;
+  background: radial-gradient(circle at center, #fff4df, #f5d0a5);
+}
+
+.scratchStage:has(.scratchLayer) {
+  touch-action: none;
+  user-select: none;
+}
+
+.scratchMessage {
+  display: grid;
+  justify-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem;
+  text-align: center;
+  font-size: clamp(1.2rem, 4vw, 1.65rem);
+  color: #852f24;
+}
+
+.sparkle {
+  width: 1.5rem;
+  background: currentColor;
+}
+
+.scratchLayer {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: repeat(7, minmax(0, 1fr));
+  cursor: grab;
+}
+
+.scratchLayer:active {
+  cursor: grabbing;
+}
+
+.scratchLayer > span:not(.scratchHint, .scratchMark) {
+  background: #e7c2a2;
+  border: 1px solid #efd6ba39;
+}
+
+.scratchHint {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #59271e;
+  font-weight: 800;
+  pointer-events: none;
+}
+
+.playArea {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  width: min(100%, 24rem);
+}
+
+.playButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding-inline: 0.9rem;
+  color: #fff8ee;
+  background: #9b3026;
+}
+
+.playButton:hover:not(:disabled) {
+  background: #84291f;
+}
+
+.playButton:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.result {
+  color: #84291f;
+  font-size: 0.82rem;
+}
+
+.result:empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.result strong {
+  display: block;
+  font-size: 1.08rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wheel {
+    transition: none;
+  }
+}
+
+.playButton svg { width: 18px; height: 18px; flex: 0 0 18px; }
