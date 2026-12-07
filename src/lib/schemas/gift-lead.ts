@@ -12,7 +12,7 @@ export const giftLeadSchema = z
   .object({
     brand: z.enum(["nunaamautta", "biondaymora"]),
     name: z.string().trim().min(2).max(100),
-    email: z.string().trim().email().max(160).toLowerCase(),
+    email: z.preprocess((value) => value === "" ? undefined : value, z.string().trim().email().max(160).toLowerCase().optional()),
     phone: z
       .string()
       .trim()
@@ -25,14 +25,25 @@ export const giftLeadSchema = z
       }, "Ingresa un celular valido."),
     birthday: z.preprocess(
       (value) => (value === "" ? undefined : value),
-      birthdaySchema,
+      birthdaySchema.optional(),
     ),
     sourcePath: z.string().trim().max(200).optional(),
     productInterest: z.string().trim().max(300).optional(),
     purchaseStatus: z.enum(["purchased", "interested"]),
     consent: z.boolean().optional(),
+    whatsappConsent: z.boolean().optional(),
+    shoeSize: z.preprocess((value) => value === "" ? undefined : value, z.enum(["34","35","36","37","38","39","40","41","42"]).optional()),
   })
   .superRefine((value, ctx) => {
+    if (value.brand === "nunaamautta" && !value.email) {
+      ctx.addIssue({ code: "custom", path: ["email"], message: "Ingresa tu correo." });
+    }
+    if (value.brand === "nunaamautta" && !value.birthday) {
+      ctx.addIssue({ code: "custom", path: ["birthday"], message: "Selecciona tu cumpleaños." });
+    }
+    if (value.brand === "biondaymora" && !/^573\d{9}$/.test(value.phone.replace(/\D/g, "").replace(/^3(?=\d{9}$)/, "573"))) {
+      ctx.addIssue({ code: "custom", path: ["phone"], message: "Ingresa un celular colombiano válido." });
+    }
     if (value.brand === "biondaymora" && value.consent !== true) {
       ctx.addIssue({ code: "custom", path: ["consent"], message: "Acepta el tratamiento de datos para participar." });
     }

@@ -16,6 +16,13 @@ function doPost(e) {
   try {
     const sheet = SpreadsheetApp.openById(SPREADSHEET_ID).getSheetByName(SHEET_NAME);
     if (!sheet) throw new Error("No existe la hoja " + SHEET_NAME);
+    if (!sheet.getRange(1, 11).getValue()) {
+      sheet.getRange(1, 11, 1, 6).setValues([[
+        "Autorización WhatsApp", "Fecha autorización WhatsApp",
+        "Versión consentimiento", "Fecha consentimiento", "Origen", "Talla de calzado",
+      ]]);
+    }
+    if (!sheet.getRange(1, 16).getValue()) sheet.getRange(1, 16).setValue("Talla de calzado");
     const rows = sheet.getLastRow();
     if (rows > 1 && sheet.getRange(2, 8, rows - 1, 1).getValues().some(row => row[0] === data.validationCode)) {
       return jsonResponse({ ok: true, duplicate: true });
@@ -29,6 +36,12 @@ function doPost(e) {
       data.productInterest, data.prize, data.validationCode,
       data.purchaseStatus === "purchased" ? "Ya compró" : "Persona interesada",
       data.submittedAt,
+      data.whatsappConsent === true ? "Sí" : "No",
+      data.whatsappConsentAt || "",
+      data.consentVersion || "",
+      data.consentAt || "",
+      data.sourcePath || "",
+      data.shoeSize || "",
     ].map(cell));
     return jsonResponse({ ok: true });
   } finally { lock.releaseLock(); }

@@ -4,7 +4,6 @@ import { apiError, apiOk, handleRouteError } from "@/lib/api/response";
 import { getZodFieldErrors, readJsonBody } from "@/lib/api/validation";
 import { env } from "@/lib/env";
 import { NUNA_DISCOUNT_CODES, nunaDiscountUrl } from "@/lib/nuna-discounts";
-import { BIONDA_DISCOUNT_CODES, biondaDiscountUrl } from "@/lib/bionda-discounts";
 import { giftLeadSchema } from "@/lib/schemas/gift-lead";
 import { getClientIp } from "@/lib/security/request";
 
@@ -75,6 +74,10 @@ export async function POST(request: Request) {
       );
     }
 
+    if (parsed.data.brand === "biondaymora" && Date.now() >= Date.parse("2027-02-01T05:00:00Z")) {
+      return apiError(410, "CAMPAIGN_ENDED", "El raspa y gana terminó el 31 de enero de 2027.");
+    }
+
     const webhookUrl = parsed.data.brand === "biondaymora"
       ? env.BIONDA_SHEETS_WEBHOOK_URL
       : env.GOOGLE_SHEETS_WEBHOOK_URL;
@@ -89,7 +92,7 @@ export async function POST(request: Request) {
     // A stable server-side assignment prevents repeat submissions from changing the prize.
     const assignment = parsed.data.brand === "nunaamautta"
       ? createHmac("sha256", env.SENSITIVE_FIELD_ENCRYPTION_KEY)
-          .update(`nuna-gift-v1:${parsed.data.email}`)
+          .update(`nuna-gift-v1:${parsed.data.email ?? ""}`)
           .digest("hex")
       : null;
     const discount = assignment ? [10, 15, 20][parseInt(assignment.slice(0, 8), 16) % 3] : null;
@@ -104,17 +107,17 @@ export async function POST(request: Request) {
 
     const biondaAssignment = parsed.data.brand === "biondaymora"
       ? createHmac("sha256", env.SENSITIVE_FIELD_ENCRYPTION_KEY)
-          .update(`bionda-gift-v1:${parsed.data.email}`).digest("hex")
+          .update(`bionda-gift-v2:${parsed.data.phone.replace(/\D/g, "")}`).digest("hex")
       : null;
-    const chance = biondaAssignment ? parseInt(biondaAssignment.slice(0, 8), 16) % 100 : 0;
-    const biondaId = chance < 10 ? "discount-5" : chance < 70 ? "discount-10" : chance < 95 ? "discount-15" : "scarf";
-    const biondaCode = BIONDA_DISCOUNT_CODES[biondaId];
-    const awardedPrize = biondaAssignment ? {
-      id: biondaId,
+    const biondaPrizes = [
+      { id: "scarf", label: "Pañoleta de regalo" },
+      { id: "accessory", label: "Accesorio de regalo" },
+      { id: "voucher-50000", label: "Bono de $50.000 para tu siguiente compra" },
+    ] as const;
+    const biondaPrize = biondaAssignment ? biondaPrizes[parseInt(biondaAssignment.slice(0, 8), 16) % biondaPrizes.length] : null;
+    const awardedPrize = biondaAssignment && biondaPrize ? {
+      ...biondaPrize,
       validationCode: `BYM-${biondaAssignment.slice(8, 20).toUpperCase()}`,
-      label: biondaId === "scarf" ? "Pañoleta gratis" : `${biondaId.slice(9)}% de descuento`,
-      shopifyCode: biondaCode,
-      redemptionUrl: biondaCode ? biondaDiscountUrl(biondaCode) : undefined,
     } : prize;
 
     const payload = {
@@ -122,15 +125,20 @@ export async function POST(request: Request) {
       brand: parsed.data.brand,
       brandLabel: BRAND_LABELS[parsed.data.brand],
       name: parsed.data.name,
-      email: parsed.data.email,
+      email: parsed.data.email ?? "",
       phone: parsed.data.phone,
       birthday: parsed.data.birthday ?? "",
       productInterest: parsed.data.productInterest ?? "",
+      shoeSize: parsed.data.brand === "biondaymora" ? parsed.data.shoeSize ?? "" : "",
       purchaseStatus: parsed.data.purchaseStatus,
       consent: parsed.data.consent ?? false,
+      whatsappConsent: parsed.data.brand === "biondaymora" ? parsed.data.whatsappConsent === true : false,
+      whatsappConsentAt: parsed.data.brand === "biondaymora" && parsed.data.whatsappConsent ? new Date().toISOString() : "",
+      consentAt: new Date().toISOString(),
+      consentVersion: parsed.data.brand === "biondaymora" ? "feria-bym-2026-12-v2" : "",
       prize: awardedPrize?.label ?? "",
       validationCode: awardedPrize?.validationCode ?? "",
-      shopifyCode: awardedPrize?.shopifyCode ?? "",
+      shopifyCode: awardedPrize && "shopifyCode" in awardedPrize ? awardedPrize.shopifyCode ?? "" : "",
       sourcePath: parsed.data.sourcePath ?? "",
       userAgent: request.headers.get("user-agent") ?? "",
       referrer: request.headers.get("referer") ?? "",

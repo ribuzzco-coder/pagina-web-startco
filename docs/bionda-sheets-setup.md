@@ -14,14 +14,30 @@ Pestaña: `Registros`. La hoja de Nuna no se modifica ni se utiliza como destino
 5. Reinicia el servidor local y despliega el proyecto para cargar la variable nueva.
 6. Envía un registro de prueba y confirma producto, premio y código en la hoja. Repite el mismo correo y verifica que no se duplica.
 
-Sin esta variable, el formulario responde 503 y no permite girar: nunca envía registros a la hoja de Nuna como alternativa.
+Sin esta variable, el formulario responde 503 y no permite jugar: nunca envía registros a la hoja de Nuna como alternativa.
 
-La URL facilitada ya está configurada localmente. La primera prueba mostró que la versión publicada no contiene `doPost`; hay que publicar el código receptor. La API exige una respuesta JSON `{ ok: true }` y rechaza las páginas de error de Google.
+La URL está configurada localmente. El 7 de diciembre de 2026 el receptor respondió correctamente a una solicitud inválida sin guardar datos. Aún falta publicar la versión de `docs/bionda-gift-leads.gs` que registra el consentimiento de WhatsApp. La API exige una respuesta JSON `{ ok: true }` y rechaza las páginas de error de Google.
 
-## Premios
 
-Se conservan las probabilidades anteriores: 5% de descuento (10% de probabilidad), 10% (60%), 15% (25%) y pañoleta (5%). La asignación se realiza en el servidor y permanece estable por correo mientras no cambie la clave de cifrado.
+## Raspa y gana de feria (diciembre 2026)
 
-Cupones suministrados por el cliente: RULETABIONDA5, RULETABIONDA10 y RULETABIONDA15. La elegibilidad, vigencia, límites y acumulación dependen de la configuración en Shopify. La pañoleta se coordina por WhatsApp; no se ha configurado un cupón para ese premio.
+La landing ahora asigna uno de tres premios confirmados por el cliente: pañoleta, accesorio o bono de $50.000 para la siguiente compra. La asignación se hace en el servidor de forma estable por celular (versión 2). Los códigos BYM-... sirven para validación manual; todavía no son cupones Shopify. Definir vigencia, mínimo de compra, exclusiones, acumulación y existencias antes de anunciar las condiciones de redención.
 
-La estabilidad por correo no impide que alguien use correos distintos. No equivale a validación de identidad ni a protección antifraude completa.
+La autorización promocional por WhatsApp es opcional, independiente del consentimiento para participar y aparece desmarcada. El receptor de Apps Script debe actualizarse y volver a implementarse para guardar seis columnas nuevas después de `submittedAt`:
+
+| Columna | Dato |
+| --- | --- |
+| K | Autorización WhatsApp (Sí/No) |
+| L | Fecha y hora de autorización WhatsApp |
+| M | Versión del texto de consentimiento |
+| N | Fecha y hora del consentimiento para participar |
+| O | Ruta de origen |
+| P | Talla de calzado opcional |
+
+Antes de lanzar la feria, actualiza `docs/bionda-gift-leads.gs` en Apps Script, publica una nueva versión de la aplicación web y verifica un registro con WhatsApp autorizado y otro sin autorización. **No se debe activar una campaña de WhatsApp con la hoja anterior porque allí no queda el permiso.**
+
+Para el flash sale, filtra únicamente `Autorización WhatsApp = Sí`. El correo, el producto de interés y la relación con la marca permiten segmentar. La fecha de nacimiento es opcional para reducir fricción de registro. El script continúa deduplicando por código; celulares distintos pueden generar más de un premio para la misma persona, por lo que el equipo debe validar los códigos al redimir.
+
+El botón de redención abre el WhatsApp de la marca (+57 315 382 7248) con premio, código y fecha límite prellenados. La persona debe enviar el mensaje. La vigencia comunicada es desde la participación hasta el 31 de enero de 2027.
+
+Para distinguir ubicaciones de la feria, usa enlaces como `/biondaymora/regalo?qr=entrada` o `?qr=stand`. Solo se guarda el parámetro `qr` (hasta 50 caracteres alfanuméricos, guiones o guion bajo). La talla de calzado se pide opcionalmente para segmentar la liquidación por disponibilidad.
