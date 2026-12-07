@@ -48,7 +48,6 @@
 .demoNext { color: var(--accent); min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
 .process, .cases, .contact { border-top: 1px solid var(--line); padding-block: clamp(1.5rem, 4vw, 3.8rem); }
-.process { display: grid; gap: clamp(1rem, 3.5vw, 3rem); align-items: center; }
 .photo, .caseImage { position: relative; overflow: hidden; background: #e6cbb8; }
 .photo { aspect-ratio: 1.7; border-radius: .9rem; }
 .photo img, .caseImage img { object-fit: cover; }
@@ -81,9 +80,38 @@
 @media (min-width: 850px) {
   .hero { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
   .hero h1 { font-size: clamp(3.5rem, 7vw, 6.15rem); }
-  .process { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 
 @media (max-width: 360px) { .casesNav { display: none !important; } }
 .headerCta svg, .contactCta svg, .caseCopy > svg { width: 17px; height: 17px; flex: 0 0 17px; }
 .caseCopy > svg { color: var(--accent); }
+
+.heroPhoto { aspect-ratio: 1.55; align-self: center; }
+.heroPhoto img { object-position: center; }
+.process, .ideas { scroll-margin-top: 1.25rem; }
+.process ol { gap: .8rem; }
+.ideas, .demoSection { border-top: 1px solid var(--line); padding-block: clamp(1.5rem, 4vw, 3.8rem); }
+.ideas h2, .demoSection > div > h2 { font-size: clamp(1.8rem, 5vw, 3.45rem); font-weight: 650; line-height: 1.04; letter-spacing: -.055em; text-wrap: balance; }
+.ideasIntro p, .demoSection > div > p { margin-top: .55rem; max-width: 44ch; color: var(--soft); }
+.goals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin: .95rem 0 .6rem; min-width: 0; }
+.goals legend { padding-bottom: .45rem; font-size: .9rem; font-weight: 700; }
+.goal { display: flex; align-items: center; gap: .45rem; min-height: 46px; padding: .45rem .55rem; border: 1px solid var(--line); border-radius: .55rem; font-size: .83rem; cursor: pointer; }
+.goal input { accent-color: var(--accent); flex: 0 0 auto; }
+.goal:has(input:checked) { background: #f2dacc; border-color: var(--accent); }
+.ideaCard { padding: clamp(.8rem, 2.5vw, 1.5rem); border: 1px solid var(--line); border-radius: .85rem; background: #fffdf7; }
+.ideaCard h3 { color: var(--accent); font-size: clamp(1.24rem, 3vw, 1.8rem); font-weight: 700; }
+.ideaCard dl { display: grid; gap: .45rem; margin-top: .55rem; }
+.ideaCard dt { font-weight: 700; }
+.ideaCard dd { color: var(--soft); font-size: .92rem; }
+.ideaCard a { gap: .35rem; }
+.ideaCard a svg, .primary svg { width: 18px; height: 18px; flex: 0 0 18px; }
+.demoSection { display: grid; gap: 1rem; align-items: start; }
+
+@media (min-width: 850px) {
+  .process ol { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.1rem; gap: 1.1rem 1.65rem; }
+  .ideas, .demoSection { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: .75rem 2rem; }
+  .ideasIntro { grid-row: span 2; }
+  .goals { margin-top: 0; }
+}
+
+@media (max-width: 540px) { .processNav { display: none !important; } }

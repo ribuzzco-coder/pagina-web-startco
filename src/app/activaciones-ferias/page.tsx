@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ActivationIdeas } from "@/components/activaciones-ferias/activation-ideas";
 import { FairDemo } from "@/components/activaciones-ferias/fair-demo";
 import { FlowIcon } from "@/components/smart-objects/flow-icon";
 import styles from "@/components/activaciones-ferias/fair.module.css";
@@ -10,8 +11,8 @@ import { fairActivationPath } from "@/lib/smart-objects-paths";
 const cover = "/images/activaciones-ferias/stand.webp";
 const social = "/images/activaciones-ferias/social.jpg";
 const baseMetadata = createPageMetadata({
-  title: "Activaciones digitales para ferias",
-  description: "Prueba una ruleta o un raspa y gana y descubre cómo conectar tu stand con campañas de primera compra y recompra por email y WhatsApp.",
+  title: "RiBuzz diseña activaciones para ferias",
+  description: "Conoce cómo RiBuzz diseña dinámicas para marcas de e-commerce, desde la idea y las reglas hasta el juego digital en feria y su seguimiento.",
   path: fairActivationPath,
 });
 
@@ -37,9 +38,10 @@ const cases = [
 ];
 
 const stages = [
-  { icon: "qr", title: "Entra al juego", copy: "Desde un QR o una pieza NFC en el stand." },
-  { icon: "tap", title: "Descubre su beneficio", copy: "Ruleta, raspa y gana o un regalo de tu marca." },
-  { icon: "open", title: "Da el siguiente paso", copy: "Con su permiso, inicia un flujo de primera compra o recompra." },
+  { icon: "store", title: "Definimos el objetivo", copy: "Acordamos a quién quieres llegar y qué debería pasar después de la feria." },
+  { icon: "tap", title: "Diseñamos la dinámica", copy: "Elegimos la mecánica, los premios, sus probabilidades y las reglas de redención." },
+  { icon: "qr", title: "Construimos y probamos", copy: "Creamos la experiencia con tu marca y probamos el acceso por QR o NFC." },
+  { icon: "open", title: "Conectamos el seguimiento", copy: "Con el permiso de cada persona, preparamos el flujo de email o WhatsApp y definimos qué medir." },
 ] as const;
 
 export default function FairActivationsPage() {
@@ -48,13 +50,14 @@ export default function FairActivationsPage() {
 
   return (
     <div className={styles.page}>
-      <a className={styles.skip} href="#demo">Saltar a la demo</a>
+      <a className={styles.skip} href="#dinamicas">Saltar a las dinámicas</a>
       <header className={styles.header}>
         <div className={styles.wrap}>
           <Link className={styles.logo} href="/" aria-label="RiBuzz, inicio">
             <Image src={SITE_CONFIG.wordmark} alt="RiBuzz" width={110} height={20} />
           </Link>
           <nav aria-label="Activaciones para ferias">
+            <a className={styles.processNav} href="#como-trabajamos">Cómo trabajamos</a>
             <a className={styles.casesNav} href="#casos">Casos</a>
             <a className={styles.headerCta} href={contact.href}>Hablemos <FlowIcon name="open" /></a>
           </nav>
@@ -64,23 +67,22 @@ export default function FairActivationsPage() {
       <div className={styles.wrap}>
         <section className={styles.hero} aria-labelledby="fair-title">
           <div className={styles.heroCopy}>
-            <p className={styles.overline}>Activaciones para ferias · E-commerce</p>
-            <h1 id="fair-title">La feria termina.<br /><em>La relación sigue.</em></h1>
-            <p className={styles.intro}>Convierte las visitas a tu stand en oportunidades de primera compra y recompra. Un juego abre la conversación y tu marca puede continuarla por email o WhatsApp, con permiso.</p>
+            <p className={styles.overline}>RiBuzz · Estrategia y tecnología comercial</p>
+            <h1 id="fair-title">Diseñamos dinámicas <em>para tu feria.</em></h1>
+            <p className={styles.intro}>Somos RiBuzz. Ayudamos a marcas de e-commerce a convertir visitas al stand en primeras compras, recompra y contactos a los que puedan dar seguimiento.</p>
             <div className={styles.actions}>
-              <a className={styles.primary} href="#demo">Probar la activación <span aria-hidden="true">↓</span></a>
-              <a className={styles.textLink} href="#casos">Ver casos reales</a>
+              <a className={styles.primary} href="#dinamicas">Explorar dinámicas <FlowIcon name="arrow" /></a>
+              <a className={styles.textLink} href="#demo">Probar una demo</a>
             </div>
           </div>
-          <FairDemo />
+          <div className={`${styles.photo} ${styles.heroPhoto}`}>
+            <Image src={cover} fill sizes="(min-width: 850px) 45vw, 95vw" alt="Visitante usando el celular junto a una pieza NFC en un stand de feria" preload />
+          </div>
         </section>
 
-        <section className={styles.process} aria-labelledby="process-title">
-          <div className={styles.photo}>
-            <Image src={cover} fill sizes="(min-width: 850px) 42vw, 95vw" alt="Ilustración de un visitante acercando su celular a una pieza NFC en un stand" />
-          </div>
+        <section id="como-trabajamos" className={styles.process} aria-labelledby="process-title">
           <div className={styles.processCopy}>
-            <h2 id="process-title">Del stand al siguiente contacto</h2>
+            <h2 id="process-title">Así trabajamos contigo</h2>
             <ol>
               {stages.map(({ icon, title, copy }) => (
                 <li key={title}>
@@ -91,6 +93,16 @@ export default function FairActivationsPage() {
             </ol>
           </div>
         </section>
+
+        <ActivationIdeas />
+
+        <div className={styles.demoSection}>
+          <div>
+            <h2>Así se vive en el stand</h2>
+            <p>Juega como visitante. Después cambia a la vista de marca para ver cómo el resultado se convierte en una oportunidad de seguimiento.</p>
+          </div>
+          <FairDemo />
+        </div>
 
         <section className={styles.cases} id="casos" aria-labelledby="cases-title">
           <h2 id="cases-title">Activaciones publicadas</h2>
