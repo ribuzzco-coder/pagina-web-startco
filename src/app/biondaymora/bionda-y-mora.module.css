@@ -1041,6 +1041,9 @@
 .scratchTileRevealed { animation: tileReveal 380ms ease both; }
 .resultIcon { display: block; width: 65px; height: 65px; margin: 13px auto 2px; color: #a77750; }
 .resultCard strong { font-size: clamp(13px, 3.3vw, 18px); letter-spacing: .07em; overflow-wrap: anywhere; }
+.noPrizeCard { background: #f8f4ee; }
+.noPrizeSymbol { display: block; margin: 14px auto 2px; color: #b48a67; font-size: 54px; line-height: 1; }
+.noPrizeCard .redemptionAction { display: flex; align-items: center; justify-content: center; }
 @keyframes tileReveal { from { transform: scale(.96); opacity: .7; } to { transform: scale(1); opacity: 1; } }
 @media (max-width: 600px) {
   .prizeShowcase { margin-top: 20px; padding: 13px; }

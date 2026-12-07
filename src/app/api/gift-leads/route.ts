@@ -114,11 +114,12 @@ export async function POST(request: Request) {
       { id: "accessory", label: "Accesorio de regalo", validationCode: "BYM-ACCESORIO-2027" },
       { id: "voucher-50000", label: "Bono de $50.000 para tu siguiente compra", validationCode: "BYM-BONO50-2027" },
     ] as const;
-    const biondaPrize = biondaAssignment ? biondaPrizes[parseInt(biondaAssignment.slice(0, 8), 16) % biondaPrizes.length] : null;
-    const awardedPrize = biondaAssignment && biondaPrize ? {
-      ...biondaPrize,
-      validationCode: biondaPrize.validationCode,
-    } : prize;
+    // A stable draw per phone: one winning bucket out of five (20%).
+    // A separate slice chooses the prize without changing the win rate.
+    const biondaPrize = biondaAssignment && parseInt(biondaAssignment.slice(0, 8), 16) % 5 === 0
+      ? biondaPrizes[parseInt(biondaAssignment.slice(8, 16), 16) % biondaPrizes.length]
+      : null;
+    const awardedPrize = biondaAssignment ? biondaPrize : prize;
 
     const payload = {
       submittedAt: new Date().toISOString(),
@@ -136,7 +137,7 @@ export async function POST(request: Request) {
       whatsappConsentAt: parsed.data.brand === "biondaymora" && parsed.data.whatsappConsent ? new Date().toISOString() : "",
       consentAt: new Date().toISOString(),
       consentVersion: parsed.data.brand === "biondaymora" ? "feria-bym-2026-12-v2" : "",
-      prize: awardedPrize?.label ?? "",
+      prize: awardedPrize?.label ?? (parsed.data.brand === "biondaymora" ? "Sin premio" : ""),
       validationCode: awardedPrize?.validationCode ?? "",
       shopifyCode: awardedPrize && "shopifyCode" in awardedPrize ? awardedPrize.shopifyCode ?? "" : "",
       sourcePath: parsed.data.sourcePath ?? "",
@@ -165,7 +166,7 @@ export async function POST(request: Request) {
       response = await fetch(target, { method: "GET", cache: "no-store", redirect: "error", signal: AbortSignal.timeout(15000) });
     }
 
-    const confirmation: { ok?: boolean } | null = response.status === 200
+    const confirmation: { ok?: boolean; duplicate?: boolean; prize?: string; validationCode?: string } | null = response.status === 200
       ? await response.json().catch(() => null)
       : null;
     const accepted = confirmation?.ok === true;
@@ -178,7 +179,14 @@ export async function POST(request: Request) {
       );
     }
 
-    return apiOk({ saved: true, prize: awardedPrize }, { status: 202 });
+    const priorPrize = parsed.data.brand === "biondaymora" && confirmation?.duplicate
+      ? biondaPrizes.find((item) => item.label === confirmation.prize)
+      : null;
+    const confirmedPrize = confirmation?.duplicate && parsed.data.brand === "biondaymora"
+      ? priorPrize ? { ...priorPrize, validationCode: confirmation.validationCode || priorPrize.validationCode } : null
+      : awardedPrize;
+
+    return apiOk({ saved: true, prize: confirmedPrize }, { status: 202 });
   } catch (error) {
     if (error instanceof SyntaxError) {
       return apiError(400, "INVALID_JSON", "El cuerpo enviado no es JSON valido.");

@@ -8,7 +8,7 @@ function jsonResponse(data) {
 
 function doPost(e) {
   const data = JSON.parse((e && e.postData && e.postData.contents) || "{}");
-  if (data.brand !== "biondaymora" || data.consent !== true || !data.validationCode) {
+  if (data.brand !== "biondaymora" || data.consent !== true || !data.phone) {
     return jsonResponse({ ok: false, error: "Registro no permitido" });
   }
   const lock = LockService.getScriptLock();
@@ -24,8 +24,11 @@ function doPost(e) {
     }
     if (!sheet.getRange(1, 16).getValue()) sheet.getRange(1, 16).setValue("Talla de calzado");
     const rows = sheet.getLastRow();
-    if (rows > 1 && sheet.getRange(2, 8, rows - 1, 1).getValues().some(row => row[0] === data.validationCode)) {
-      return jsonResponse({ ok: true, duplicate: true });
+    const phone = String(data.phone).replace(/\D/g, "");
+    const existing = rows > 1 && sheet.getRange(2, 3, rows - 1, 11).getValues()
+      .find(row => String(row[0]).replace(/\D/g, "") === phone && row[10] === data.consentVersion);
+    if (existing) {
+      return jsonResponse({ ok: true, duplicate: true, prize: existing[4], validationCode: existing[5] });
     }
     const cell = value => {
       const text = String(value == null ? "" : value);
