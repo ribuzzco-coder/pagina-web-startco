@@ -42,7 +42,7 @@ export default async function GrowthStagesPage({ searchParams }: { searchParams:
               </article>
             ))}
           </div>
-          <Button className="mt-6" href={SITE_CONFIG.diagnosisPath}>Revisar mi etapa con RiBuzz</Button>
+          <Button className="mt-6" href={SITE_CONFIG.diagnosisPath}>Agendar para revisar mi etapa</Button>
         </Container>
       </section>
     </>

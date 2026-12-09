@@ -18,6 +18,7 @@ function renderState(status, tier, message = null) {
     react: fakeReact,
     "react/jsx-runtime": require("react/jsx-runtime"),
     "next/link": { __esModule: true, default: tag("a") },
+    "@/components/sections/booking-calendar": { BookingCalendar: () => null },
     "@/components/ui/button": { Button: tag("button") },
     "@/components/ui/card": { Card: tag("div") },
     "@/lib/public-env": { publicEnv: {} },

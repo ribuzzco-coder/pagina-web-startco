@@ -28,7 +28,7 @@ export function MobileMenu({ isOpen, activeHref, onClose }: MobileMenuProps) {
         </ul>
         <Link href={SITE_CONFIG.diagnosisPath} onClick={onClose} aria-current={activeHref === SITE_CONFIG.diagnosisPath ? "page" : undefined}
           className="mt-5 flex min-h-12 items-center justify-between rounded-xl bg-[#dfc6f5] px-4 font-semibold text-[#302037] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
-          Solicitar diagnóstico <span aria-hidden="true">→</span>
+          Agendar llamada <span aria-hidden="true">→</span>
         </Link>
       </nav>
     </div>

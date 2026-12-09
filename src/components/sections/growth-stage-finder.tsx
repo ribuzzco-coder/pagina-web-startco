@@ -65,7 +65,7 @@ export function GrowthStageFinder({ initialStage }: { initialStage?: GrowthStage
         {stage && (
           <div className="mt-6 flex flex-wrap gap-3">
             <Button href={`/proyectos?etapa=${stage.id}#trabajos`} data-funnel-event="case_open" variant="secondary">Ver ejemplo · {stageExamples[stage.id].project}</Button>
-            <Button href={stageDiagnosisLink(stage)} data-funnel-event="diagnostic_cta">Revisar esta etapa con RiBuzz</Button>
+            <Button href={stageDiagnosisLink(stage)} data-funnel-event="diagnostic_cta">Agendar para revisar esta etapa</Button>
           </div>
         )}
       </div>

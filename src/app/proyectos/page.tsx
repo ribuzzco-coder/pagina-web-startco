@@ -70,7 +70,7 @@ export default async function ProjectsPage({ searchParams }: { searchParams: Pro
       <section className="bg-[#171122] py-12 text-white">
         <Container className="flex flex-wrap items-center justify-between gap-4">
           <h2 className="font-heading text-3xl font-semibold">¿Qué quieres mejorar en tu marca?</h2>
-          <Button href={stage ? stageDiagnosisLink(stage) : SITE_CONFIG.diagnosisPath}>{stage ? "Revisar esta etapa con RiBuzz" : "Empezar diagnóstico"}</Button>
+          <Button href={stage ? stageDiagnosisLink(stage) : SITE_CONFIG.diagnosisPath}>{stage ? "Agendar para revisar esta etapa" : "Agendar llamada"}</Button>
         </Container>
       </section>
     </>

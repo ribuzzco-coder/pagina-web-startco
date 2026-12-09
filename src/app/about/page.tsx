@@ -50,7 +50,7 @@ export default function AboutPage() {
           </Link>)}</div>
         </Container>
       </section>
-      <section className="bg-[#e3d1ed] py-14 text-[#24182c]"><Container className="flex flex-wrap items-center justify-between gap-6"><h2 className="max-w-lg font-heading text-4xl font-semibold">¿Qué te preguntan tus clientes antes de comprar?</h2><Button href={SITE_CONFIG.diagnosisPath}>Empezar diagnóstico</Button></Container></section>
+      <section className="bg-[#e3d1ed] py-14 text-[#24182c]"><Container className="flex flex-wrap items-center justify-between gap-6"><h2 className="max-w-lg font-heading text-4xl font-semibold">¿Qué te preguntan tus clientes antes de comprar?</h2><Button href={SITE_CONFIG.diagnosisPath}>Agendar llamada</Button></Container></section>
     </>
   );
 }

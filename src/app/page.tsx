@@ -24,7 +24,7 @@ const stages = [
 const purchasePath = ["Oferta", "Mensaje", "Primera compra", "Recompra"] as const;
 
 const buyingQuestions = [
-  ["¿Qué recibo al completar el formulario?", "Al enviarlo sabrás si puedes agendar una llamada, empezar con un ejercicio o suscribirte a contenidos. Si trabajamos juntos, revisaremos dónde se frena la venta y qué cambiar primero."],
+  ["¿Qué revisamos en la primera llamada?", "Conversamos sobre lo que vendes, el canal que más usas y dónde se traba la compra. Con eso podemos hablar de qué priorizar."],
   ["¿Tengo que saber qué está fallando?", "Basta con un ejemplo. Si mucha gente pregunta por WhatsApp y pocas conversaciones terminan en venta, ese recorrido nos sirve para empezar a investigar."],
   ["¿Pueden trabajar con mi equipo actual?", "Sí. Acordamos quién hace qué. Tu equipo comparte lo que escucha al vender y revisa con nosotros los cambios antes de ponerlos en marcha."],
   ["¿Puedo contratar un proyecto puntual?", "Sí. Podemos mejorar una parte de tu sistema, como el seguimiento de consultas."],
@@ -50,7 +50,7 @@ export default function HomePage() {
             <p className="mt-5 text-lg font-semibold text-[#faf4fc]">¿Qué frena tus ventas digitales?</p>
             <p className="mt-2 max-w-lg leading-relaxed text-[#ddd3e4] sm:text-lg">Conectamos estrategia, contenido, pauta, conversión y datos para ayudarte a vender de forma recurrente.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
-              <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" size="lg">Empezar diagnóstico</Button>
+              <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" size="lg">Agendar llamada</Button>
               <Link href="/etapas" data-funnel-event="hero_cta" className="rounded py-3 font-semibold text-[#f2d3ff] underline decoration-[#9278ad] underline-offset-4">Ver las etapas</Link>
             </div>
           </div>
@@ -148,7 +148,7 @@ export default function HomePage() {
                 <li>Inviertes en contenido o atraes consultas y necesitas saber dónde se pierde la venta.</li>
                 <li>Buscas un equipo que te ayude a elegir prioridades, ejecutar y revisar qué funciona.</li>
               </ul>
-              <Link href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" className="w-fit font-semibold underline underline-offset-4">Contar mi reto <span aria-hidden="true">↗</span></Link>
+              <Link href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" className="w-fit font-semibold underline underline-offset-4">Agendar llamada <span aria-hidden="true">↗</span></Link>
             </article>
             <article className="flex flex-col rounded-3xl border border-[#705f80] p-6 sm:p-9">
               <h3 className="font-heading text-2xl font-semibold">Puedes empezar por tu cuenta si…</h3>
@@ -192,11 +192,11 @@ export default function HomePage() {
           </div>
           <div>
             <ol className="space-y-3 border-l-2 border-[#a584bd] pl-5 leading-relaxed">
-              <li><strong>Cuéntanos cómo vendes hoy.</strong> El formulario toma de 5 a 7 minutos.</li>
-              <li><strong>Recibe una recomendación.</strong> Según tus respuestas, podrás agendar una llamada, consultar recursos o suscribirte a contenidos.</li>
+              <li><strong>Elige un horario.</strong> Puedes abrir la agenda directamente.</li>
+              <li><strong>Cuéntanos cómo vendes.</strong> Revisamos contigo qué tiene sentido mejorar primero.</li>
             </ol>
             <div className="mt-6 flex flex-wrap items-center gap-5">
-              <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Empezar diagnóstico</Button>
+              <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Agendar llamada</Button>
               <a className="font-semibold underline underline-offset-4" href={SITE_CONFIG.whatsappUrl}>Preguntar por WhatsApp</a>
             </div>
           </div>

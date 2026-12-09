@@ -13,16 +13,16 @@ export const SITE_CONFIG = {
   instagramUrl: "https://www.instagram.com/ribuzzco/",
   giftsPath: "/regalos",
   bookingUrl: "https://cal.com/ribuzz-xsmxx7/diagnostico",
-  diagnosisCtaLabel: "Solicitar diagnóstico",
-  diagnosisCtaShortLabel: "Empezar",
+  diagnosisCtaLabel: "Agendar llamada",
+  diagnosisCtaShortLabel: "Agendar",
   diagnosisSupportCopy:
-    "En 5 a 7 minutos nos cuentas qué vendes y qué quieres mejorar. Al terminar puedes encontrar una llamada, un recurso o la opción de suscribirte a contenidos.",
+    "Elige un horario para conversar sobre tu marca y lo que quieres mejorar.",
   navLinks: [
     { label: "Inicio", href: "/" },
     { label: "Etapas", href: "/etapas" },
     { label: "Método", href: "/services" },
     { label: "Casos", href: "/proyectos" },
     { label: "Equipo", href: "/about" },
-    { label: "Diagnóstico", href: "/diagnostico" },
+    { label: "Agendar llamada", href: "/diagnostico" },
   ],
 } as const;

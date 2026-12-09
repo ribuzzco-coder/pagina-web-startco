@@ -28,5 +28,5 @@ export const stageExamples = {
 } as const satisfies Record<GrowthStageId, { project: string; reason: string }>;
 
 export function stageDiagnosisLink(stage: GrowthStage) {
-  return `/diagnostico?etapa=${stage.id}#diagnostico-form`;
+  return `/diagnostico?etapa=${stage.id}#agenda`;
 }

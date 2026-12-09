@@ -3,20 +3,14 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
+import { BookingCalendar } from "@/components/sections/booking-calendar";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { publicEnv } from "@/lib/public-env";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
-import { createBookingConfirmationTracker, trackFunnelEvent } from "@/lib/funnel-analytics";
+import { trackFunnelEvent } from "@/lib/funnel-analytics";
 import { submitDiagnostic } from "@/lib/diagnostic-submit";
-
-type CalApi = {
-  (...args: unknown[]): void;
-  loaded?: boolean;
-  ns: Record<string, CalApi>;
-  q: unknown[];
-};
 
 declare global {
   interface Window {
@@ -28,7 +22,6 @@ declare global {
         options: { sitekey: string; callback: (token: string) => void; "expired-callback"?: () => void },
       ) => string;
     };
-    Cal?: CalApi;
   }
 }
 
@@ -293,7 +286,6 @@ export function DiagnosticRequestForm({ bookingUrl, initialContext }: { bookingU
   const formRef = useRef<HTMLFormElement | null>(null);
   const turnstileContainerRef = useRef<HTMLDivElement | null>(null);
   const turnstileWidgetRef = useRef<string | null>(null);
-  const bookingContainerRef = useRef<HTMLDivElement | null>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const pendingFocus = useRef<string | null>(null);
   useEffect(() => {
@@ -305,8 +297,6 @@ export function DiagnosticRequestForm({ bookingUrl, initialContext }: { bookingU
   }, [step, status, fieldErrors]);
 
   const hasStartedRef = useRef(false);
-
-  const calLink = bookingUrl.replace(/^https?:\/\/(app\.)?cal\.com\//, "");
 
   const turnstileEnabled = Boolean(publicEnv.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
 
@@ -345,98 +335,6 @@ export function DiagnosticRequestForm({ bookingUrl, initialContext }: { bookingU
       }
     };
   }, [turnstileEnabled, step]);
-
-  useEffect(() => {
-    const container = bookingContainerRef.current;
-
-    if (status !== "submitted" || routingTier !== "llamada" || !container) {
-      return;
-    }
-
-    if (container.dataset.calInitialized === "true") {
-      return;
-    }
-    container.dataset.calInitialized = "true";
-
-    // Bootstrap oficial de cal.com: define window.Cal de forma sincrona (encolando
-    // comandos) mientras el script real (app.cal.com/embed/embed.js) carga en segundo plano.
-    if (!window.Cal) {
-      (function (C: Window, embedUrl: string, initCommand: string) {
-        const push = (target: CalApi, args: unknown) => {
-          target.q.push(args);
-        };
-        const bootstrap = ((...args: unknown[]) => {
-          const cal = C.Cal!;
-
-          if (!cal.loaded) {
-            cal.ns = {};
-            cal.q = cal.q || [];
-            const script = C.document.createElement("script");
-            script.src = embedUrl;
-            C.document.head.appendChild(script);
-            cal.loaded = true;
-          }
-
-          if (args[0] === initCommand) {
-            const namespace = args[1] as string | undefined;
-            const namespacedApi = ((...nsArgs: unknown[]) => {
-              push(namespacedApi, nsArgs);
-            }) as CalApi;
-            namespacedApi.q = [];
-
-            if (typeof namespace === "string") {
-              cal.ns[namespace] = cal.ns[namespace] || namespacedApi;
-              push(cal.ns[namespace], args);
-              push(cal, ["initNamespace", namespace]);
-            } else {
-              push(cal, args);
-            }
-            return;
-          }
-
-          push(cal, args);
-        }) as CalApi;
-        bootstrap.q = [];
-        bootstrap.ns = {};
-        C.Cal = bootstrap;
-      })(window, "https://app.cal.com/embed/embed.js", "init");
-    }
-
-    window.Cal!("init", { origin: "https://cal.com" });
-    window.Cal!("inline", {
-      elementOrSelector: container,
-      calLink,
-      config: {
-        layout: "month_view",
-        ...(form.nombre ? { name: form.nombre } : {}),
-        ...(form.email ? { email: form.email } : {}),
-      },
-    });
-
-    // El iframe de cal.com toma el 100% del alto de este contenedor. Si le damos
-    // un alto fijo mayor al que el contenido realmente necesita, cal.com centra
-    // el contenido dejando un hueco arriba y abajo. __dimensionChanged reporta el
-    // alto real del contenido para que ajustemos el contenedor y no quede espacio
-    // sobrante ni el calendario se corte.
-    window.Cal!("on", {
-      action: "__dimensionChanged",
-      callback: (event: CustomEvent<{ data: { iframeHeight?: number } }>) => {
-        const iframeHeight = event.detail?.data?.iframeHeight;
-
-        if (iframeHeight && bookingContainerRef.current) {
-          bookingContainerRef.current.style.height = `${Math.max(iframeHeight, 480)}px`;
-        }
-      },
-    });
-  }, [status, routingTier, calLink, form.nombre, form.email]);
-
-  useEffect(() => {
-    const cal = window.Cal;
-    if (!cal || status !== "submitted" || routingTier !== "llamada") return;
-    const listener = { action: "bookingSuccessfulV2", callback: createBookingConfirmationTracker() };
-    cal("on", listener);
-    return () => cal("off", listener);
-  }, [status, routingTier]);
 
   function updateField<K extends keyof FormState>(key: K, value: FormState[K]) {
     if (fieldErrors[key]) {
@@ -548,10 +446,7 @@ export function DiagnosticRequestForm({ bookingUrl, initialContext }: { bookingU
             Consultar por WhatsApp
           </a>
         </div>
-        <div
-          ref={bookingContainerRef}
-          className="mt-6 h-[780px] w-full min-w-0 rounded-[20px] border border-white/8 bg-white transition-[height] duration-200"
-        />
+        <BookingCalendar bookingUrl={bookingUrl} name={form.nombre} email={form.email} />
       </Card>
     );
   }
