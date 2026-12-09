@@ -9,8 +9,8 @@ import styles from "./project-showcase.module.css";
 
 const projects = [...featuredProjects].sort((a, b) => Number(b.name === "Arkos Wear") - Number(a.name === "Arkos Wear"));
 
-export function ProjectShowcase() {
-  const [selected, setSelected] = useState(0);
+export function ProjectShowcase({ initialProject }: { initialProject?: string }) {
+  const [selected, setSelected] = useState(() => Math.max(0, projects.findIndex(({ name }) => name === initialProject)));
   const project = projects[selected];
 
   return (

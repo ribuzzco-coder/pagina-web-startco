@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   url: "https://ribuzz.com",
   diagnosisPath: "/diagnostico",
   description:
-    "RiBuzz es el growth partner digital que trabaja con tu equipo para definir o mejorar cómo vendes, desde lo que comunicas hasta la experiencia de compra.",
+    "RiBuzz es un equipo de crecimiento para marcas de producto. Trabajamos contigo en estrategia, contenido, pauta, conversión y datos.",
   wordmark: "/brand/ribuzz-wordmark.png",
   logoMark: "/ribuzz-mark.png",
   ogImagePlaceholder: "/opengraph-image",
@@ -19,10 +19,10 @@ export const SITE_CONFIG = {
     "En 5 a 7 minutos nos cuentas qué vendes y qué quieres mejorar. Al terminar puedes encontrar una llamada, un recurso o la opción de suscribirte a contenidos.",
   navLinks: [
     { label: "Inicio", href: "/" },
-    { label: "Cómo funciona", href: "/services" },
-    { label: "Proyectos", href: "/#trabajos" },
-    { label: "Sobre RiBuzz", href: "/about" },
-    { label: "Soluciones NFC", href: "/soluciones-nfc" },
+    { label: "Etapas", href: "/etapas" },
+    { label: "Método", href: "/services" },
+    { label: "Casos", href: "/proyectos" },
+    { label: "Equipo", href: "/about" },
     { label: "Diagnóstico", href: "/diagnostico" },
   ],
 } as const;

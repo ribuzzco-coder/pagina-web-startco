@@ -1,6 +1,6 @@
 export const corporatePaths = [
-  "/", "/about", "/services", "/diagnostico", "/contacto", "/regalos",
-  "/proyectos/arkos-wear", "/portafolio", "/landings", "/nfc", "/tarjetas-nfc",
+  "/", "/about", "/services", "/etapas", "/diagnostico", "/contacto", "/regalos",
+  "/proyectos", "/proyectos/arkos-wear", "/portafolio", "/landings", "/nfc", "/tarjetas-nfc",
   "/soluciones-nfc", "/politica-de-privacidad",
 ];
 const companyPages = new Set([...corporatePaths, "/nfc-demo"]);

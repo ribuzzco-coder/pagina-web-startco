@@ -282,8 +282,8 @@ function ChoiceCards<T extends string>({
   );
 }
 
-export function DiagnosticRequestForm({ bookingUrl }: { bookingUrl: string }) {
-  const [form, setForm] = useState<FormState>(initialState);
+export function DiagnosticRequestForm({ bookingUrl, initialContext }: { bookingUrl: string; initialContext?: string }) {
+  const [form, setForm] = useState<FormState>(() => ({ ...initialState, contexto: initialContext ?? "" }));
   const [step, setStep] = useState(0);
   const [status, setStatus] = useState<"idle" | "submitting" | "submitted" | "error">("idle");
   const [routingTier, setRoutingTier] = useState<RoutingTier | null>(null);
@@ -537,12 +537,17 @@ export function DiagnosticRequestForm({ bookingUrl }: { bookingUrl: string }) {
           Agenda la llamada de introducción
         </h3>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#98A0B3] [text-wrap:pretty] sm:text-base">
-          Ya recibimos tu información. Agenda directamente en el calendario y llegamos con contexto
-          para hablar de etapa, bloqueo y alcance.
+          Recibimos tu solicitud. Elige un horario en el calendario para conversar sobre el reto que describiste
+          y valorar qué se podría abordar.
         </p>
-        <a href={bookingUrl} data-funnel-event="booking_click" className="mt-4 inline-block font-semibold text-[#d5baff] underline underline-offset-4">
-          Abrir el calendario de RiBuzz
-        </a>
+        <div className="mt-4 flex flex-wrap gap-x-5 gap-y-3">
+          <a href={bookingUrl} data-funnel-event="booking_click" className="font-semibold text-[#d5baff] underline underline-offset-4">
+            Abrir el calendario de RiBuzz
+          </a>
+          <a href={SITE_CONFIG.whatsappUrl} className="font-semibold text-[#d5baff] underline underline-offset-4">
+            Consultar por WhatsApp
+          </a>
+        </div>
         <div
           ref={bookingContainerRef}
           className="mt-6 h-[780px] w-full min-w-0 rounded-[20px] border border-white/8 bg-white transition-[height] duration-200"

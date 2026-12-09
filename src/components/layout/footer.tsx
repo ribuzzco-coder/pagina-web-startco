@@ -36,11 +36,16 @@ export function Footer() {
             <Link href="/landings" className="underline decoration-white/20 underline-offset-2 hover:text-[#98A0B3]">
               landings
             </Link>{" "}
-            y{" "}
+            ·{" "}
             <Link href="/tarjetas-nfc" className="underline decoration-white/20 underline-offset-2 hover:text-[#98A0B3]">
               tarjetas NFC
             </Link>
-            .
+            {" "}·{" "}
+            <Link href="/soluciones-nfc" className="underline decoration-white/20 underline-offset-2 hover:text-[#98A0B3]">soluciones NFC</Link>
+            {" "}·{" "}
+            <Link href="/activaciones-ferias" className="underline decoration-white/20 underline-offset-2 hover:text-[#98A0B3]">activaciones para ferias</Link>
+            {" "}·{" "}
+            <Link href="/regalos" className="underline decoration-white/20 underline-offset-2 hover:text-[#98A0B3]">regalos</Link>
           </p>
           <p className="mt-3 text-xs text-[#a59ab9]">
             <Link

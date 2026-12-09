@@ -30,10 +30,6 @@ export function MobileMenu({ isOpen, activeHref, onClose }: MobileMenuProps) {
           className="mt-5 flex min-h-12 items-center justify-between rounded-xl bg-[#dfc6f5] px-4 font-semibold text-[#302037] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
           Solicitar diagnóstico <span aria-hidden="true">→</span>
         </Link>
-        <Link href={SITE_CONFIG.giftsPath} onClick={onClose} aria-current={activeHref === SITE_CONFIG.giftsPath ? "page" : undefined}
-          className="mt-2 inline-flex min-h-11 items-center rounded text-sm font-medium text-[#dccce7] underline decoration-[#91779e] underline-offset-4">
-          Regalos y documentos de valor
-        </Link>
       </nav>
     </div>
   );

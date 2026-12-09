@@ -8,8 +8,8 @@ import { createPageMetadata } from "@/lib/metadata";
 import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata = createPageMetadata({
-  title: "Sobre RiBuzz",
-  description: "Conoce cómo RiBuzz trabaja con tu equipo en estrategia, comunicación, contenido y conversión. Explora el papel de cada equipo y el trabajo con marcas.",
+  title: "El equipo de RiBuzz",
+  description: "Conoce cómo trabaja el equipo de crecimiento de RiBuzz con las marcas de producto, desde definir la oferta hasta medir las ventas.",
   path: "/about",
 });
 
@@ -26,9 +26,9 @@ export default function AboutPage() {
         <Container className="grid items-center gap-10 lg:grid-cols-[1fr_.9fr]">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[.16em] text-[#d6b4f4]">Sobre RiBuzz</p>
-            <h1 className="mt-4 max-w-[16ch] font-heading text-5xl font-semibold">Miramos la venta desde el lado de tu cliente.</h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#ded0e6]">Somos el growth partner digital que se sienta con tu equipo a entender por qué alguien se interesa por tu marca, qué le hace dudar y qué necesita para comprar.</p>
-            <div className="mt-7 flex flex-wrap items-center gap-5"><Button href="#equipo">Ver quién hace qué</Button><Link className="underline underline-offset-4" href="#casos">Ver nuestro trabajo</Link></div>
+            <h1 className="mt-4 max-w-[16ch] font-heading text-5xl font-semibold">Un equipo de crecimiento para tu marca.</h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#ded0e6]">Trabajamos con tu equipo para entender qué vende tu marca, quién vuelve a comprar y qué necesita mejorar para dar el siguiente paso.</p>
+            <div className="mt-7 flex flex-wrap items-center gap-5"><Button href="#equipo">Ver quién hace qué</Button><Link className="underline underline-offset-4" href="/proyectos">Ver proyectos</Link></div>
           </div>
           <Link href="/proyectos/arkos-wear" data-funnel-event="case_open" className="group block rotate-[-2deg] rounded-2xl bg-[#e3d1ed] p-3 text-[#291b32] shadow-2xl sm:p-4">
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg"><Image src="/portafolio-comercial/assets/arkos-home-capture.webp" alt="Portada de la tienda de Arkos Wear" fill sizes="(min-width:1024px) 440px, 88vw" className="object-cover object-top motion-safe:transition-transform motion-safe:duration-500 group-hover:scale-[1.025]" /></div>
