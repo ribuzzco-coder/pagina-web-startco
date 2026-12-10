@@ -124,9 +124,30 @@
 .fine + button { margin-top: .7rem; }
 .prototype { width: min(100%, 420px); max-height: 420px; margin-top: .65rem; background: #120919; border-radius: .75rem; }
 
-.ecommerceHero, .ecommercePreview, .ecommerceFlow { display: grid; gap: 1rem; }
+.ecommerceHero, .ecommercePreview { display: grid; gap: 1rem; }
 .ecommerceHero { padding-block: clamp(1.6rem, 5vw, 4rem); align-items: center; }
-.ecommerceCover { min-width: 0; }
+/* The e-commerce page follows the RiBuzz palette independently of Cartagena. */
+.page.ecommercePage {
+  --cream: #e4dff7;
+  --peach: #cec6e0;
+  --muted: #cec6e0;
+  --line: #333044;
+  background: radial-gradient(ellipse at 78% 0%, #1b1530, transparent 32rem), #0b0b10;
+}
+.ecommercePage .primary { background: #6939e2; color: #fff; }
+.ecommercePage .primary:hover { background: #5b2fc9; }
+.ecommercePage .choice:has(input:checked) { background: #21173e; }
+.ecommerceCover {
+  min-width: 0;
+  padding: .65rem;
+  border: 1px solid #333044;
+  border-radius: 1rem;
+  background: #100c20;
+}
+.ecommerceCover .ecommercePhoto { aspect-ratio: 2.25; }
+.ecommerceCover img { filter: saturate(.45); }
+.ecommerceCover figcaption { display: grid; gap: .8rem; padding: .75rem .25rem .5rem; }
+.coverCaption { color: #cec6e0; font-size: .78rem; }
 .ecommercePhoto {
   position: relative;
   aspect-ratio: 1.65;
@@ -148,14 +169,9 @@
 .previewCopy button { margin-top: .95rem; }
 .previewCopy button svg { width: 18px; flex: 0 0 18px; }
 .previewLink { display: flex; width: fit-content; align-items: center; min-height: 44px; color: var(--peach); text-decoration: underline; text-underline-offset: 4px; }
-.ecommerceFlow { margin-block: 1rem .5rem; }
-.ecommerceFlow li { padding: .85rem; border-top: 1px solid #66557f; }
-.ecommerceFlow svg { color: var(--peach); }
-.ecommerceFlow h3 { margin-block: .4rem .2rem; font-size: 1.15rem; font-weight: 700; }
 .writtenContact summary { width: fit-content; padding-block: .8rem; cursor: pointer; color: var(--muted); }
 .writtenContact summary:focus-visible { outline: 2px solid var(--peach); outline-offset: 4px; }
 
 @media (min-width: 740px) {
   .ecommerceHero, .ecommercePreview { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 3rem); }
-  .ecommerceFlow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

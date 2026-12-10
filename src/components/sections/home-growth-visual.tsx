@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useId, useState } from "react";
 
+import { JourneyDiagram } from "@/components/ui/journey-diagram";
+
 import styles from "./home-growth-visual.module.css";
 
 const areas = [
@@ -21,16 +23,17 @@ export function HomeGrowthVisual() {
   return (
     <section className={styles.visual} aria-label="Ejemplo para una marca de producto">
       <div className={styles.stage}>
-        <div className={styles.art}>
-          <Image
-            src="/brand/ribuzz-growth-hero.webp"
-            alt=""
-            preload
-            fill
-            sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 92vw"
-            className={styles.image}
-          />
-          <Image src="/brand/ribuzz-wordmark.png" alt="RiBuzz" width={210} height={38} className={styles.brand} />
+        <div className={styles.diagram}>
+          <div className={styles.diagramTitle}>
+            <Image src="/brand/ribuzz-face.png" alt="" width={32} height={32} />
+            <span>El recorrido de compra</span>
+          </div>
+          <JourneyDiagram label="Recorrido de compra" steps={[
+            { icon: "discover", label: "Descubre" },
+            { icon: "phone", label: "Explora" },
+            { icon: "store", label: "Compra" },
+            { icon: "repeat", label: "Vuelve" },
+          ]} />
         </div>
         <div className={styles.copy} id={panelId} aria-live="polite" aria-atomic="true">
           <h2>{area.question}</h2>

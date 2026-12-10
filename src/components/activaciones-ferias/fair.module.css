@@ -86,8 +86,17 @@
 .headerCta svg, .contactCta svg, .caseCopy > svg { width: 17px; height: 17px; flex: 0 0 17px; }
 .caseCopy > svg { color: var(--accent); }
 
-.heroPhoto { aspect-ratio: 1.55; align-self: center; }
-.heroPhoto img { object-position: center; }
+.heroJourney {
+  align-self: center;
+  min-width: 0;
+  padding: .65rem;
+  border: 1px solid #333044;
+  border-radius: 1rem;
+  background: #100c20;
+}
+.heroJourney figcaption { padding: .9rem .25rem .35rem; }
+.heroPhoto { aspect-ratio: 2; background: #17102e; }
+.heroPhoto img { object-position: center; filter: saturate(.55); }
 .process, .ideas { scroll-margin-top: 1.25rem; }
 .process ol { gap: .8rem; }
 .ideas, .demoSection { border-top: 1px solid var(--line); padding-block: clamp(1.5rem, 4vw, 3.8rem); }

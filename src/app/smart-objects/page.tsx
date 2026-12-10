@@ -4,16 +4,16 @@ import { connection } from "next/server";
 
 import { sectors } from "@/components/smart-objects/content";
 import { EcommercePreview } from "@/components/smart-objects/ecommerce-preview";
-import { FlowIcon } from "@/components/smart-objects/flow-icon";
 import { LeadForm } from "@/components/smart-objects/lead-form";
 import styles from "@/components/smart-objects/landing.module.css";
+import { JourneyDiagram } from "@/components/ui/journey-diagram";
 import { createPageMetadata } from "@/lib/metadata";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { isSmartObjectsCaptureConfigured } from "@/lib/smart-objects-capture";
 import { fairActivationPath, smartObjectsCampaignPaths } from "@/lib/smart-objects-paths";
 import { smartObjectsSupabaseAvailable } from "@/lib/smart-objects-supabase";
 
-const cover = "/images/activaciones-ferias/stand.webp";
+const cover = "/portafolio-comercial/assets/nfc-kynd-front.png";
 const socialImage = "/images/activaciones-ferias/social.jpg";
 const baseMetadata = createPageMetadata({
   path: smartObjectsCampaignPaths["smart-objects"],
@@ -32,7 +32,7 @@ export default async function Page() {
   const automaticAvailable = isSmartObjectsCaptureConfigured() || await smartObjectsSupabaseAvailable();
 
   return (
-    <div className={styles.page}>
+    <div className={`${styles.page} ${styles.ecommercePage}`}>
       <a className={styles.skip} href="#experiencia">Saltar a la demostración</a>
       <header className={styles.header}>
         <div className={styles.nav}>
@@ -59,23 +59,21 @@ export default async function Page() {
           </div>
           <figure className={styles.ecommerceCover}>
             <div className={styles.ecommercePhoto}>
-              <Image src={cover} alt="Concepto de una pieza NFC en un stand de feria" fill sizes="(min-width: 850px) 48vw, 94vw" preload />
+              <Image src={cover} alt="Diseño de una pieza NFC con la identidad de KYND" fill sizes="(min-width: 850px) 46vw, 94vw" preload />
             </div>
-            <figcaption className={styles.fine}>Concepto de activación en feria</figcaption>
+            <figcaption>
+              <span className={styles.coverCaption}>Diseño NFC · KYND</span>
+              <JourneyDiagram label="Cómo funciona Smart Objects" steps={[
+                { icon: "piece", label: "Pieza a medida" },
+                { icon: "tap", label: "Toque o escaneo" },
+                { icon: "store", label: "Tienda online" },
+              ]} />
+            </figcaption>
           </figure>
         </section>
 
         <EcommercePreview />
-
-        <section className={styles.section} aria-labelledby="flow-title">
-          <h2 id="flow-title">Del objeto a la próxima compra</h2>
-          <ol className={styles.ecommerceFlow}>
-            <li><FlowIcon name="piece" /><h3>Diseñamos la pieza</h3><p>Una etiqueta, tarjeta u objeto de mostrador con la identidad de tu marca.</p></li>
-            <li><FlowIcon name="tap" /><h3>El cliente toca o escanea</h3><p>Abre una colección, una guía o un juego desde su celular.</p></li>
-            <li><FlowIcon name="open" /><h3>Tu marca da seguimiento</h3><p>Con su permiso puedes enviar un beneficio por email o WhatsApp y facilitar la recompra.</p></li>
-          </ol>
-          <Link className={styles.previewLink} href={fairActivationPath}>Ver ruletas, raspa y gana y más dinámicas de feria</Link>
-        </section>
+        <Link className={styles.previewLink} href={fairActivationPath}>Ver ruletas, raspa y gana y más dinámicas de feria</Link>
 
         <section className={styles.section} aria-labelledby="portfolio-title">
           <h2 id="portfolio-title">Experiencias digitales publicadas</h2>

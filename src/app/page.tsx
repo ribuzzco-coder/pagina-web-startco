@@ -22,8 +22,6 @@ const stages = [
   { title: "Seguimiento", output: "Qué cambió y qué probaremos después.", team: "Compartes lo que observas en ventas.", ribuzz: "Revisamos contigo las consultas y las ventas para decidir qué ajustar." },
 ] as const;
 
-const purchasePath = ["Oferta", "Mensaje", "Primera compra", "Recompra"] as const;
-
 const buyingQuestions = [
   ["¿Qué revisamos en la primera llamada?", "Conversamos sobre lo que vendes, el canal que más usas y dónde se traba la compra. Con eso podemos hablar de qué priorizar."],
   ["¿Tengo que saber qué está fallando?", "Basta con un ejemplo. Si mucha gente pregunta por WhatsApp y pocas conversaciones terminan en venta, ese recorrido nos sirve para empezar a investigar."],
@@ -40,35 +38,21 @@ export default function HomePage() {
       <section id="home-hero" className="relative -mt-[76px] overflow-hidden bg-[#0b0b10] pt-[76px] text-white">
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(ellipse_at_90%_25%,#351641,transparent_44%),radial-gradient(ellipse_at_24%_100%,#19152c,transparent_52%)]"
+          className="absolute inset-0 bg-[radial-gradient(ellipse_at_85%_20%,#1b1530,transparent_55%)]"
         />
         <Container className="relative grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-[.96fr_1.04fr] lg:gap-12 lg:py-20">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[.14em] text-[#8afffb]">RiBuzz · Crecimiento e-commerce</p>
+            <p className="text-xs font-bold uppercase tracking-[.14em] text-[#cec6e0]">RiBuzz · Crecimiento e-commerce</p>
             <h1 className="mt-4 max-w-[13ch] font-heading text-[clamp(2.8rem,5.6vw,5.65rem)] font-semibold leading-[.96] tracking-[-.055em]">
-              De la primera compra <span className="text-[#eca6ff]">a la recompra.</span>
+              De la primera compra <span className="text-[#cec6e0]">a la recompra.</span>
             </h1>
-            <p className="mt-5 max-w-lg leading-relaxed text-[#ddd3e4] sm:text-lg">Ayudamos a marcas de moda, joyería y otros productos a vender online. Mejoramos tu tienda y conectamos pauta, email y WhatsApp para que más clientes compren y vuelvan.</p>
+            <p className="mt-5 max-w-lg leading-relaxed text-[#ddd3e4] sm:text-lg">Conectamos tu tienda online, pauta, email y WhatsApp para que más clientes compren y vuelvan. Para marcas de moda, joyería y otros productos.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
               <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" size="lg">Agendar llamada</Button>
               <Link href={smartObjectsCampaignPaths["smart-objects"]} data-funnel-event="hero_cta" className="rounded py-3 font-semibold text-[#f2d3ff] underline decoration-[#9278ad] underline-offset-4">Ver Smart Objects</Link>
             </div>
           </div>
           <HomeGrowthVisual />
-        </Container>
-      </section>
-
-      <section className="border-y border-[#44344d] bg-[#15101d] py-10 text-white sm:py-14" aria-labelledby="buying-path">
-        <Container className="grid items-end gap-6 lg:grid-cols-[1fr_.92fr] lg:gap-12">
-          <div>
-            <h2 id="buying-path" className="max-w-xl font-heading text-3xl font-semibold leading-tight tracking-[-.045em] sm:text-4xl">¿Dónde se pierde la próxima venta?</h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-[#e3dbe9]">Revisamos desde cómo descubren tu marca hasta lo que pasa después de comprar.</p>
-          </div>
-          <ol aria-label="Recorrido de compra" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-            {purchasePath.map((step) => (
-              <li key={step} className="border-t border-[#ad7abf] bg-[#22172d] px-3 py-3 text-sm font-semibold text-[#f2e7f7]">{step}</li>
-            ))}
-          </ol>
         </Container>
       </section>
 
@@ -89,7 +73,7 @@ export default function HomePage() {
       <section id="activaciones" className="scroll-mt-24 border-y border-[#51415b] bg-[#171122] py-12 text-white sm:py-16">
         <Container className="grid items-center gap-6 lg:grid-cols-[1fr_auto]">
           <div>
-            <p className="text-sm font-semibold text-[#8afffb]">RiBuzz Smart Objects</p>
+            <p className="text-sm font-semibold text-[#cec6e0]">RiBuzz Smart Objects</p>
             <h2 className="mt-2 font-heading text-3xl font-semibold sm:text-5xl">De tu stand o empaque a tu tienda online.</h2>
             <p className="mt-3 max-w-xl text-[#e3dbe9]">Diseñamos piezas NFC y QR que abren una colección, un juego de feria o una experiencia poscompra desde el celular.</p>
           </div>

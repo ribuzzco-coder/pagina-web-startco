@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FairActivationLab } from "@/components/activaciones-ferias/fair-activation-lab";
 import { FlowIcon } from "@/components/smart-objects/flow-icon";
 import styles from "@/components/activaciones-ferias/fair.module.css";
+import { JourneyDiagram } from "@/components/ui/journey-diagram";
 import { createPageMetadata } from "@/lib/metadata";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { fairActivationPath } from "@/lib/smart-objects-paths";
@@ -109,15 +110,24 @@ export default function FairActivationsPage() {
           <div className={styles.heroCopy}>
             <p className={styles.overline}>RiBuzz · Estrategia y tecnología comercial</p>
             <h1 id="fair-title">Diseñamos dinámicas <em>para tu feria.</em></h1>
-            <p className={styles.intro}>Somos RiBuzz. Ayudamos a marcas de e-commerce a convertir visitas al stand en primeras compras, recompra y contactos a los que puedan dar seguimiento.</p>
+            <p className={styles.intro}>Convierte visitas al stand en contactos para tu e-commerce con juegos digitales y seguimiento por email o WhatsApp.</p>
             <div className={styles.actions}>
               <Link className={styles.primary} href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Agendar llamada</Link>
               <a className={styles.textLink} href="#demo">Probar una demo</a>
             </div>
           </div>
-          <div className={`${styles.photo} ${styles.heroPhoto}`}>
-            <Image src={cover} fill sizes="(min-width: 850px) 45vw, 95vw" alt="Visitante usando el celular junto a una pieza NFC en un stand de feria" preload />
-          </div>
+          <figure className={styles.heroJourney}>
+            <div className={`${styles.photo} ${styles.heroPhoto}`}>
+              <Image src={cover} fill sizes="(min-width: 850px) 45vw, 95vw" alt="Concepto de una activación NFC en un stand de feria" preload />
+            </div>
+            <figcaption>
+              <JourneyDiagram label="Recorrido de la activación" steps={[
+                { icon: "qr", label: "Escanea" },
+                { icon: "gift", label: "Juega" },
+                { icon: "message", label: "Recibe su beneficio" },
+              ]} />
+            </figcaption>
+          </figure>
         </section>
 
         <section id="como-trabajamos" className={styles.process} aria-labelledby="process-title">

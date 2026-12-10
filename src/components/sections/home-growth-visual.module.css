@@ -3,60 +3,44 @@
   width: 100%;
   max-width: 650px;
   margin-inline: auto;
-  border: 1px solid #51415b;
+  border: 1px solid #333044;
   border-radius: 24px;
-  background: #15101b;
+  background: #100c20;
   overflow: hidden;
 }
 
 .stage {
-  position: relative;
   display: grid;
-  align-items: end;
-  min-height: clamp(290px, 34vw, 425px);
-  isolation: isolate;
-  padding: 15px;
+  gap: 1.25rem;
+  padding: clamp(.9rem, 3vw, 1.75rem);
 }
 
-.art {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  background: #1d151c;
+.diagram {
+  display: grid;
+  align-content: center;
+  gap: clamp(1rem, 3vw, 1.9rem);
+  padding: clamp(.65rem, 2vw, 1rem) 0;
 }
 
-.art::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, #0b0b1066, transparent 26%, transparent 54%, #0b0b10b3);
-  content: "";
+.diagramTitle {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  color: #cec6e0;
+  font-size: .88rem;
+  font-weight: 650;
 }
-
-.image {
-  object-fit: cover;
-  object-position: center;
-}
-
-.brand {
-  position: absolute;
-  z-index: 1;
-  top: 33%;
-  left: 50%;
-  width: clamp(125px, 37%, 210px);
-  height: auto;
-  transform: translate(-50%, -50%);
-  filter: drop-shadow(0 3px 14px #080416);
-}
+.diagramTitle img { object-fit: contain; }
 
 .copy {
   position: relative;
-  width: min(100%, 365px);
+  width: 100%;
   min-height: 104px;
   padding: .8rem .9rem .9rem;
-  border: 1px solid #5c4768;
-  border-left: 3px solid #0feffd;
+  border: 1px solid #333044;
+  border-left: 3px solid #a38afa;
   border-radius: 10px;
-  background: #120e17f7;
+  background: #151027;
 }
 
 .copy h2 {
@@ -97,17 +81,16 @@
 
 .controls button[aria-pressed="true"] {
   color: #fff;
-  border-color: #e625ff;
-  background: #261633;
+  border-color: #a38afa;
+  background: #21173e;
   font-weight: 700;
 }
 
 .controls button:focus-visible {
-  outline: 2px solid #0feffd;
+  outline: 2px solid #a38afa;
   outline-offset: -4px;
 }
 
 @media (min-width: 540px) {
-  .stage { padding: 21px; }
   .copy { padding: .96rem 1.12rem; }
 }

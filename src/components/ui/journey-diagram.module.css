@@ -1,0 +1,49 @@
+.diagram {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ribuzz-textPrimary);
+}
+
+.step {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  flex: 1 1 0;
+  align-content: start;
+  justify-items: center;
+  gap: .55rem;
+  min-width: 0;
+  padding-inline: .15rem;
+  text-align: center;
+  font-size: clamp(.68rem, 2.7vw, .9rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.step:not(:last-child)::after {
+  position: absolute;
+  top: 1.375rem;
+  left: calc(50% + 1.375rem);
+  width: calc(100% - 2.75rem);
+  border-top: 1px solid #785fdd;
+  content: "";
+}
+
+.point {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid #785fdd;
+  border-radius: 50%;
+  background: #17102e;
+  color: #cec6e0;
+}
+
+.step:last-child .point {
+  border-color: #cec6e0;
+  background: #2a0c7e;
+  color: #e4dff7;
+}
