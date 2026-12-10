@@ -6,11 +6,12 @@ import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { createPageMetadata } from "@/lib/metadata";
 import { growthAreas, growthStages } from "@/lib/growth-stages";
+import { smartObjectsCampaignPaths } from "@/lib/smart-objects-paths";
 import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata = createPageMetadata({
-  title: "Tu siguiente etapa de ventas en Colombia",
-  description: "Un equipo de crecimiento para marcas de producto en Colombia. Conecta estrategia, contenido, pauta, conversión y datos según tu etapa de ventas.",
+  title: "Crecimiento e-commerce para marcas de moda, joyería y productos",
+  description: "RiBuzz ayuda a marcas de moda, joyería y otros productos a convertir visitas en compras y recompra con estrategia, e-commerce y automatización.",
   path: "/",
 });
 
@@ -43,15 +44,14 @@ export default function HomePage() {
         />
         <Container className="relative grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-[.96fr_1.04fr] lg:gap-12 lg:py-20">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[.14em] text-[#8afffb]">Equipo de crecimiento para marcas de producto</p>
+            <p className="text-xs font-bold uppercase tracking-[.14em] text-[#8afffb]">RiBuzz · Crecimiento e-commerce</p>
             <h1 className="mt-4 max-w-[13ch] font-heading text-[clamp(2.8rem,5.6vw,5.65rem)] font-semibold leading-[.96] tracking-[-.055em]">
-              Tu siguiente etapa <span className="text-[#eca6ff]">de ventas.</span>
+              De la primera compra <span className="text-[#eca6ff]">a la recompra.</span>
             </h1>
-            <p className="mt-5 text-lg font-semibold text-[#faf4fc]">¿Qué frena tus ventas digitales?</p>
-            <p className="mt-2 max-w-lg leading-relaxed text-[#ddd3e4] sm:text-lg">Conectamos estrategia, contenido, pauta, conversión y datos para ayudarte a vender de forma recurrente.</p>
+            <p className="mt-5 max-w-lg leading-relaxed text-[#ddd3e4] sm:text-lg">Ayudamos a marcas de moda, joyería y otros productos a vender online. Mejoramos tu tienda y conectamos pauta, email y WhatsApp para que más clientes compren y vuelvan.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
               <Button href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta" size="lg">Agendar llamada</Button>
-              <Link href="/etapas" data-funnel-event="hero_cta" className="rounded py-3 font-semibold text-[#f2d3ff] underline decoration-[#9278ad] underline-offset-4">Ver las etapas</Link>
+              <Link href={smartObjectsCampaignPaths["smart-objects"]} data-funnel-event="hero_cta" className="rounded py-3 font-semibold text-[#f2d3ff] underline decoration-[#9278ad] underline-offset-4">Ver Smart Objects</Link>
             </div>
           </div>
           <HomeGrowthVisual />
@@ -61,8 +61,8 @@ export default function HomePage() {
       <section className="border-y border-[#44344d] bg-[#15101d] py-10 text-white sm:py-14" aria-labelledby="buying-path">
         <Container className="grid items-end gap-6 lg:grid-cols-[1fr_.92fr] lg:gap-12">
           <div>
-            <h2 id="buying-path" className="max-w-xl font-heading text-3xl font-semibold leading-tight tracking-[-.045em] sm:text-4xl">Si llegan consultas pero no se repiten las compras, revisemos el recorrido.</h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-[#e3dbe9]">Antes de invertir más en contenido o pauta, vemos si el problema está en la oferta, en cómo la explicas o en qué pasa después de la primera venta.</p>
+            <h2 id="buying-path" className="max-w-xl font-heading text-3xl font-semibold leading-tight tracking-[-.045em] sm:text-4xl">¿Dónde se pierde la próxima venta?</h2>
+            <p className="mt-3 max-w-xl leading-relaxed text-[#e3dbe9]">Revisamos desde cómo descubren tu marca hasta lo que pasa después de comprar.</p>
           </div>
           <ol aria-label="Recorrido de compra" className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             {purchasePath.map((step) => (
@@ -83,6 +83,17 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+        </Container>
+      </section>
+
+      <section id="activaciones" className="scroll-mt-24 border-y border-[#51415b] bg-[#171122] py-12 text-white sm:py-16">
+        <Container className="grid items-center gap-6 lg:grid-cols-[1fr_auto]">
+          <div>
+            <p className="text-sm font-semibold text-[#8afffb]">RiBuzz Smart Objects</p>
+            <h2 className="mt-2 font-heading text-3xl font-semibold sm:text-5xl">De tu stand o empaque a tu tienda online.</h2>
+            <p className="mt-3 max-w-xl text-[#e3dbe9]">Diseñamos piezas NFC y QR que abren una colección, un juego de feria o una experiencia poscompra desde el celular.</p>
+          </div>
+          <Link href={smartObjectsCampaignPaths["smart-objects"]} className="inline-flex min-h-11 w-fit items-center font-semibold text-[#f2d3ff] underline underline-offset-4">Explorar Smart Objects <span className="ml-2" aria-hidden="true">↗</span></Link>
         </Container>
       </section>
 

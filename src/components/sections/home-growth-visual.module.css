@@ -18,14 +18,14 @@
   padding: 15px;
 }
 
-.photo {
+.art {
   position: absolute;
   inset: 0;
   overflow: hidden;
   background: #1d151c;
 }
 
-.photo::after {
+.art::after {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, #0b0b1066, transparent 26%, transparent 54%, #0b0b10b3);
@@ -34,21 +34,18 @@
 
 .image {
   object-fit: cover;
-  object-position: 62% center;
+  object-position: center;
 }
 
-.credit {
+.brand {
   position: absolute;
-  top: 14px;
-  left: 14px;
   z-index: 1;
-  margin: 0;
-  padding: .28rem .55rem;
-  border-radius: 5px;
-  color: #f9f5fc;
-  background: #0b0b10e8;
-  font-size: .72rem;
-  font-weight: 650;
+  top: 33%;
+  left: 50%;
+  width: clamp(125px, 37%, 210px);
+  height: auto;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 3px 14px #080416);
 }
 
 .copy {
@@ -112,6 +109,5 @@
 
 @media (min-width: 540px) {
   .stage { padding: 21px; }
-  .credit { top: 20px; left: 20px; }
   .copy { padding: .96rem 1.12rem; }
 }

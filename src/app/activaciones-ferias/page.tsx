@@ -99,7 +99,7 @@ export default function FairActivationsPage() {
           <nav aria-label="Activaciones para ferias">
             <a className={styles.processNav} href="#como-trabajamos">Cómo trabajamos</a>
             <a className={styles.casesNav} href="#casos">Casos</a>
-            <a className={styles.headerCta} href={contact.href}>Hablemos <FlowIcon name="open" /></a>
+            <Link className={styles.headerCta} href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Agendar llamada</Link>
           </nav>
         </div>
       </header>
@@ -111,7 +111,7 @@ export default function FairActivationsPage() {
             <h1 id="fair-title">Diseñamos dinámicas <em>para tu feria.</em></h1>
             <p className={styles.intro}>Somos RiBuzz. Ayudamos a marcas de e-commerce a convertir visitas al stand en primeras compras, recompra y contactos a los que puedan dar seguimiento.</p>
             <div className={styles.actions}>
-              <a className={styles.primary} href="#dinamicas">Explorar dinámicas <FlowIcon name="arrow" /></a>
+              <Link className={styles.primary} href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Agendar llamada</Link>
               <a className={styles.textLink} href="#demo">Probar una demo</a>
             </div>
           </div>
@@ -149,14 +149,17 @@ export default function FairActivationsPage() {
             <h2 id="contact-title">¿Qué activamos en tu próxima feria?</h2>
             <p>Cuéntanos qué vendes, cuándo es la feria y si buscas primeras compras o recompra.</p>
           </div>
-          <a className={styles.contactCta} href={contact.href}>Hablar por WhatsApp <FlowIcon name="open" /></a>
+          <div className={styles.actions}>
+            <Link className={styles.contactCta} href={SITE_CONFIG.diagnosisPath} data-funnel-event="diagnostic_cta">Agendar llamada</Link>
+            <a className={styles.textLink} href={contact.href}>Consultar por WhatsApp</a>
+          </div>
         </section>
       </div>
 
       <footer className={styles.footer}>
         <div className={styles.wrap}>
           <Link href="/">RiBuzz</Link>
-          <Link href="/experiencia-nfc">Experiencia NFC</Link>
+          <Link href="/smart-objects">Smart Objects</Link>
           <Link href="/politica-de-privacidad">Privacidad</Link>
         </div>
       </footer>

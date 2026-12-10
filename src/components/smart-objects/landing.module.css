@@ -123,3 +123,39 @@
 .concept h3 { font-size: clamp(.73rem, 2vw, 1rem); line-height: 1.18; }
 .fine + button { margin-top: .7rem; }
 .prototype { width: min(100%, 420px); max-height: 420px; margin-top: .65rem; background: #120919; border-radius: .75rem; }
+
+.ecommerceHero, .ecommercePreview, .ecommerceFlow { display: grid; gap: 1rem; }
+.ecommerceHero { padding-block: clamp(1.6rem, 5vw, 4rem); align-items: center; }
+.ecommerceCover { min-width: 0; }
+.ecommercePhoto {
+  position: relative;
+  aspect-ratio: 1.65;
+  overflow: hidden;
+  border-radius: .85rem;
+  background: #35233e;
+}
+.ecommercePhoto img { object-fit: cover; }
+
+.ecommercePreview {
+  margin-top: .9rem;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #1b112e;
+}
+.previewCopy { padding: .4rem .55rem .75rem; align-self: center; }
+.previewCopy h3 { margin-block: .3rem; font-size: clamp(1.2rem, 3vw, 1.8rem); font-weight: 700; }
+.previewCopy button { margin-top: .95rem; }
+.previewCopy button svg { width: 18px; flex: 0 0 18px; }
+.previewLink { display: flex; width: fit-content; align-items: center; min-height: 44px; color: var(--peach); text-decoration: underline; text-underline-offset: 4px; }
+.ecommerceFlow { margin-block: 1rem .5rem; }
+.ecommerceFlow li { padding: .85rem; border-top: 1px solid #66557f; }
+.ecommerceFlow svg { color: var(--peach); }
+.ecommerceFlow h3 { margin-block: .4rem .2rem; font-size: 1.15rem; font-weight: 700; }
+.writtenContact summary { width: fit-content; padding-block: .8rem; cursor: pointer; color: var(--muted); }
+.writtenContact summary:focus-visible { outline: 2px solid var(--peach); outline-offset: 4px; }
+
+@media (min-width: 740px) {
+  .ecommerceHero, .ecommercePreview { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 3rem); }
+  .ecommerceFlow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

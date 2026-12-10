@@ -21,16 +21,17 @@ export function HomeGrowthVisual() {
   return (
     <section className={styles.visual} aria-label="Ejemplo para una marca de producto">
       <div className={styles.stage}>
-        <figure className={styles.photo}>
+        <div className={styles.art}>
           <Image
-            src="/images/biondaymora/site/hero-2026-desktop.jpg"
-            alt="Fotografía de campaña de Bionda y Mora"
+            src="/brand/ribuzz-growth-hero.webp"
+            alt=""
+            preload
             fill
             sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 92vw"
             className={styles.image}
           />
-          <figcaption className={styles.credit}>Campaña Bionda y Mora</figcaption>
-        </figure>
+          <Image src="/brand/ribuzz-wordmark.png" alt="RiBuzz" width={210} height={38} className={styles.brand} />
+        </div>
         <div className={styles.copy} id={panelId} aria-live="polite" aria-atomic="true">
           <h2>{area.question}</h2>
           <p>{area.example}</p>
