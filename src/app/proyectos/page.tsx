@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HeroTopics } from "@/components/sections/hero-topics";
 import { PurchaseFunnelExample } from "@/components/sections/purchase-funnel-example";
 import { FeaturedProjects } from "@/components/sections/featured-projects";
 import { Button } from "@/components/ui/button";
@@ -34,15 +35,18 @@ export default async function ProjectsPage({ searchParams }: { searchParams: Pro
   return (
     <>
       <section className="bg-[#100a20] py-12 text-white sm:py-20">
-        <Container>
-          <h1 className="max-w-4xl font-heading text-4xl font-semibold leading-tight tracking-[-.05em] sm:text-6xl">
-            El trabajo detrás de una mejor experiencia de compra
-          </h1>
-          <p className="mt-5 max-w-xl text-[#e3dbe9]">Explora el reto de cada marca y las decisiones que tomamos para que sus clientes pudieran entender, elegir o comprar con más facilidad.</p>
-          <nav aria-label="Explorar casos" className="mt-6 flex flex-wrap gap-3">
-            <Button href="#trabajos">Ver proyectos de clientes</Button>
-            <Button href="#demos" variant="secondary">Probar experiencias</Button>
-          </nav>
+        <Container className="grid items-center gap-7 lg:grid-cols-[1fr_.85fr] lg:gap-12">
+          <div>
+            <h1 className="max-w-4xl font-heading text-4xl font-semibold leading-tight tracking-[-.05em] sm:text-6xl">
+              El trabajo detrás de una mejor experiencia de compra
+            </h1>
+            <p className="mt-5 max-w-xl text-[#e3dbe9]">Explora el reto de cada marca y las decisiones que tomamos para que sus clientes pudieran entender, elegir o comprar con más facilidad.</p>
+          </div>
+          <HeroTopics label="Explora proyectos RiBuzz" topics={[
+            { label: "Casos", icon: "open", title: "Conoce el reto detrás de cada proyecto", detail: "Mira qué necesitaba la marca y qué solución se construyó.", href: "#trabajos", action: "Explorar casos" },
+            { label: "Demos", icon: "gift", title: "Vive la experiencia del cliente", detail: "Prueba un juego de feria o una interacción NFC.", href: "#demos", action: "Probar experiencias" },
+            { label: "Embudo", icon: "store", title: "Encuentra el paso que frena la compra", detail: "Explora cómo leemos visitas, carrito y compra con un ejemplo.", href: "#ejemplo-embudo", action: "Probar el embudo" },
+          ]} />
         </Container>
       </section>
       <FeaturedProjects suggestedProject={example?.project} reason={example?.reason} />
@@ -60,7 +64,7 @@ export default async function ProjectsPage({ searchParams }: { searchParams: Pro
           </ul>
         </Container>
       </section>
-      <section aria-labelledby="example-funnel-title" className="bg-[#e6daf2] py-12 text-[#261d2c] sm:py-16">
+      <section id="ejemplo-embudo" aria-labelledby="example-funnel-title" className="scroll-mt-24 bg-[#e6daf2] py-12 text-[#261d2c] sm:py-16">
         <Container>
           <h2 id="example-funnel-title" className="font-heading text-3xl font-semibold sm:text-5xl">¿En qué paso se pierde la compra?</h2>
           <p className="mb-6 mt-3 max-w-2xl">Prueba cómo leemos un embudo de tienda. Las cifras son ficticias y sirven para explicar la medición.</p>

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { HeroTopics } from "@/components/sections/hero-topics";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { createPageMetadata } from "@/lib/metadata";
@@ -92,10 +92,11 @@ export default function ServicesPage() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_15%,rgba(108,67,239,.3),transparent_50%),linear-gradient(140deg,#08051b,#140b31)]" />
       <Container className="relative grid gap-12 py-20 lg:grid-cols-[1fr_.8fr] lg:items-center lg:py-28">
         <div><p className="font-heading text-xs font-semibold uppercase tracking-[.18em] text-[#bcaaff]">Cómo trabajamos</p><h1 className="mt-5 max-w-3xl font-heading text-5xl font-semibold leading-[.98] tracking-[-.055em] text-white sm:text-6xl">Primero entendemos. Después construimos y medimos.</h1><p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#c9c1d9]">Partimos de una situación que tu equipo reconoce. Si la gente pregunta por un producto y luego se va, revisamos qué vio y qué respuesta recibió. Elegimos un cambio, lo probamos y vemos qué pasó con la venta.</p><div className="mt-8 flex flex-wrap gap-3"><Button href={SITE_CONFIG.diagnosisPath} size="lg" variant="shimmer">Agendar llamada</Button><Button href="#necesidad" size="lg" variant="secondary">Ver qué podemos resolver</Button></div></div>
-        <Link href="/proyectos/arkos-wear" data-funnel-event="case_open" className="block overflow-hidden rounded-xl border border-white/20 bg-[#1c1429] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d6c1ff]">
-          <Image src="/portafolio-comercial/assets/arkos-home-capture.webp" alt="Portada de la tienda de Arkos Wear" width={1280} height={880} sizes="(min-width: 1024px) 450px, 92vw" className="h-auto w-full" />
-          <div className="p-5"><p className="text-xs uppercase tracking-[.16em] text-[#c5a8f1]">Estrategia aplicada</p><p className="mt-1 font-heading text-xl font-semibold text-white">Arkos Wear · Una propuesta para contar cómo cambia una camiseta con la luz ↗</p></div>
-        </Link>
+        <HeroTopics label="Explora el método RiBuzz" topics={[
+          { label: "Diagnóstico", icon: "discover", title: "Encuentra el primer cambio que vale la pena", detail: "Revisamos tu oferta, tus canales y lo que ocurre antes de la compra.", href: "#necesidad", action: "Identifica tu reto" },
+          { label: "Plan", icon: "message", title: "Decide qué probar y con qué criterio", detail: "Acordamos qué se entrega, quién lo hace y cómo sabremos si funcionó.", href: "#fundamentos", action: "Recorre el método" },
+          { label: "Medición", icon: "repeat", title: "Mira qué cambió en la venta", detail: "Contrastamos consultas, pedidos y recompra para elegir el siguiente ajuste.", href: "#medicion", action: "Ver qué medimos" },
+        ]} />
       </Container>
     </section>
 

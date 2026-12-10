@@ -72,6 +72,7 @@ export function Footer() {
                   {link.label}
                 </Link>
               ))}
+              <Link href="/smart-objects" className="block text-sm text-[#cdb8e0] hover:underline">Smart Objects</Link>
               <Link href="/#para-quien" className="block text-sm text-[#cdb8e0] hover:underline">¿RiBuzz es para mi marca?</Link>
               <Link href="/#antes-de-decidir" className="block text-sm text-[#cdb8e0] hover:underline">Preguntas antes de empezar</Link>
             </div>

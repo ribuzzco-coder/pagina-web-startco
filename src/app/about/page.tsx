@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { HeroTopics } from "@/components/sections/hero-topics";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { featuredProjects } from "@/lib/featured-projects";
@@ -30,10 +31,11 @@ export default function AboutPage() {
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#ded0e6]">Trabajamos con tu equipo para entender qué vende tu marca, quién vuelve a comprar y qué necesita mejorar para dar el siguiente paso.</p>
             <div className="mt-7 flex flex-wrap items-center gap-5"><Button href="#equipo">Ver quién hace qué</Button><Link className="underline underline-offset-4" href="/proyectos">Ver proyectos</Link></div>
           </div>
-          <Link href="/proyectos/arkos-wear" data-funnel-event="case_open" className="group block rotate-[-2deg] rounded-2xl bg-[#e3d1ed] p-3 text-[#291b32] shadow-2xl sm:p-4">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-lg"><Image src="/portafolio-comercial/assets/arkos-home-capture.webp" alt="Portada de la tienda de Arkos Wear" fill sizes="(min-width:1024px) 440px, 88vw" className="object-cover object-top motion-safe:transition-transform motion-safe:duration-500 group-hover:scale-[1.025]" /></div>
-            <div className="flex items-end justify-between gap-4 px-1 pt-3"><div><span className="text-xs uppercase tracking-widest">Dirección de marca</span><strong className="block font-heading text-2xl">Arkos Wear</strong></div><span className="text-sm font-semibold underline">Ver caso ↗</span></div>
-          </Link>
+          <HeroTopics label="Explora el equipo RiBuzz" topics={[
+            { label: "Estrategia", icon: "discover", title: "Tu equipo conoce al cliente", detail: "Tomamos lo que ya sabes de tus ventas y elegimos juntos qué atender primero.", href: "#equipo", action: "Ver quién hace qué" },
+            { label: "Ejecución", icon: "tap", title: "RiBuzz convierte la decisión en una prueba", detail: "Diseñamos la página, el mensaje o la experiencia y tu equipo valida que refleje tu oferta.", href: "#equipo", action: "Explorar la colaboración" },
+            { label: "Casos", icon: "open", title: "Mira qué construimos con otras marcas", detail: "Explora los retos y entregables de proyectos publicados.", href: "#casos", action: "Ver proyectos" },
+          ]} />
         </Container>
       </section>
       <section id="equipo" className="scroll-mt-20 bg-[#f5f0eb] py-16 text-[#261b2b] sm:py-24">

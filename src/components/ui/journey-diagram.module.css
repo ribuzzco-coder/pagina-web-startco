@@ -42,7 +42,8 @@
   color: #cec6e0;
 }
 
-.step:last-child .point {
+.step[data-static]:last-child .point,
+.step[aria-current="step"] .point {
   border-color: #cec6e0;
   background: #2a0c7e;
   color: #e4dff7;

@@ -8,11 +8,11 @@ type JourneyStep = {
   label: string;
 };
 
-export function JourneyDiagram({ label, steps }: { label: string; steps: readonly JourneyStep[] }) {
+export function JourneyDiagram({ label, steps, activeStep }: { label: string; steps: readonly JourneyStep[]; activeStep?: number }) {
   return (
     <ol aria-label={label} className={styles.diagram}>
-      {steps.map((step) => (
-        <li key={step.label} className={styles.step}>
+      {steps.map((step, index) => (
+        <li key={step.label} className={styles.step} aria-current={activeStep === index ? "step" : undefined} data-static={activeStep === undefined || undefined}>
           <span className={styles.point}><FlowIcon name={step.icon} /></span>
           <span>{step.label}</span>
         </li>
