@@ -987,16 +987,42 @@
   {
     "rank": 35,
     "name": "Palms Capra",
-    "category": "Moda Mujer",
+    "category": "Moda Hombre",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://www.palmscapra.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://www.palmscapra.com/",
+      "https://www.palmscapra.com/pages/about-us",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#e9e3d9",
+      "ink": "#292723",
+      "accent": "#6c7556",
+      "surface": "#f8f5ee",
+      "eyebrow": "Made in Colombia · contemporary menswear",
+      "headline": "Un look que te acompaña de la reunión al plan.",
+      "body": "Prendas contemporáneas con confección colombiana para moverte entre días casuales, trabajo y celebraciones.",
+      "cta": "Armar mi look",
+      "experienceTitle": "¿Qué plan tienes por delante?",
+      "experiencePrompt": "Elige el contexto y explora prendas a partir de ahí.",
+      "options": [
+        "Día casual",
+        "Reunión o evento",
+        "Un básico para rotar"
+      ],
+      "recommendations": [
+        "Descubre camisetas, knits y piezas fáciles para el día a día.",
+        "Explora chaquetas, polos y prendas con una silueta más pulida.",
+        "Mira esenciales para combinar en más de un plan."
+      ],
+      "note": "Concepto basado en las categorías y narrativa pública de Palms Capra; ajustar el catálogo a las colecciones vigentes al entregar."
+    }
   },
   {
     "rank": 36,
@@ -1155,16 +1181,42 @@
   {
     "rank": 44,
     "name": "Verdelimón",
-    "category": "Moda Mujer",
+    "category": "Swimwear",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://verdelimon.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://verdelimon.com.co/",
+      "https://verdelimon.com.co/pages/contact",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e6efe5",
+      "ink": "#2e3c31",
+      "accent": "#5a7950",
+      "surface": "#f8fbf4",
+      "eyebrow": "Swimwear & resortwear · Colombia",
+      "headline": "Tu próxima escapada empieza con un buen color.",
+      "body": "Bikinis, enterizos y prendas resort para llevar el universo de Verdelimón de la playa a otros momentos del viaje.",
+      "cta": "Planear mi look",
+      "experienceTitle": "¿Cuál es tu siguiente destino?",
+      "experiencePrompt": "Elige el escenario para explorar prendas y accesorios.",
+      "options": [
+        "Mar y playa",
+        "Piscina y descanso",
+        "Un viaje que pide versatilidad"
+      ],
+      "recommendations": [
+        "Descubre bikinis y enterizos para tu día junto al mar.",
+        "Explora sólidos y prints para descansar al sol.",
+        "Mira prendas y accesorios resort que complementan el swimwear."
+      ],
+      "note": "La tienda organiza swimwear, resortwear, accesorios y líneas infantiles; el concepto ayuda a navegar por el plan de uso."
+    }
   },
   {
     "rank": 45,
@@ -1287,13 +1339,39 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://www.kellybellodesign.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://www.kellybellodesign.com.co/",
+      "https://www.kellybellodesign.com.co/pages/about",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f4efe4",
+      "ink": "#30271e",
+      "accent": "#ae8950",
+      "surface": "#fffaf1",
+      "eyebrow": "Joyería fina personalizada",
+      "headline": "Marca con una joya los momentos que importan.",
+      "body": "Una experiencia para explorar piezas de joyería fina y descubrir opciones personalizadas para convertir un momento en algo que permanece.",
+      "cta": "Diseñar una pieza",
+      "experienceTitle": "¿Qué momento quieres celebrar?",
+      "experiencePrompt": "Elige una intención para comenzar a explorar.",
+      "options": [
+        "Un nuevo comienzo",
+        "Una promesa importante",
+        "Un regalo para mí"
+      ],
+      "recommendations": [
+        "Descubre piezas delicadas para marcar un momento especial.",
+        "Explora joyas personalizadas y anillos para celebrar una promesa.",
+        "Encuentra una pieza que puedas llevar como un gesto propio."
+      ],
+      "note": "La marca habla de joyas para celebrar momentos importantes y ofrece personalización; diseños, piedras y tiempos deben confirmarse con su equipo."
+    }
   },
   {
     "rank": 53,
@@ -1484,12 +1562,38 @@
     "name": "Sofía del Mar",
     "category": "Swimwear",
     "score": 83,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/sofiadelmar.sw/",
+    "website": "https://sofiadelmar.co/",
+    "confidence": "media",
+    "researchStatus": "parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/sofiadelmar.sw/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e2f0ef",
+      "ink": "#183b3d",
+      "accent": "#2b8d8c",
+      "surface": "#f7ffff",
+      "eyebrow": "Swimwear · made in Colombia",
+      "headline": "Elige el mood. El mar pone el resto.",
+      "body": "Una ruta para descubrir vestidos de baño y prendas de playa según el tipo de plan que tienes en mente.",
+      "cta": "Encontrar mi swim look",
+      "experienceTitle": "¿Qué tipo de día estás planeando?",
+      "experiencePrompt": "Escoge un plan y explora las colecciones desde ese mood.",
+      "options": [
+        "Pausa junto al mar",
+        "Un viaje con muchos planes",
+        "Quiero una pieza que destaque"
+      ],
+      "recommendations": [
+        "Busca una pieza cómoda para desconectarte y disfrutar.",
+        "Explora conjuntos fáciles de combinar para empacar ligero.",
+        "Descubre estampados y siluetas con más presencia."
+      ],
+      "note": "El perfil de Instagram enlaza a sofiadelmar.co; confirmar que esa web sigue activa y corresponde al catálogo de la marca antes de entregar."
+    }
   },
   {
     "rank": 69,
