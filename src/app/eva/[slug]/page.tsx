@@ -103,6 +103,17 @@ export default function EvaBrandPage() {
   const heroImage = brand.heroImage || assets?.heroImage;
   const logoImage = assets?.logoImage;
   const featuredProducts: { url: string; name: string; href: string; price?: string }[] = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
+  const nntRoutes = [
+    "https://www.nntlab.com.co/collections/colombia",
+    "https://www.nntlab.com.co/products/santal",
+    "https://www.nntlab.com.co/products/signature-scents-discovery-set",
+  ];
+  const recommendationLinks = brand.name === "NNT Lab"
+    ? nntRoutes
+    : profile.options.map(() => channels[0]?.href ?? "");
+  const primaryCtaHref = brand.name === "NNT Lab"
+    ? "https://www.nntlab.com.co/collections/perfumes"
+    : channels[0]?.href;
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -146,7 +157,7 @@ export default function EvaBrandPage() {
                 <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
                 <h1 className="mt-2 max-w-[18rem] text-[1.8rem] font-semibold leading-[1.02] tracking-[-.035em]">{profile.headline}</h1>
                 
-                {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
+                {primaryCtaHref&&<a href={primaryCtaHref} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
               </div>
               <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">0{brand.rank} / EVA</span>
             </div>
@@ -215,7 +226,7 @@ export default function EvaBrandPage() {
         </div>
         {choice!==null&&<div className="mt-4 border-l-2 px-4 py-3" style={{borderColor:profile.accent,background:`${profile.accent}0C`}}>
           <p className="text-sm leading-5">{profile.recommendations[choice]}</p>
-          {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Seguir explorando ↗</a>}
+          {recommendationLinks[choice]&&<a href={recommendationLinks[choice]} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>{brand.name === "NNT Lab" ? "Ver esta ruta en NNT LAB ↗" : "Seguir explorando ↗"}</a>}
         </div>}
       </section>
 
