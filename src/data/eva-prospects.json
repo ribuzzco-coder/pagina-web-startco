@@ -7697,5 +7697,114 @@
       }
     ],
     "imageCurationStatus": "seleccionada-fuente-oficial"
+  },
+  {
+    "rank": 102,
+    "name": "Melon Drop",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "https://www.instagram.com/melondrop.sport/",
+    "website": "https://melondrop.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
+    "attendanceStatus": "pendiente-confirmacion-de-stand",
+    "evidence": [
+      "https://melondrop.co/",
+      "https://melondrop.co/collections/catalogo-mujer",
+      "https://www.instagram.com/melondrop.sport/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f2e632",
+      "ink": "#111111",
+      "accent": "#131313",
+      "surface": "#fffef2",
+      "eyebrow": "Sportwear colombiano · hecho para moverte",
+      "headline": "Tu próxima versión empieza en movimiento.",
+      "body": "Prendas deportivas para mujeres que compiten, se exigen y disfrutan. Encuentra una pieza que te siga el ritmo, dentro y fuera del entrenamiento.",
+      "cta": "Explorar la colección",
+      "experienceTitle": "¿Qué plan tienes en mente?",
+      "experiencePrompt": "Elige el momento que quieres vestir y descubre una ruta para empezar.",
+      "options": [
+        "Entrenar con toda",
+        "Un look que se mueve contigo",
+        "Explorar los favoritos"
+      ],
+      "recommendations": [
+        "Prendas cómodas para entrenar con libertad y sentirte invencible.",
+        "Siluetas versátiles para llevar el movimiento más allá del entrenamiento.",
+        "Descubre los favoritos de Melon Drop y encuentra tu próxima pieza."
+      ],
+      "note": "Concepto de RiBuzz construido a partir del lenguaje, catálogo y recursos visuales publicados por Melon Drop."
+    },
+    "imageSource": "https://melondrop.co/",
+    "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial",
+    "curatedHeroImage": "https://melondrop.co/cdn/shop/files/Banner_Amarillo.png?v=1778627189&width=1600",
+    "heroImage": "https://melondrop.co/cdn/shop/files/Banner_Amarillo.png?v=1778627189&width=1600",
+    "curatedGallery": [
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaLamiamarilla2.png?v=1788733054&width=1400",
+        "alt": "Falda Lami Amarilla · Melon Drop"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/MeshBlack2.png?v=1794975382&width=1400",
+        "alt": "Camiseta Black Mesh · Melon Drop"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaBasketOlive2.png?v=1788742761&width=1400",
+        "alt": "Falda Basket Olive · Melon Drop"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/Flow_Navy_1.png?v=1794888788&width=1400",
+        "alt": "Cortavientos Flow Navy · Melon Drop"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaBlancaRayaNegra2_065c6e80-2135-4d91-98fb-1da214da40be.png?v=1794887467&width=1400",
+        "alt": "Falda Lami Black Stripe · Melon Drop"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/DSC_0854.jpg?width=1400",
+        "alt": "Colección Melon Drop"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaLamiamarilla2.png?v=1788733054&width=1400",
+        "name": "Falda Lami Amarilla",
+        "href": "https://melondrop.co/products/falda-lami-amarilla-1",
+        "price": "$169.990"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/MeshBlack2.png?v=1794975382&width=1400",
+        "name": "Camiseta Black Mesh",
+        "href": "https://melondrop.co/products/camiseta-cuadrada-verde-copy",
+        "price": "$119.990"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaBasketOlive2.png?v=1788742761&width=1400",
+        "name": "Falda Basket Olive",
+        "href": "https://melondrop.co/products/falda-basket-olive",
+        "price": "$169.990"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/Flow_Navy_1.png?v=1794888788&width=1400",
+        "name": "Cortavientos Flow Navy",
+        "href": "https://melondrop.co/products/cortavientos-flow-offwhite-copy",
+        "price": "$219.990"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaBlancaRayaNegra2_065c6e80-2135-4d91-98fb-1da214da40be.png?v=1794887467&width=1400",
+        "name": "Falda Lami Black Stripe",
+        "href": "https://melondrop.co/products/falda-lami-amarilla-copy",
+        "price": "$169.990"
+      },
+      {
+        "url": "https://melondrop.co/cdn/shop/files/FaldaVino2.png?v=1794887711&width=1400",
+        "name": "Falda Oland Wine Stripe",
+        "href": "https://melondrop.co/products/falda-lami-black-stripe-copy",
+        "price": "$169.990"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-y-revisada-fuente-oficial"
   }
 ]
