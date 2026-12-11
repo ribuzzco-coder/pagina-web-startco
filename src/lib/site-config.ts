@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
     "RiBuzz es un equipo de crecimiento para marcas de producto. Trabajamos contigo en estrategia, contenido, pauta, conversión y datos.",
   wordmark: "/brand/ribuzz-wordmark.png",
   logoMark: "/ribuzz-mark.png",
-  ogImagePlaceholder: "/opengraph-image",
+  ogImagePlaceholder: "/brand/ribuzz-lockup.png",
   contactEmail: "ribuzzco@gmail.com",
   whatsappUrl: "https://wa.me/573332541346",
   instagramUrl: "https://www.instagram.com/ribuzzco/",
