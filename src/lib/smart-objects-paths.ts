@@ -8,5 +8,9 @@ export const smartObjectsCampaignPaths = {
 export const smartObjectsPaths: readonly string[] = Object.values(smartObjectsCampaignPaths);
 
 export function hasStandaloneLandingLayout(path: string) {
-  return path === fairActivationPath || smartObjectsPaths.includes(path);
+  return (
+    path === fairActivationPath ||
+    smartObjectsPaths.includes(path) ||
+    (path.startsWith("/eva/") && path.length > "/eva/".length)
+  );
 }
