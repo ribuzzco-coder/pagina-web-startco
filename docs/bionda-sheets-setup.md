@@ -41,3 +41,10 @@ Para el flash sale, filtra únicamente `Autorización WhatsApp = Sí`. El correo
 El botón de redención abre el WhatsApp de la marca (+57 315 382 7248) con premio, código y fecha límite prellenados. La persona debe enviar el mensaje. La vigencia comunicada es desde la participación hasta el 31 de enero de 2027.
 
 Para distinguir ubicaciones de la feria, usa enlaces como `/biondaymora/regalo?qr=entrada` o `?qr=stand`. Solo se guarda el parámetro `qr` (hasta 50 caracteres alfanuméricos, guiones o guion bajo). La talla de calzado se pide opcionalmente para segmentar la liquidación por disponibilidad.
+
+
+## Pestaña independiente de LaMachaMex
+
+La experiencia de LaMachaMex usa el mismo archivo de Sheets, pero escribe únicamente en la pestaña `LaMachaMex`, separada de los registros de Bionda y Mora. La pestaña recibe fecha, nombre, correo, celular, sabor de interés, muestra propuesta, consentimiento a RiBuzz, fecha y versión del consentimiento y origen.
+
+El receptor de Apps Script `docs/bionda-gift-leads.gs` acepta la marca `lamachamex` y enruta esos registros a esa pestaña. La muestra se guarda como propuesta y no representa premio confirmado ni redimible. Para que la conexión se active, la nueva versión del Apps Script debe publicarse conservando la URL existente en `BIONDA_SHEETS_WEBHOOK_URL`.
