@@ -176,17 +176,17 @@ export default function EvaBrandPage() {
   return <main className="min-h-screen text-[#1d1a13]" style={{background:profile.background,fontFamily:"var(--font-jost), sans-serif"}}>
     <div className={brand.name === "LaMachaMex" ? "mx-auto min-h-screen w-full max-w-[480px] shadow-[0_24px_80px_rgba(46,39,26,0.12)]" : "mx-auto min-h-screen w-full max-w-[1280px] overflow-hidden shadow-[0_32px_100px_rgba(28,25,20,.14)]"} style={{background:profile.surface,color:profile.ink}}>
       <section id="inicio" className="relative">
-        <div className="relative overflow-hidden px-4 pb-5 pt-4" style={{background:profile.background}}>
+        <div className="relative overflow-hidden px-5 pb-5 pt-4 sm:px-4" style={{background:profile.background}}>
           <div className="absolute inset-0 opacity-50" style={{background:`linear-gradient(135deg, ${profile.surface} 0%, ${profile.background} 48%, ${profile.accent} 150%)`}} />
-          <div className="relative grid min-h-[68svh] grid-cols-[.72fr_1fr] grid-rows-[auto_1fr] gap-3">
-            <div className="col-span-2 flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <span className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</span>
-                <span className="h-px w-8" style={{background:`${profile.accent}66`}} />
+          <div className="relative grid min-h-[68svh] grid-cols-1 grid-rows-[auto_1fr] gap-3 sm:grid-cols-[.72fr_1fr]">
+            <div className="col-span-1 flex min-w-0 items-center justify-between sm:col-span-2">
+              <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+                <span className="min-w-0 truncate text-[.58rem] font-bold uppercase tracking-[.16em] sm:text-[.66rem] sm:tracking-[.22em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</span>
+                <span className="hidden h-px w-8 sm:block" style={{background:`${profile.accent}66`}} />
               </div>
-              {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-32 object-contain" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
+              {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-24 object-contain sm:max-w-32" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
-            <div className={"relative col-span-2 overflow-hidden "+(brand.name === "BSOUL" ? "aspect-[9/16] min-h-[31rem] max-h-[40rem] rounded-[1.25rem] sm:aspect-auto sm:min-h-[23rem] sm:max-h-none sm:rounded-[45%_45%_1.25rem_1.25rem]" : "min-h-[23rem] "+art.shape)} style={{background:profile.surface,borderRadius:brand.name === "BSOUL" ? undefined : art.radius}}>
+            <div className={"relative col-span-1 mx-auto w-full overflow-hidden sm:col-span-2 "+(brand.name === "BSOUL" ? "aspect-[9/16] min-h-[31rem] max-h-[40rem] rounded-[1.25rem] sm:aspect-auto sm:min-h-[23rem] sm:max-h-none sm:rounded-[45%_45%_1.25rem_1.25rem]" : "min-h-[23rem] "+art.shape)} style={{background:profile.surface,borderRadius:brand.name === "BSOUL" ? undefined : art.radius}}>
               {heroImage ? <picture className="absolute inset-0 h-full w-full">{brand.curatedHeroImageMobile&&<source media="(max-width: 749px)" srcSet={brand.curatedHeroImageMobile}/>}<img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/></picture> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
