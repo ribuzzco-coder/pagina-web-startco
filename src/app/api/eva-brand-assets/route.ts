@@ -49,7 +49,7 @@ function readIdentity(html: string, sourceUrl: string) {
     const label = (item.alt ?? item.title ?? "").replace(/\s+/g, " ").trim();
     const signature = [url ?? "", label, item.class ?? "", item.id ?? ""].join(" ").toLowerCase();
     return { url, alt: label, width: Number(item.width ?? 0), signature };
-  }).filter((item) => item.url && !/(logo|icon|avatar|sprite|pixel|tracking|placeholder|badge|payment)/i.test(item.signature) && !/\.svg(?:[?#]|$)/i.test(item.url));
+  }).filter((item) => item.url && !/(logo|icon|avatar|sprite|pixel|tracking|placeholder|badge|payment|no-image|no_image|noimage)/i.test(item.signature) && !/\.svg(?:[?#]|$)/i.test(item.url));
   const galleryImages: { url: string; alt: string }[] = [];
   for (const item of candidates) {
     if (item.url === heroImage || item.url === logoCandidate || galleryImages.some((image) => image.url === item.url)) continue;
