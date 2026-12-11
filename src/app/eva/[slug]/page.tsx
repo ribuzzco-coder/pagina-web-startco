@@ -102,7 +102,7 @@ export default function EvaBrandPage() {
   ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const heroImage = brand.heroImage || assets?.heroImage;
   const logoImage = assets?.logoImage;
-  const featuredProducts = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
+  const featuredProducts: { url: string; name: string; href: string; price?: string }[] = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
