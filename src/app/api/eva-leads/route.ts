@@ -40,7 +40,7 @@ export async function POST(request: Request) {
     const isLamacha = parsed.data.brand.toLowerCase() === "lamachamex";
     const brandSlug = parsed.data.brand
       .normalize("NFD")
-      .replace(/[\\u0300-\\u036f]/g, "")
+      .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
