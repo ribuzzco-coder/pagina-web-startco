@@ -76,10 +76,12 @@ export default function EvaBrandPage() {
   const [error, setError] = useState("");
   const [scratchPrize, setScratchPrize] = useState("");
   const [assets, setAssets] = useState<BrandAssets | null>(null);
+  const [heroImageIndex, setHeroImageIndex] = useState(0);
 
   useEffect(() => {
     let active = true;
     setAssets(null);
+    setHeroImageIndex(0);
     fetch(`/api/eva-brand-assets?slug=${encodeURIComponent(params.slug)}`)
       .then((response) => response.ok ? response.json() : null)
       .then((result: BrandAssets | null) => { if (active && result) setAssets(result); })
@@ -107,8 +109,10 @@ export default function EvaBrandPage() {
         ...(assets?.galleryImages ?? []),
       ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const liveHero = assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? assets.heroImage : undefined;
-  const heroImage = brand.heroImage || liveHero;
   const logoImage = assets?.logoImage;
+  const isLaMacha = brand.name === "LaMachaMex";
+  const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.heroImage, liveHero, ...(assets?.galleryImages ?? []).map((image) => image.url)]).filter((url, index, list): url is string => Boolean(url) && list.indexOf(url) === index && url !== logoImage);
+  const heroImage = heroCandidates[heroImageIndex];
   const featuredProducts: { url: string; name: string; href: string; price?: string }[] = brand.name === "LaMachaMex" && brand.curatedProducts?.length
     ? brand.curatedProducts
     : assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
@@ -155,7 +159,7 @@ export default function EvaBrandPage() {
   }
 
   return <main className="min-h-screen text-[#1d1a13]" style={{background:profile.background,fontFamily:"var(--font-jost), sans-serif"}}>
-    <div className="mx-auto min-h-screen w-full max-w-[480px] shadow-[0_24px_80px_rgba(46,39,26,0.12)]" style={{background:profile.surface,color:profile.ink}}>
+    <div className={brand.name === "LaMachaMex" ? "mx-auto min-h-screen w-full max-w-[480px] shadow-[0_24px_80px_rgba(46,39,26,0.12)]" : "mx-auto min-h-screen w-full max-w-[1280px] overflow-hidden shadow-[0_32px_100px_rgba(28,25,20,.14)]"} style={{background:profile.surface,color:profile.ink}}>
       <section id="inicio" className="relative">
         <div className="relative overflow-hidden px-4 pb-5 pt-4" style={{background:profile.background}}>
           <div className="absolute inset-0 opacity-50" style={{background:`linear-gradient(135deg, ${profile.surface} 0%, ${profile.background} 48%, ${profile.accent} 150%)`}} />
@@ -165,12 +169,12 @@ export default function EvaBrandPage() {
                 <span className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</span>
                 <span className="h-px w-8" style={{background:`${profile.accent}66`}} />
               </div>
-              {logoImage ? <img src={logoImage} alt={brand.name} className={`h-auto w-16 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
+              {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-32 object-contain" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
-            <div className="relative col-span-2 min-h-[23rem] overflow-hidden" style={{background:profile.surface}}>
-              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":"center"}} loading="eager" referrerPolicy="no-referrer"/> :
+            <div className={"relative col-span-2 min-h-[23rem] overflow-hidden "+art.shape} style={{background:profile.surface,borderRadius:art.radius}}>
+              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
-                  {logoImage ? <img src={logoImage} alt={brand.name} className={`w-3/5 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
+                  {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
               <div className="absolute inset-0" style={{background:"linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.16) 48%, rgba(0,0,0,.72) 100%)"}} />
               <div className="absolute bottom-4 left-4 right-4 text-white">
@@ -192,12 +196,12 @@ export default function EvaBrandPage() {
       </section>
 
       {channels.length>0&&<section id="canales" className="px-5 py-6">
-        <div className="grid gap-2">
+        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {channels.map((channel,index)=>{
             const visual=officialImages[(index+1)%Math.max(officialImages.length,1)];
             const label=channelNames[channel.label] ?? channel.label;
             const caption=channel.label==="Tienda / web"?"Novedades y colección":channel.label==="Instagram"?"Diario visual y comunidad":channel.label==="TikTok"?"Videos y momentos":"Atención y disponibilidad";
-            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative block min-h-[7.4rem] overflow-hidden" style={{background:profile.accent}}>
+            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className={"group relative block min-h-[9rem] overflow-hidden "+art.shape} style={{background:profile.accent,borderRadius:art.radius}}>
               {visual&&<img src={visual.url} alt={visual.alt||`Imagen de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>}
               <div className="absolute inset-0" style={{background:"linear-gradient(90deg, rgba(0,0,0,.76), rgba(0,0,0,.12))"}} />
               <div className="absolute inset-0 flex items-end justify-between gap-4 p-4 text-white">
@@ -210,13 +214,13 @@ export default function EvaBrandPage() {
 
       {featuredProducts.length>0&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="flex items-end justify-between gap-4">
-          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>The edit</p><h2 className="mt-2 text-2xl font-bold leading-none">La selección</h2></div>
+          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{art.label}</p><h2 className="mt-2 text-2xl font-bold leading-none">La selección</h2></div>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
         </div>
-        <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6">
+        <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
           {featuredProducts.map((product,index)=><a key={product.href} href={product.href} target="_blank" rel="noreferrer" className="group block">
-            <div className={brand.name === "LaMachaMex" ? "relative aspect-square overflow-hidden p-2" : "relative aspect-[3/4] overflow-hidden"} style={{background:brand.name === "LaMachaMex"?"#fff4bd":profile.background}}>
-              <img src={product.url} alt={product.name} className={brand.name === "LaMachaMex" ? "h-full w-full object-contain transition duration-500 group-hover:scale-[1.02]" : "h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"} loading="lazy" referrerPolicy="no-referrer"/>
+            <div className={"relative aspect-square overflow-hidden p-2 "+art.shape} style={{background:brand.name === "LaMachaMex"?"#fff4bd":profile.background,borderRadius:art.radius}}>
+              <img src={product.url} alt={product.name} className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.02]" loading="lazy" referrerPolicy="no-referrer"/>
             </div>
             <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{product.name}</p>{product.price&&<p className="mt-1 text-xs opacity-65">{product.price}</p>}
           </a>)}
@@ -224,7 +228,7 @@ export default function EvaBrandPage() {
       </section>}
 
       <section id="historia" className="grid grid-cols-[.88fr_1.12fr] border-t" style={{borderColor:`${profile.accent}33`}}>
-        <div className="relative min-h-64" style={{background:profile.background}}>
+        <div className={"relative min-h-64 overflow-hidden "+art.shape} style={{background:profile.background,borderRadius:art.radius}}>
           {officialImages[1]&&<img src={officialImages[1].url} alt={officialImages[1].alt||`Detalle editorial de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/>}
         </div>
         <div className="flex flex-col justify-center px-5 py-6">
