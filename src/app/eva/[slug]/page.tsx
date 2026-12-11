@@ -40,6 +40,21 @@ function slugify(value: string) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 const btn = "inline-flex items-center gap-2 rounded-full border border-current/20 px-4 py-2.5 text-sm transition hover:-translate-y-0.5 hover:bg-white/70";
+
+const layoutArt: Record<string, { radius: string; shape: string; label: string }> = {
+  chromatic: { radius: "2.5rem", shape: "rounded-[2.5rem]", label: "COLOR / OBJETO" },
+  glow: { radius: "48% 48% 1.25rem 1.25rem", shape: "rounded-[48%_48%_1.25rem_1.25rem]", label: "RITUAL / LUZ" },
+  hairritual: { radius: "1.25rem 7rem 1.25rem 1.25rem", shape: "rounded-[1.25rem_7rem_1.25rem_1.25rem]", label: "RITUAL / CUIDADO" },
+  bodycare: { radius: "7rem 7rem 1.25rem 1.25rem", shape: "rounded-[7rem_7rem_1.25rem_1.25rem]", label: "CUERPO / RITUAL" },
+  olfactive: { radius: "50%", shape: "rounded-full", label: "NOTAS / MEMORIA" },
+  goodvibes: { radius: "45% 45% 1.25rem 1.25rem", shape: "rounded-[45%_45%_1.25rem_1.25rem]", label: "DÍAS / MOMENTOS" },
+  gemstone: { radius: "50% 50% 1rem 1rem", shape: "rounded-[50%_50%_1rem_1rem]", label: "PIEZA / HISTORIA" },
+  threads: { radius: "3rem 0.5rem 3rem 0.5rem", shape: "rounded-[3rem_0.5rem_3rem_0.5rem]", label: "FORMA / TEXTURA" },
+  atelier: { radius: "0.5rem 0.5rem 0.5rem 0.5rem", shape: "rounded-sm", label: "ATELIER / EDICIÓN" },
+  timeless: { radius: "0", shape: "rounded-none", label: "OBJETO / TIEMPO" },
+  earth: { radius: "50% 50% 1.25rem 1.25rem", shape: "rounded-[50%_50%_1.25rem_1.25rem]", label: "ORIGEN / NATURALEZA" },
+};
+
 const channelNames: Record<string, string> = {
   "Tienda / web":"Shop / Página web", "Instagram":"Instagram", "TikTok":"TikTok", "Canales":"Más canales"
 };
@@ -81,6 +96,7 @@ export default function EvaBrandPage() {
   ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const heroImage = brand.heroImage || assets?.heroImage;
   const logoImage = assets?.logoImage;
+  const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -126,12 +142,12 @@ export default function EvaBrandPage() {
             {profile.options.slice(0,3).map((item,index)=><span key={item}>0{index+1} &nbsp; {item}</span>)}
           </div>
         </div>
-        <div className="relative order-1 min-h-[52vh] overflow-hidden md:order-2 md:min-h-[72vh]" style={{background:profile.surface,borderRadius:profile.layout==="chromatic"?"2.5rem":"1.25rem"}}>
+        <div className="relative order-1 min-h-[52vh] overflow-hidden md:order-2 md:min-h-[72vh]" style={{background:profile.surface,borderRadius:art.radius}}>
           {heroImage ? <img src={heroImage} alt={`Campaña e identidad de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="eager" referrerPolicy="no-referrer"/> :
             <div className="absolute inset-0 flex items-center justify-center p-8 text-center" style={{background:`radial-gradient(circle at 75% 25%, ${profile.accent}55, transparent 35%), ${profile.surface}`}}>
               <span className="max-w-sm text-5xl leading-tight tracking-[-.06em] opacity-70 sm:text-7xl">{brand.name}</span>
             </div>}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10"/>
+          {officialImages[1] && <div className="absolute bottom-20 right-5 h-28 w-24 overflow-hidden rounded-2xl border-4 border-white shadow-2xl transition duration-500 hover:-translate-y-2 sm:bottom-24 sm:right-8 sm:h-44 sm:w-36"><img src={officialImages[1].url} alt={`Detalle visual de ${brand.name}`} className="h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/><span className="absolute inset-x-0 bottom-0 bg-black/45 px-2 py-1 text-center text-[8px] uppercase tracking-[.14em] text-white">{art.label}</span></div>}\n          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10"/>
           <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 text-white sm:p-8">
             <div><p className="text-[10px] uppercase tracking-[.22em] opacity-80">{brand.category}</p><p className="mt-2 text-2xl tracking-tight sm:text-4xl">{brand.name}</p></div>
             <span className="text-xs uppercase tracking-[.2em] opacity-70">0{brand.rank} / EVA</span>
@@ -144,7 +160,7 @@ export default function EvaBrandPage() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {channels.map((channel,index)=>{
             const visual=officialImages[(index+1)%Math.max(officialImages.length,1)];
-            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative flex min-h-64 flex-col justify-between overflow-hidden p-5 text-white" style={{background:profile.accent,borderRadius:profile.layout==="chromatic"?"1.75rem":"1rem"}}>
+            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative flex min-h-64 flex-col justify-between overflow-hidden p-5 text-white" style={{background:profile.accent,borderRadius:art.radius}}>
               {visual && <img src={visual.url} alt={visual.alt || `${channel.label} de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy" referrerPolicy="no-referrer"/>}
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/5 to-black/10"/>
               <div className="relative flex justify-between text-[10px] uppercase tracking-[.2em]"><span>0{index+1}</span><span>↗</span></div>
@@ -157,7 +173,7 @@ export default function EvaBrandPage() {
       {officialImages.length>1 && <section id="the-edit" className="border-t border-current/15 py-14 sm:py-20">
         <div className="mb-7 flex items-end justify-between gap-5"><div><p className="text-[10px] uppercase tracking-[.24em] opacity-55">03 / The edit</p><h2 className="mt-3 text-3xl tracking-tight sm:text-4xl">Un vistazo al universo {brand.name}.</h2></div><span className="hidden text-xs opacity-50 sm:block">Imágenes de sus canales públicos</span></div>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {officialImages.slice(0,4).map((image,index)=><figure key={image.url} className={`group relative overflow-hidden ${index===0?"col-span-2 row-span-2 min-h-[28rem]":"min-h-52 sm:min-h-64"}`} style={{background:profile.surface,borderRadius:profile.layout==="chromatic"?"1.5rem":"0.75rem"}}>
+          {officialImages.slice(0,4).map((image,index)=><figure key={image.url} className={`group relative overflow-hidden ${index===0?"col-span-2 row-span-2 min-h-[28rem]":"min-h-52 sm:min-h-64"}`} style={{background:profile.surface,borderRadius:art.radius}}>
             <img src={image.url} alt={image.alt || `Visual ${index+1} de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/50 to-transparent px-4 pb-4 pt-12 text-xs text-white">{image.alt || `Selección visual 0${index+1}`}</figcaption>
           </figure>)}
@@ -165,7 +181,7 @@ export default function EvaBrandPage() {
       </section>}
 
       <section id="historia" className="grid gap-6 border-t border-current/15 py-14 sm:py-20 md:grid-cols-[1.05fr_.95fr] md:gap-12">
-        <div className="relative min-h-[24rem] overflow-hidden" style={{background:profile.surface,borderRadius:profile.layout==="chromatic"?"2rem":"1rem"}}>
+        <div className="relative min-h-[24rem] overflow-hidden" style={{background:profile.surface,borderRadius:art.radius}}>
           {officialImages[1] ? <img src={officialImages[1].url} alt={officialImages[1].alt || `Universo visual de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/> : <div className="absolute inset-0" style={{background:`radial-gradient(circle at 75% 25%, ${profile.accent}80, transparent 35%), ${profile.surface}`}}/>}
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"/>
           <span className="absolute bottom-5 left-5 text-xs uppercase tracking-[.2em] text-white/80">Made to be discovered · {brand.name}</span>
@@ -190,7 +206,7 @@ export default function EvaBrandPage() {
               <span className="relative flex h-full min-h-56 flex-col justify-between sm:min-h-72"><span className="text-[10px] uppercase tracking-[.2em]">0{index+1} / {choice===index?"Selected":"Explore"}</span><span className="text-xl leading-tight sm:text-2xl">{option}<span className="ml-2 opacity-70">↗</span></span></span>
             </button>;
           })}</div>
-          {choice!==null&&<div className="border-l-2 px-5 py-3 text-sm leading-relaxed md:col-start-2" style={{borderColor:profile.accent}}><span className="text-[10px] uppercase tracking-[.2em] opacity-55">Una pista para empezar</span><p className="mt-2">{profile.recommendations[choice]}</p></div>}
+          {choice!==null&&<div className="grid gap-4 rounded-[1.5rem] p-5 text-sm leading-relaxed sm:grid-cols-[1fr_auto] sm:items-center md:col-start-2" style={{background:profile.surface,border:`1px solid ${profile.accent}44`}}><div><span className="text-[10px] uppercase tracking-[.2em]" style={{color:profile.accent}}>Tu ruta · 0{choice+1}</span><p className="mt-2 text-base">{profile.recommendations[choice]}</p></div>{channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="w-fit rounded-full px-5 py-3 text-xs font-semibold text-white" style={{background:profile.accent}}>Seguir explorando ↗</a>}</div>}
         </div>
       </section>
 
