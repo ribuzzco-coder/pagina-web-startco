@@ -3966,5 +3966,51 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+  },
+  {
+    "rank": 101,
+    "name": "LaMachaMex",
+    "category": "Gastronomía",
+    "score": 81,
+    "instagram": "https://www.instagram.com/lamachamex/",
+    "website": "https://www.lamachamex.com/",
+    "tiktok": "https://www.tiktok.com/@lamachamex",
+    "socialHub": "https://wa.me/573245658400?text=Hola%2C%20quiero%20conocer%20sus%20salsas",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente-de-confirmacion",
+    "evidence": [
+      "https://www.lamachamex.com/",
+      "https://www.instagram.com/lamachamex/",
+      "https://www.tiktok.com/@lamachamex",
+      "https://www.lamachamex.com/products/kit-de-salsa-macha-lamacha-mex-x-30-g-c-u"
+    ],
+    "landing": {
+      "layout": "bodycare",
+      "background": "#f5c900",
+      "ink": "#17140f",
+      "accent": "#e32524",
+      "surface": "#fff7e2",
+      "eyebrow": "El golpe del sabor · salsas macha artesanales",
+      "headline": "¿Qué tan valiente eres con el picante?",
+      "body": "Salsas macha y miel picante con chiles mexicanos, sabores intensos y una identidad que no pasa desapercibida.",
+      "cta": "Descubre tu nivel",
+      "experienceTitle": "Tu nivel de picante merece una muestra.",
+      "experiencePrompt": "Elige tu ruta, deja tus datos y raspa la tarjeta para descubrir la muestra que te tocaría en esta activación.",
+      "options": [
+        "Suave · arándanos",
+        "Medio · cebolla asada",
+        "Alto · habanero"
+      ],
+      "recommendations": [
+        "Místico Nocturno: arándanos, chile morita y un picante suave, apto para empezar.",
+        "Rayo Asador: cebollas asadas y chiles secos para un sabor con carácter.",
+        "Dragón Inmortal: habaneros secos para quienes quieren un picante más intenso."
+      ],
+      "note": "Concepto de activación pendiente de aprobación por LaMachaMex. Premios, inventario, tratamiento de datos y condiciones deben validarse antes de publicarlo."
+    },
+    "heroImage": "https://www.lamachamex.com/",
+    "imageSource": "https://www.lamachamex.com/",
+    "landingStatus": "concepto-personalizado-raspa-y-gana-pendiente-de-aprobacion"
   }
 ]
