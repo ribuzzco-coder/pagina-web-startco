@@ -3,8 +3,8 @@ import { z } from "zod";
 import { apiError, apiOk, handleRouteError } from "@/lib/api/response";
 import { readJsonBody } from "@/lib/api/validation";
 import { env } from "@/lib/env";
-import { applyRateLimit } from "@/lib/security/rate-limit";
 import { getClientIp } from "@/lib/security/request";
+import { sha256 } from "@/lib/utils/crypto";
 
 const schema = z.object({
   name: z.string().trim().min(2).max(120),
@@ -18,13 +18,6 @@ const schema = z.object({
 
 export async function POST(request: Request) {
   try {
-    await applyRateLimit({
-      scope: "eva-leads",
-      identifier: getClientIp(request),
-      limit: env.RATE_LIMIT_MAX_PUBLIC_REQUESTS,
-      windowMs: env.RATE_LIMIT_WINDOW_MS,
-    });
-
     const parsed = schema.safeParse(await readJsonBody<unknown>(request));
     if (!parsed.success) return apiError(400, "INVALID_PAYLOAD", "Revisa tus datos y acepta el tratamiento para continuar.");
 
@@ -49,6 +42,7 @@ export async function POST(request: Request) {
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
         ...parsed.data,
+        clientKey: sha256(getClientIp(request)),
         brand: brandSlug,
         brandLabel: parsed.data.brand,
         productInterest: parsed.data.preference,
