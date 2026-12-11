@@ -1114,34 +1114,23 @@
       ]
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "curatedHeroImage": "https://casaalba.shop/cdn/shop/files/BANNERHERENCIA01.png?v=1796182934&width=2400",
+    "curatedHeroImage": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500",
     "curatedGallery": [
       {
-        "url": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500",
-        "alt": "Editorial Casa Alba · chaqueta negra de acabado reptil y pantalón amplio"
-      },
-      {
         "url": "https://casaalba.shop/cdn/shop/files/Banner_-67.webp?v=1794218975&width=1800",
-        "alt": "La Fuga · corset negro y pantalón oliva en una calle colonial"
-      },
-      {
-        "url": "https://casaalba.shop/cdn/shop/files/BANNER_HERENCIA02.png?v=1796182935&width=1000",
-        "alt": "Herencia · conjunto tartán y corset negro"
-      },
-      {
-        "url": "https://casaalba.shop/cdn/shop/files/Banner_-68.webp?v=1794218972&width=1000",
-        "alt": "La Fuga · look completo de corset y pantalón de cuero"
+        "alt": "La Fuga · editorial de corset negro y pantalón oliva en una calle colonial"
       }
     ],
     "curatedProducts": [],
     "imageSource": "https://casaalba.shop/",
-    "imageCurationStatus": "curada-imagenes-oficiales-encuadres-desktop-y-movil",
+    "imageCurationStatus": "curada-retrato-oficial-sin-copy-promocional",
     "standNumber": 29,
     "standLabel": "Stand 29 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",
     "attendanceWeek": 1,
     "standEvidenceUrl": "https://mapaferiaeva.com/bogota/",
-    "curatedHeroImageMobile": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500"
+    "curatedHeroImageMobile": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500",
+    "heroImage": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500"
   },
   {
     "rank": 14,
@@ -1537,7 +1526,7 @@
       "https://www.entresuenos.com.co/pages/quienes-somos",
       "https://www.pixnoy.com/es/profile/entresuenoscol/"
     ],
-    "heroImage": "https://www.entresuenos.com.co/cdn/shop/files/03_TACIT_STYLE_GUIDELINES.pdf_1.png?v=1796429181&width=2400",
+    "heroImage": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-03.jpg?v=1796241182&width=1600",
     "imageSource": "https://www.entresuenos.com.co/",
     "landing": {
       "layout": "timeless",
@@ -1570,7 +1559,7 @@
       ]
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
-    "curatedHeroImage": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1600",
+    "curatedHeroImage": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-03.jpg?v=1796241182&width=1600",
     "curatedGallery": [
       {
         "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1200",
@@ -1581,22 +1570,22 @@
         "alt": "Tacit Chapter 01 · The Occasion Edit, top halter y pantalón amplio"
       },
       {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-03.jpg?v=1796241182&width=1200",
-        "alt": "Tacit Chapter 01 · The Weekend Edit, camisa y short a rayas"
-      },
-      {
         "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-3ways-01.jpg?v=1796241182&width=900",
         "alt": "Tacit · tres formas de llevar el denim a rayas"
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-fundadoras.jpg?v=1796241182&width=1200",
+        "alt": "Gina y Laura · fundadoras y estilistas de Tacit"
       }
     ],
     "curatedProducts": [],
-    "imageCurationStatus": "curada-chapter-01-fuente-oficial",
+    "imageCurationStatus": "curada-chapter-01-foto-hero-y-galeria-sin-repeticiones",
     "standNumber": 76,
     "standLabel": "Stand 76 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",
     "attendanceWeek": 1,
     "standEvidenceUrl": "https://mapaferiaeva.com/bogota/",
-    "curatedHeroImageMobile": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1600"
+    "curatedHeroImageMobile": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-03.jpg?v=1796241182&width=1600"
   },
   {
     "rank": 19,
@@ -1902,7 +1891,7 @@
     "name": "Kitara",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/kitarastudio_/",
     "website": "https://kitara.com.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
