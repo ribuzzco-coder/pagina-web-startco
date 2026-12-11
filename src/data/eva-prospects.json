@@ -1085,64 +1085,63 @@
     "evidence": [],
     "landing": {
       "layout": "atelier",
-      "background": "#f1e5ed",
-      "ink": "#342430",
-      "accent": "#a55f83",
-      "surface": "#fff9fc",
-      "eyebrow": "Diseño para llevar a tu manera",
-      "headline": "Una nueva forma de expresar tu estilo.",
-      "body": "Una experiencia breve para descubrir Casa Alba, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
-      "cta": "Una ocasión especial",
-      "experienceTitle": "¿Qué te gustaría encontrar en Casa Alba?",
-      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "background": "#eee8e1",
+      "ink": "#291a18",
+      "accent": "#9b5045",
+      "surface": "#faf7f3",
+      "eyebrow": "CASA ALBA · DISEÑO DE AUTOR",
+      "headline": "Diseño para llevar una historia propia.",
+      "body": "Una marca atemporal y vanguardista, creada como homenaje a la fuerza de las mujeres que nos precedieron. Siluetas con carácter, materiales cuidados y piezas pensadas para convertirse en legado.",
+      "cta": "Descubrir La Fuga",
+      "experienceTitle": "¿Qué capítulo quieres llevar?",
+      "experiencePrompt": "Elige una dirección y explora las piezas de Casa Alba.",
       "options": [
-        "Algo para todos los días",
-        "Una ocasión especial",
-        "Quiero descubrir novedades"
+        "La Fuga · siluetas protagonistas",
+        "Herencia · cuadros y texturas",
+        "Ver toda la colección"
       ],
       "recommendations": [
-        "Explora piezas versátiles para acompañar tu rutina.",
-        "Encuentra una opción para ese plan que ya tienes en mente.",
-        "Conoce las novedades y encuentra tu próxima favorita."
+        "Corsets, pantalones y piezas de carácter para construir un look propio.",
+        "Prendas de inspiración ecuestre y tartán, reinterpretadas desde una mirada actual.",
+        "Explora las colecciones y encuentra tu próxima pieza."
       ],
-      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+      "note": "Selección visual y narrativa basadas en el catálogo y los editoriales publicados por Casa Alba.",
+      "ctaHref": "https://casaalba.shop/collections/la-fuga",
+      "routes": [
+        "https://casaalba.shop/collections/la-fuga",
+        "https://casaalba.shop/collections/herencia",
+        "https://casaalba.shop/collections/all"
+      ]
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "curatedHeroImage": "https://casaalba.shop/cdn/shop/files/BANNERHERENCIA01.png?v=1796182934&width=3840",
+    "curatedHeroImage": "https://casaalba.shop/cdn/shop/files/BANNERHERENCIA01.png?v=1796182934&width=2400",
     "curatedGallery": [
       {
         "url": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500",
-        "alt": "Casa Alba"
+        "alt": "Editorial Casa Alba · chaqueta negra de acabado reptil y pantalón amplio"
       },
       {
-        "url": "https://casaalba.shop/cdn/shop/files/BANNER_HERENCIA02.png?v=1796182935&width=500",
-        "alt": "Casa Alba"
+        "url": "https://casaalba.shop/cdn/shop/files/Banner_-67.webp?v=1794218975&width=1800",
+        "alt": "La Fuga · corset negro y pantalón oliva en una calle colonial"
       },
       {
         "url": "https://casaalba.shop/cdn/shop/files/BANNER_HERENCIA02.png?v=1796182935&width=1000",
-        "alt": "Casa Alba"
-      },
-      {
-        "url": "https://casaalba.shop/cdn/shop/files/Banner_-67.webp?v=1794218975&width=3840",
-        "alt": "Casa Alba"
-      },
-      {
-        "url": "https://casaalba.shop/cdn/shop/files/Banner_-68.webp?v=1794218972&width=500",
-        "alt": "Casa Alba"
+        "alt": "Herencia · conjunto tartán y corset negro"
       },
       {
         "url": "https://casaalba.shop/cdn/shop/files/Banner_-68.webp?v=1794218972&width=1000",
-        "alt": "Casa Alba"
+        "alt": "La Fuga · look completo de corset y pantalón de cuero"
       }
     ],
     "curatedProducts": [],
     "imageSource": "https://casaalba.shop/",
-    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "imageCurationStatus": "curada-imagenes-oficiales-encuadres-desktop-y-movil",
     "standNumber": 29,
     "standLabel": "Stand 29 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",
     "attendanceWeek": 1,
-    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/",
+    "curatedHeroImageMobile": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500"
   },
   {
     "rank": 14,
@@ -1529,7 +1528,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "https://www.instagram.com/taciteveryday/",
-    "website": "https://www.entresuenos.com.co/",
+    "website": "https://www.entresuenos.com.co/pages/tacit",
     "confidence": "media",
     "researchStatus": "parcial-rebrand",
     "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
@@ -1542,63 +1541,62 @@
     "imageSource": "https://www.entresuenos.com.co/",
     "landing": {
       "layout": "timeless",
-      "background": "#f3ece4",
-      "ink": "#352a26",
-      "accent": "#a87468",
-      "surface": "#fffaf5",
-      "eyebrow": "Entresueños · nueva etapa Tacit",
-      "headline": "El look, resuelto. Tú solo eliges el plan.",
-      "body": "Looks curados para que vestirte sea más sencillo: combinaciones listas para el día, además de ropa de descanso y vestidos de baño.",
-      "cta": "Encuentra mi look",
-      "experienceTitle": "¿Qué necesitas resolver hoy?",
-      "experiencePrompt": "Escoge el momento y descubre una ruta de looks para explorar.",
+      "background": "#f2eee8",
+      "ink": "#201e1b",
+      "accent": "#8a725c",
+      "surface": "#fbfaf7",
+      "eyebrow": "TACIT · EVERYDAY STYLE · BY ENTRESUEÑOS",
+      "headline": "El look, resuelto.",
+      "body": "Looks curados por Gina y Laura: combinaciones pensadas para que vestirte sea más sencillo, sin empezar de cero. Una nueva identidad, nacida de la experiencia de Entresueños.",
+      "cta": "Descubrir Tacit",
+      "experienceTitle": "¿Qué look quieres resolver?",
+      "experiencePrompt": "Elige un momento y explora los looks de Chapter 01.",
       "options": [
-        "Un look para salir",
-        "Quedarme cómoda",
-        "Tengo un viaje en mente"
+        "Everyday Edit",
+        "The Occasion Edit",
+        "The Weekend Edit"
       ],
       "recommendations": [
-        "Explora Chapter 01 de Tacit: sets, tops y pantalones ya combinados.",
-        "Mira pijamas y prendas de descanso para tus momentos sin afán.",
-        "Descubre vestidos de baño y piezas fáciles de empacar."
+        "Chaleco bordado y pantalón amplio: un conjunto listo para el día.",
+        "Top halter y pantalón amplio para un plan que pide algo especial.",
+        "Camisa y short a rayas para llevar el denim de otra manera."
       ],
-      "note": "La marca está atravesando una transición pública de Entresueños a Tacit · Everyday Style; valida nombre, handles y colección antes de entregar el concepto."
+      "note": "Tacit · Everyday Style es una marca de Entresueños. Imágenes y lenguaje tomados de Chapter 01 y su página oficial.",
+      "ctaHref": "https://www.entresuenos.com.co/pages/tacit",
+      "routes": [
+        "https://www.entresuenos.com.co/collections/tacit-sets",
+        "https://www.entresuenos.com.co/collections/tacit-superior",
+        "https://www.entresuenos.com.co/collections/tacit"
+      ]
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
-    "curatedHeroImage": "https://www.entresuenos.com.co/cdn/shop/files/BANNER_HOME_PC_38.png?v=1796141508&width=2400",
+    "curatedHeroImage": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1600",
     "curatedGallery": [
       {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/03_TACIT_STYLE_GUIDELINES.pdf_1.png?v=1796429181&width=2400",
-        "alt": "El look, resuelto."
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1200",
+        "alt": "Tacit Chapter 01 · Everyday Edit, chaleco bordado y pantalón amplio"
       },
       {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/6125.jpg?v=1794324610&width=800",
-        "alt": "Pantalones y jeans"
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-02.jpg?v=1796241182&width=1200",
+        "alt": "Tacit Chapter 01 · The Occasion Edit, top halter y pantalón amplio"
       },
       {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/6133-6132_8.jpg?v=1793997994&width=800",
-        "alt": "Blusas y bodys"
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-03.jpg?v=1796241182&width=1200",
+        "alt": "Tacit Chapter 01 · The Weekend Edit, camisa y short a rayas"
       },
       {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/1441_12.jpg?v=1793908755&width=800",
-        "alt": "Vestidos de baño"
-      },
-      {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/5484-459-368_12.jpg?v=1793375829&width=800",
-        "alt": "Pijamas"
-      },
-      {
-        "url": "https://www.entresuenos.com.co/cdn/shop/files/preview_images/6319967a0ed042cf8620e46e4fd5e674.thumbnail.0000000000_1600x.jpg?v=1796245201",
-        "alt": "Entresueños"
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/tacit-3ways-01.jpg?v=1796241182&width=900",
+        "alt": "Tacit · tres formas de llevar el denim a rayas"
       }
     ],
     "curatedProducts": [],
-    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "imageCurationStatus": "curada-chapter-01-fuente-oficial",
     "standNumber": 76,
     "standLabel": "Stand 76 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",
     "attendanceWeek": 1,
-    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/",
+    "curatedHeroImageMobile": "https://www.entresuenos.com.co/cdn/shop/files/tacit-look-01.jpg?v=1796241182&width=1600"
   },
   {
     "rank": 19,
@@ -3140,24 +3138,25 @@
         "alt": "Blazer Belmont de lana italiana a cuadros azul marino con bordados ecuestres, combinado con camiseta blanca y jeans."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/poise-mini-dressxsblackdress-2768837.png?v=1787804049&width=1100",
-        "alt": "Vestido Poise negro con estampado ecuestre, fotografiado junto a un caballo en una pista."
-      },
-      {
         "url": "https://ronnerdesign.com/cdn/shop/files/6_592dfd82-9185-45fe-9edc-35d0fd8e2023.png?v=1793992455&width=1100",
         "alt": "Vestido Aros de lino blanco con estampado ecuestre azul marino y cuerpo fruncido."
+      },
+      {
+        "url": "https://ronnerdesign.com/cdn/shop/files/214.png?v=1793992331&width=1100",
+        "alt": "Blusa Noelia de satén negro con estampado ecuestre rosa"
       }
     ],
     "curatedProducts": [],
     "imageSource": "https://ronnerdesign.com/en-co/collections/new-in-clothing",
-    "imageCurationStatus": "curada-manualmente-con-imagenes-oficiales-de-producto-y-campana",
-    "curatedHeroImage": "https://ronnerdesign.com/cdn/shop/files/Copy_of_GOOGLE_BANNER_1200_x_628_px.png?v=1754598158&width=2048",
+    "imageCurationStatus": "curada-editorial-ecommerce-fuente-oficial-hero-movil",
+    "curatedHeroImage": "https://ronnerdesign.com/cdn/shop/files/poise-mini-dressxsblackdress-2768837.png?v=1787804049&width=1800",
     "standNumber": 43,
     "standLabel": "Stand 43 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",
     "attendanceWeek": 1,
     "standEvidenceUrl": "https://mapaferiaeva.com/bogota/",
-    "logoImage": "https://ronnerdesign.com/cdn/shop/files/RONNER_LOGO_PALABRA.png?v=1645019193&width=430"
+    "logoImage": "https://ronnerdesign.com/cdn/shop/files/RONNER_LOGO_PALABRA.png?v=1645019193&width=430",
+    "curatedHeroImageMobile": "https://ronnerdesign.com/cdn/shop/files/poise-mini-dressxsblackdress-2768837.png?v=1787804049&width=1800"
   },
   {
     "rank": 38,
