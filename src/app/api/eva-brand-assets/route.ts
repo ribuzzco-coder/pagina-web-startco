@@ -54,7 +54,28 @@ function readIdentity(html: string, sourceUrl: string) {
     galleryImages.push({ url: item.url!, alt: item.alt.slice(0, 100) });
     if (galleryImages.length === 14) break;
   }
-  return { heroImage, logoImage: logoCandidate, galleryImages, title: title?.slice(0, 120), description, sourceUrl };
+  const products: { url: string; name: string; href: string; price?: string }[] = [];
+  for (const match of html.matchAll(/<a\\b[^>]*>[\\s\\S]*?<\\/a>/gi)) {
+    const anchor = match[0];
+    const openingTag = anchor.slice(0, anchor.indexOf(">") + 1);
+    const anchorAttrs = attributes(openingTag);
+    const href = absoluteHttpUrl(anchorAttrs.href, sourceUrl);
+    if (!href || !/\\/(?:products?|product)\\//i.test(new URL(href).pathname)) continue;
+    const imageTag = anchor.match(/<img\\b[^>]*>/i)?.[0];
+    if (!imageTag) continue;
+    const imageAttrs = attributes(imageTag);
+    const imageSrcset = imageAttrs.srcset ?? imageAttrs["data-srcset"] ?? "";
+    const firstImageSrcset = imageSrcset.split(",")[0]?.trim().split(/\\s+/)[0];
+    const imageUrl = absoluteHttpUrl(imageAttrs.src ?? imageAttrs["data-src"] ?? imageAttrs["data-lazy-src"] ?? imageAttrs["data-original"] ?? firstImageSrcset, sourceUrl);
+    if (!imageUrl || /(?:logo|icon|placeholder|sprite)/i.test([imageUrl, imageAttrs.alt, imageAttrs.class].join(" "))) continue;
+    const text = anchor.replace(/<script[^>]*>[\\s\\S]*?<\\/script>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, " ").replace(/\\s+/g, " ").trim();
+    const name = (imageAttrs.alt || imageAttrs.title || text).replace(/\\s+/g, " ").trim().slice(0, 90);
+    if (!name || products.some((product) => product.href === href)) continue;
+    const price = text.match(/(?:COP\\s*)?\\$\\s?[\\d.,]+/)?.[0]?.replace(/\\s+/g, " ");
+    products.push({ url: imageUrl, name, href, ...(price ? { price } : {}) });
+    if (products.length === 12) break;
+  }
+  return { heroImage, logoImage: logoCandidate, galleryImages, products, title: title?.slice(0, 120), description, sourceUrl };
 }
 async function fetchIdentity(source: string) {
   let url: URL;
