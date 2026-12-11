@@ -29,14 +29,17 @@ function readIdentity(html: string, sourceUrl: string) {
     }
     return undefined;
   };
-  const heroImage = absoluteHttpUrl(metaContent("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"), sourceUrl);
+  const ogImage = absoluteHttpUrl(metaContent("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"), sourceUrl);
+  const isInstagramSource = /(^|\.)instagram\.com$/i.test(new URL(sourceUrl).hostname);
+  const heroImage = isInstagramSource ? undefined : ogImage;
   const explicitLogo = metaContent("og:logo", "logo");
   const logoLink = links.find((item) => /(?:logo|apple-touch-icon)/i.test(item.rel ?? ""))?.href;
   const logoImage = images.find((item) => /(?:logo|wordmark|brand-mark|brandmark|isotipo|logotipo)/i.test([item.src, item.alt, item.title, item.class, item.id].join(" ")));
   const logoCandidate = absoluteHttpUrl(explicitLogo, sourceUrl)
     ?? absoluteHttpUrl(logoImage?.src ?? logoImage?.["data-src"] ?? logoImage?.["data-lazy-src"], sourceUrl)
     ?? absoluteHttpUrl(logoLink, sourceUrl)
-    ?? absoluteHttpUrl(links.find((item) => /\bicon\b/i.test(item.rel ?? ""))?.href, sourceUrl);
+    ?? absoluteHttpUrl(links.find((item) => /\bicon\b/i.test(item.rel ?? ""))?.href, sourceUrl)
+    ?? (isInstagramSource ? ogImage : undefined);
   const title = metaContent("og:site_name", "og:title") ?? html.match(/<title[^>]*>([\s\S]*?)<[/]title>/i)?.[1]?.replace(/<[^>]+>/g, "").trim();
   const description = metaContent("og:description", "description", "twitter:description")?.replace(/\s+/g, " ").trim().slice(0, 320);
   const candidates = images.map((item) => {
@@ -99,10 +102,20 @@ export async function GET(request: Request) {
   const brand = prospects.find((item) => slugify(item.name) === slug);
   if (!brand) return Response.json({ message: "Marca no encontrada." }, { status: 404 });
   const sources = [brand.website, brand.instagram].filter((source): source is string => Boolean(source));
-  let identity = null;
-  for (const source of sources) {
-    identity = await fetchIdentity(source);
-    if (identity?.heroImage || identity?.logoImage || identity?.description || identity?.galleryImages.length) break;
-  }
+  const sourceResults = await Promise.all(sources.map(async (source) => ({ source, identity: await fetchIdentity(source) })));
+  const websiteIdentity = sourceResults.find((result) => result.source === brand.website)?.identity;
+  const instagramIdentity = sourceResults.find((result) => result.source === brand.instagram)?.identity;
+  const galleryImages = [...(websiteIdentity?.galleryImages ?? []), ...(instagramIdentity?.galleryImages ?? [])]
+    .filter((image, index, list) => list.findIndex((candidate) => candidate.url === image.url) === index)
+    .slice(0, 14);
+  const identity = websiteIdentity || instagramIdentity ? {
+    heroImage: websiteIdentity?.heroImage ?? instagramIdentity?.heroImage,
+    logoImage: websiteIdentity?.logoImage ?? instagramIdentity?.logoImage,
+    galleryImages,
+    products: websiteIdentity?.products?.length ? websiteIdentity.products : instagramIdentity?.products ?? [],
+    title: websiteIdentity?.title ?? instagramIdentity?.title,
+    description: websiteIdentity?.description ?? instagramIdentity?.description,
+    sourceUrl: websiteIdentity?.sourceUrl ?? instagramIdentity?.sourceUrl,
+  } : null;
   return Response.json(identity ?? {}, { headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800" } });
 }
