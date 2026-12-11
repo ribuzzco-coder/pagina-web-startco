@@ -64,7 +64,7 @@ const layoutArt: Record<string, { radius: string; shape: string; label: string }
 };
 
 const channelNames: Record<string, string> = {
-  "Tienda / web":"Shop / Página web", "Instagram":"Instagram", "TikTok":"TikTok", "Canales":"Más canales"
+  "Tienda / web":"Tienda / web", "Instagram":"Instagram", "TikTok":"TikTok", "Canales":"Contacto"
 };
 
 export default function EvaBrandPage() {
@@ -214,7 +214,7 @@ export default function EvaBrandPage() {
 
       {featuredProducts.length>0&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="flex items-end justify-between gap-4">
-          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{art.label}</p><h2 className="mt-2 text-2xl font-bold leading-none">La selección</h2></div>
+          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{art.label}</p><h2 className="mt-2 text-2xl font-bold leading-none">{brand.name === "LaMachaMex" ? "Sabores para descubrir" : profile.cta || "Piezas para conocer"}</h2></div>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
@@ -232,7 +232,7 @@ export default function EvaBrandPage() {
           {officialImages[1]&&<img src={officialImages[1].url} alt={officialImages[1].alt||`Detalle editorial de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/>}
         </div>
         <div className="flex flex-col justify-center px-5 py-6">
-          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Our story</p>
+          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>La marca</p>
           
           <p className="mt-4 text-base font-medium leading-6 opacity-80">{assets?.description||profile.body}</p>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Conocer la marca ↗</a>}
@@ -240,7 +240,7 @@ export default function EvaBrandPage() {
       </section>
 
       <section id="coleccion" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
-        <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Encuentra tu ruta</p>
+        <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{brand.name === "LaMachaMex" ? "Encuentra tu sabor" : `Una experiencia de ${brand.name}`}</p>
         <h2 className="mt-2 text-2xl font-bold leading-tight">{profile.experienceTitle}</h2>
         <p className="mt-2 text-sm leading-5 opacity-70">{profile.experiencePrompt}</p>
         <div className="mt-5 grid gap-2">
@@ -256,7 +256,7 @@ export default function EvaBrandPage() {
 
       <section id="contacto" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="text-center">
-          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{brand.name === "LaMachaMex" ? "Raspa y descubre" : "Need help?"}</p>
+          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{brand.name === "LaMachaMex" ? "Raspa y descubre" : "Un siguiente paso"}</p>
           <h2 className="mt-3 text-2xl font-bold leading-tight">{brand.name === "LaMachaMex" ? "Deja tus datos y descubre tu muestra." : `¿Quieres saber más de ${brand.name}?`}</h2>
           <p className="mt-2 text-sm leading-5 opacity-70">{brand.name === "LaMachaMex" ? "Elige tu nivel de picante arriba. Al completar este formulario, podrás raspar la tarjeta y descubrir la muestra de esta propuesta." : "Déjanos tus datos y te compartimos novedades y recomendaciones."}</p>
         </div>
