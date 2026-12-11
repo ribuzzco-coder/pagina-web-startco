@@ -36,6 +36,12 @@ const fallbacks: Record<string, LandingProfile> = {
   "Zapatos": { layout:"atelier", background:"#eee6df", ink:"#302522", accent:"#97654d", surface:"#faf6f2", eyebrow:"El siguiente paso empieza aquí", headline:"Encuentra el par para tu próximo plan.", body:"Recorre una selección de estilos para acompañar cada paso.", cta:"Encontrar mi par", experienceTitle:"¿A dónde te lleva el día?", experiencePrompt:"Elige una ocasión para empezar a explorar.", options:["Un día largo","Una ocasión especial","Quiero algo versátil"], recommendations:["Busca comodidad y estilo para acompañarte todo el día.","Explora diseños que completan un look especial.","Encuentra un par que puedas llevar en más de un plan."], note:"Concepto digital de RiBuzz; catálogo y enlaces pendientes de validación." },
   "Gastronomía": { layout:"bodycare", background:"#f4eadb", ink:"#39281d", accent:"#a95c30", surface:"#fff9f0", eyebrow:"Un antojo merece su momento", headline:"¿Qué sabor te gustaría descubrir?", body:"Explora una ruta rápida para encontrar tu próximo favorito.", cta:"Elegir mi antojo", experienceTitle:"¿Qué se te antoja?", experiencePrompt:"Elige una pista para conocer la propuesta.", options:["Algo picante","Algo para compartir","Quiero probar lo nuevo"], recommendations:["Descubre los productos con más carácter.","Encuentra opciones para poner al centro de la mesa.","Mira las novedades de la marca."], note:"Concepto digital de RiBuzz; productos y enlaces pendientes de validación." }
 };
+function isDarkColor(value: string) {
+  const hex = value.replace("#", "");
+  if (!/^[0-9a-f]{6}$/i.test(hex)) return false;
+  const channels = [0, 2, 4].map((index) => parseInt(hex.slice(index, index + 2), 16) / 255).map((channel) => channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  return channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722 < 0.42;
+}
 function slugify(value: string) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
@@ -118,8 +124,8 @@ export default function EvaBrandPage() {
 
   return <main style={{background:profile.background,color:profile.ink,fontFamily:"var(--font-jost), sans-serif"}} className="min-h-screen">
     <header className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-5 sm:px-10">
-      <a href="#inicio" aria-label={`${brand.name} — inicio`} className="flex min-h-10 items-center rounded-full bg-white px-3 py-1.5 shadow-sm">
-        {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-10 max-w-36 object-contain brightness-0" referrerPolicy="no-referrer"/> : <span className="text-lg font-semibold uppercase tracking-[.16em]" style={{color:profile.ink}}>{brand.name}</span>}
+      <a href="#inicio" aria-label={`${brand.name} — inicio`} className="flex min-h-10 items-center rounded-full px-3 py-1.5 shadow-sm" style={{background:isDarkColor(profile.background)?profile.surface:"#fff"}}>
+        {logoImage ? <img src={logoImage} alt={brand.name} className={`max-h-10 max-w-36 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="text-lg font-semibold uppercase tracking-[.16em]" style={{color:profile.ink}}>{brand.name}</span>}
       </a>
       <nav aria-label="Navegación de marca" className="flex items-center gap-2 text-[10px] uppercase tracking-[.14em] sm:gap-6 sm:text-xs">
         <a href="#inicio" className="opacity-70 hover:opacity-100">01 / Home</a>
