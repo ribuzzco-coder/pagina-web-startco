@@ -7900,36 +7900,43 @@
     "instagram": "https://www.instagram.com/muar_col/",
     "website": "https://muar.com.co/",
     "confidence": "alta",
-    "researchStatus": "verificada-en-fuente-oficial",
+    "researchStatus": "verificada-en-fuente-oficial-actualizada",
     "attendanceStatus": "pendiente-confirmacion-de-stand",
     "evidence": [
       "https://muar.com.co/",
-      "https://muar.com.co/tienda/",
+      "https://muar.com.co/product-category/nuevacoleccions1-25/",
+      "https://muar.com.co/product-category/bikinis/",
       "https://www.instagram.com/muar_col/"
     ],
     "landing": {
-      "layout": "goodvibes",
-      "background": "#ede5d8",
+      "layout": "atelier",
+      "background": "#eee7dd",
       "ink": "#20343a",
-      "accent": "#cf7257",
-      "surface": "#fbf7ef",
-      "eyebrow": "Muar Beachwear · Colombia",
-      "headline": "El verano empieza en cómo te sientes.",
-      "body": "Bikinis, piezas de playa y complementos para hacer de cada escapada un lugar propio. Explora siluetas y texturas de la colección Muar.",
-      "cta": "Explorar beachwear",
-      "experienceTitle": "¿Qué paisaje estás buscando?",
-      "experiencePrompt": "Elige tu plan y descubre piezas para llevarlo contigo.",
+      "accent": "#b36c55",
+      "surface": "#fbf8f2",
+      "eyebrow": "MUAR BEACHWEAR & SWIMWEAR",
+      "headline": "El mar cambia. Tu forma de llevarlo, también.",
+      "body": "Bikinis, vestidos, faldas y complementos para acompañarte desde los primeros días de sol hasta el último plan de la tarde. Explora las siluetas de Muar y arma el viaje a tu manera.",
+      "cta": "Ver nueva colección",
+      "ctaHref": "https://muar.com.co/product-category/nuevacoleccions1-25/",
+      "experienceTitle": "¿Cuál es tu plan junto al mar?",
+      "experiencePrompt": "Elige por dónde quieres empezar: una silueta, un plan o el look completo.",
       "options": [
-        "Días de sol",
-        "Un conjunto para viajar",
-        "Piezas con carácter"
+        "Un bikini para días de sol",
+        "Una silueta para salir",
+        "El look completo"
       ],
       "recommendations": [
-        "Explora bikinis para disfrutar el sol con tu propio estilo.",
-        "Encuentra piezas versátiles para empacar en tu próximo viaje.",
-        "Descubre diseños y complementos de las colecciones actuales."
+        "Recorre bikinis de distintas siluetas y encuentra el que se siente más tuyo.",
+        "Explora vestidos y faldas para extender el día más allá de la playa.",
+        "Descubre complementos y piezas de la Colección Arabia."
       ],
-      "note": "Concepto construido con la tienda, los nombres de colección y los productos publicados por Muar."
+      "routes": [
+        "https://muar.com.co/product-category/bikinis/",
+        "https://muar.com.co/product-category/vestidos/",
+        "https://muar.com.co/product-category/coleccionarabia/"
+      ],
+      "note": "Selección de producto, fotografías y rutas verificadas en la tienda oficial de Muar."
     },
     "imageSource": "https://muar.com.co/",
     "heroImage": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-819x1024.jpg.webp",
@@ -7937,48 +7944,52 @@
     "curatedGallery": [
       {
         "url": "https://muar.com.co/wp-content/uploads/2025/05/CORALINA_05.jpg.webp",
-        "alt": "Colección Muar Beachwear"
-      },
-      {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_02-2-819x1024.jpg.webp",
         "alt": "Editorial Muar Beachwear"
       },
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-4-819x1024.jpg.webp",
-        "alt": "Colección Muar"
+        "url": "https://muar.com.co/wp-content/uploads/2025/04/1_03-450x600.png.webp",
+        "alt": "Bikini Aguamarina · Muar"
       },
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_05-29-450x600.jpg.webp",
-        "alt": "Bikini Obbi · Muar"
+        "url": "https://muar.com.co/wp-content/uploads/2025/03/AMANECER_02-450x600.jpg.webp",
+        "alt": "Bikini Amanecer · Muar"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/03/AMATISTA_02-4-450x600.jpg.webp",
+        "alt": "Bikini Amatista · Muar"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/04/AMBAR_04-450x600.jpg.webp",
+        "alt": "Bikini Ambar · Muar"
       }
     ],
     "curatedProducts": [
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-30-450x600.jpg.webp",
-        "name": "Bikini Obbi",
-        "href": "https://muar.com.co/producto/bikini-obbi/",
-        "price": "$252.000"
+        "url": "https://muar.com.co/wp-content/uploads/2025/04/1_03-450x600.png.webp",
+        "name": "BIKINI AGUAMARINA",
+        "href": "https://muar.com.co/producto/bikini-aguamarina/",
+        "price": "$358.000"
       },
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_01-27-450x600.jpg.webp",
-        "name": "Bikini Rass",
-        "href": "https://muar.com.co/producto/bikini-rass/",
-        "price": "$580.000"
+        "url": "https://muar.com.co/wp-content/uploads/2025/03/AMANECER_02-450x600.jpg.webp",
+        "name": "BIKINI AMANECER",
+        "href": "https://muar.com.co/producto/bikini-amanecer/",
+        "price": "$394.000"
       },
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_05-26-450x600.jpg.webp",
-        "name": "Bikini Ross",
-        "href": "https://muar.com.co/producto/bikini-ross/",
-        "price": "$390.000"
+        "url": "https://muar.com.co/wp-content/uploads/2025/03/AMATISTA_02-4-450x600.jpg.webp",
+        "name": "BIKINI AMATISTA",
+        "href": "https://muar.com.co/producto/bikini-amatista/",
+        "price": "$322.000"
       },
       {
-        "url": "https://muar.com.co/wp-content/uploads/2025/05/DUBAI2_02-1-450x600.jpg.webp",
-        "name": "Falda Dubai",
-        "href": "https://muar.com.co/producto/falda-dubai/",
-        "price": "$1.078.000"
+        "url": "https://muar.com.co/wp-content/uploads/2025/04/AMBAR_04-450x600.jpg.webp",
+        "name": "BIKINI AMBAR",
+        "href": "https://muar.com.co/producto/bikini-ambar/",
+        "price": "$238.000"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
+    "imageCurationStatus": "seleccionada-fuente-oficial-actualizada",
     "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial"
   },
   {
@@ -8067,6 +8078,102 @@
         "name": "San Joaquín",
         "href": "https://renesmehair.com/products/san-joaquin-vino",
         "price": "$42.000"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
+    "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial"
+  },
+  {
+    "rank": 106,
+    "name": "BSOUL",
+    "category": "Activewear",
+    "score": 88,
+    "instagram": "https://www.instagram.com/bsoul.col",
+    "website": "https://www.bsoul.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
+    "attendanceStatus": "patrocinador-confirmado-feria-eva-christmas-edition-2026",
+    "evidence": [
+      "https://www.bsoul.com.co/",
+      "https://www.bsoul.com.co/collections/new-in",
+      "https://www.instagram.com/bsoul.col",
+      "https://www.pixnoy.com/es/post/6713576453671416396265/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f0edf3",
+      "ink": "#231f29",
+      "accent": "#7650a4",
+      "surface": "#fffdfd",
+      "eyebrow": "BSOUL · #MOVEYOURSOUL",
+      "headline": "Encuentra tu ritmo. Vuelve a ti.",
+      "body": "Prendas para moverte con comodidad, funcionalidad y estilo. Descubre piezas para training, studio y esos días en los que el movimiento se ve distinto.",
+      "cta": "Explorar BSOUL",
+      "ctaHref": "https://www.bsoul.com.co/collections/new-in",
+      "experienceTitle": "¿Qué movimiento te acompaña hoy?",
+      "experiencePrompt": "Elige tu momento y recorre la colección que mejor lo acompaña.",
+      "options": [
+        "Training",
+        "Studio",
+        "Lifestyle"
+      ],
+      "recommendations": [
+        "Explora prendas para entrenar con comodidad y libertad.",
+        "Encuentra siluetas suaves para pilates, yoga y movimiento consciente.",
+        "Piezas cómodas para acompañar tu ritmo fuera del entrenamiento."
+      ],
+      "routes": [
+        "https://www.bsoul.com.co/collections/training",
+        "https://www.bsoul.com.co/collections/studio",
+        "https://www.bsoul.com.co/collections/urban"
+      ],
+      "note": "Dirección construida desde la tienda, el lema #MOVEYOURSOUL y las rutas oficiales de BSOUL."
+    },
+    "imageSource": "https://www.bsoul.com.co/",
+    "heroImage": "https://www.bsoul.com.co/cdn/shop/files/citymoves-desktop.jpg?v=1796896368&width=1512",
+    "curatedHeroImage": "https://www.bsoul.com.co/cdn/shop/files/citymoves-desktop.jpg?v=1796896368&width=1512",
+    "curatedGallery": [
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/DESK.jpg?v=1796911482&width=1512",
+        "alt": "Campaña BSOUL · soft look"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021202_RAW_1.jpg?v=1783602537&width=1200",
+        "alt": "Pantalón Ankle Emma Aloe Mujer · BSOUL"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021210_RAW_1.jpg?v=1783602562&width=1200",
+        "alt": "Top Irene Mujer · BSOUL"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021185_QY2_1.jpg?v=1786116056&width=1200",
+        "alt": "Enterizo Short Jumpsuit Jane Mujer · BSOUL"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021202_RAW_1.jpg?v=1783602537&width=1200",
+        "name": "Pantalón Ankle Emma Aloe",
+        "href": "https://www.bsoul.com.co/products/pantalon-ankle-emma-aloe-mujer-bs290021202-raw",
+        "price": "$269.900"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021210_RAW_1.jpg?v=1783602562&width=1200",
+        "name": "Top Irene",
+        "href": "https://www.bsoul.com.co/products/top-irene-mujer-bs290021210-raw",
+        "price": "$169.900"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS290021185_QY2_1.jpg?v=1786116056&width=1200",
+        "name": "Enterizo Short Jumpsuit Jane",
+        "href": "https://www.bsoul.com.co/products/enterizo-short-jumpsuit-jane-mujer-bs290021185-qy2",
+        "price": "$299.900"
+      },
+      {
+        "url": "https://www.bsoul.com.co/cdn/shop/files/BS210021863_QY2_4.jpg?v=1786116037&width=1200",
+        "name": "Chaqueta Mid Zip Sherpa Rec",
+        "href": "https://www.bsoul.com.co/products/chaqueta-mid-zip-sherpa-rec-mujer-bs210021863-qy2",
+        "price": "$299.900"
       }
     ],
     "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
