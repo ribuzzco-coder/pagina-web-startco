@@ -226,23 +226,25 @@
       "surface": "#26251f",
       "eyebrow": "Slow perfumery · handcrafted in Colombia",
       "headline": "¿A qué lugar quieres volver por un instante?",
-      "body": "Perfumes creados a mano que convierten ciudades, paisajes y recuerdos colombianos en una experiencia olfativa.",
-      "cta": "Buscar mi aroma",
-      "experienceTitle": "Elige el comienzo de tu viaje",
-      "experiencePrompt": "Una primera pista para explorar la colección de NNT LAB.",
+      "body": "Perfumes hechos a mano que guardan ciudades, paisajes y recuerdos en una experiencia olfativa.",
+      "cta": "Explorar la colección",
+      "experienceTitle": "¿Qué historia quieres llevar contigo?",
+      "experiencePrompt": "Elige una ruta y descubre la colección que mejor acompaña ese recuerdo.",
       "options": [
         "Una ciudad que llevo conmigo",
         "Maderas y calma",
         "Quiero probar antes de elegir"
       ],
       "recommendations": [
-        "Explora la colección Colombia y encuentra una ciudad que te hable.",
-        "Empieza por Santal Wood y las fragancias de carácter amaderado.",
-        "Conoce los Discovery Sets antes de elegir tu perfume de firma."
+        "Explora la colección Colombia: aromas inspirados en lugares que se quedan contigo.",
+        "Descubre Santal Wood, una fragancia de carácter amaderado.",
+        "Empieza por un Discovery Set y prueba varias fragancias antes de elegir."
       ],
-      "note": "La recomendación orienta la exploración; las notas olfativas se deben validar en el catálogo."
+      "note": "Rutas y enlaces basados en el catálogo público de NNT LAB."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "heroImage": "https://www.nntlab.com.co/cdn/shop/files/SANTAL_WOOD_BANNER.jpg?v=1730385330&width=1400",
+    "imageSource": "https://www.nntlab.com.co/products/santal"
   },
   {
     "rank": 7,
