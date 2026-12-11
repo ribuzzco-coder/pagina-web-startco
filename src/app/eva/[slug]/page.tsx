@@ -14,7 +14,7 @@ type LandingProfile = {
 type Prospect = {
   rank: number; name: string; category: string; score: number;
   instagram?: string; website?: string; tiktok?: string; socialHub?: string;
-  heroImage?: string; curatedHeroImage?: string; curatedGallery?: {url:string;alt:string}[]; imageCurationStatus?: string; imageSource?: string; confidence: string;
+  heroImage?: string; curatedHeroImage?: string; curatedHeroImageMobile?: string; curatedGallery?: {url:string;alt:string}[]; imageCurationStatus?: string; imageSource?: string; confidence: string;
   curatedProducts?: { url: string; name: string; href: string; price?: string }[];
   researchStatus?: string; attendanceStatus?: string; attendanceWeek?: number; evidence?: string[];
   landing?: LandingProfile;
@@ -186,8 +186,8 @@ export default function EvaBrandPage() {
               </div>
               {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-32 object-contain" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
-            <div className={"relative col-span-2 min-h-[23rem] overflow-hidden "+art.shape} style={{background:profile.surface,borderRadius:art.radius}}>
-              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/> :
+            <div className={"relative col-span-2 min-h-[23rem] overflow-hidden "+(brand.name === "BSOUL" ? "aspect-[9/16] max-h-[36rem] sm:aspect-auto sm:max-h-none" : "")+" "+art.shape} style={{background:profile.surface,borderRadius:art.radius}}>
+              {heroImage ? <picture className="absolute inset-0 h-full w-full">{brand.curatedHeroImageMobile&&<source media="(max-width: 749px)" srcSet={brand.curatedHeroImageMobile}/>}<img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/></picture> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
