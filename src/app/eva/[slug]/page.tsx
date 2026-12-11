@@ -140,11 +140,11 @@ export default function EvaBrandPage() {
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className={`w-3/5 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
-              <div className="absolute inset-0" style={{background:`linear-gradient(180deg, ${profile.ink}0A 0%, ${profile.ink}1F 50%, ${profile.ink}B8 100%)`}} />
+              <div className="absolute inset-0" style={{background:"linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.16) 48%, rgba(0,0,0,.72) 100%)"}} />
               <div className="absolute bottom-4 left-4 right-4 text-white">
                 <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
                 <h1 className="mt-2 max-w-[18rem] text-[1.8rem] font-semibold leading-[1.02] tracking-[-.035em]">{profile.headline}</h1>
-                <p className="mt-2 max-w-[19rem] text-sm leading-5 text-white/85">{profile.body}</p>
+                
                 {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
               </div>
               <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">0{brand.rank} / EVA</span>
@@ -167,7 +167,7 @@ export default function EvaBrandPage() {
             const caption=channel.label==="Tienda / web"?"Novedades y colección":channel.label==="Instagram"?"Diario visual y comunidad":channel.label==="TikTok"?"Videos y momentos":"Atención y disponibilidad";
             return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative block min-h-[7.4rem] overflow-hidden" style={{background:profile.accent}}>
               {visual&&<img src={visual.url} alt={visual.alt||`Imagen de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>}
-              <div className="absolute inset-0" style={{background:`linear-gradient(90deg, ${profile.ink}CC, ${profile.ink}29)`}} />
+              <div className="absolute inset-0" style={{background:"linear-gradient(90deg, rgba(0,0,0,.76), rgba(0,0,0,.12))"}} />
               <div className="absolute inset-0 flex items-end justify-between gap-4 p-4 text-white">
                 <span><span className="block text-[.62rem] font-bold uppercase tracking-[.2em] text-white/70">0{index+1}</span><span className="mt-2 block text-base font-bold uppercase tracking-[.13em]">{label}</span><span className="mt-1 block text-xs leading-4 text-white/75">{caption}</span></span><span aria-hidden="true" className="text-lg transition group-hover:translate-x-1">↗</span>
               </div>
@@ -178,7 +178,7 @@ export default function EvaBrandPage() {
 
       {officialImages.length>1&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="flex items-end justify-between gap-4">
-          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>The edit</p><h2 className="mt-2 text-2xl font-bold leading-none">{profile.experienceTitle}</h2></div>
+          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>The edit</p><h2 className="mt-2 text-2xl font-bold leading-none">La selección</h2></div>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6">
@@ -197,8 +197,8 @@ export default function EvaBrandPage() {
         </div>
         <div className="flex flex-col justify-center px-5 py-6">
           <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Our story</p>
-          <h2 className="mt-3 text-xl font-bold leading-tight">{profile.headline}</h2>
-          <p className="mt-4 text-sm leading-6 opacity-75">{assets?.description||profile.body}</p>
+          
+          <p className="mt-4 text-base font-medium leading-6 opacity-80">{assets?.description||profile.body}</p>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Conocer la marca ↗</a>}
         </div>
       </section>
