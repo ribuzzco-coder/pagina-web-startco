@@ -77,10 +77,6 @@ export default function EvaBrandPage() {
 
   return <main style={{background:profile.background,color:profile.ink,fontFamily:"var(--font-jost), sans-serif"}} className="min-h-screen px-4 py-5 sm:px-8 sm:py-8">
     <div className="mx-auto max-w-6xl">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-current/15 pb-4 text-[11px] uppercase tracking-[.18em]">
-        <a href="#inicio" className="font-semibold">{brand.name}</a>
-        <span className="opacity-65">Una experiencia de marca</span>
-      </header>
 
       <section id="inicio" className={`relative isolate grid min-h-[76vh] items-center gap-8 overflow-hidden py-12 md:grid-cols-[1.05fr_.95fr] md:py-16 ${profile.layout === "chromatic" ? "rounded-[2rem] px-5 sm:px-10" : ""}`}>
         {profile.layout === "chromatic" && <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 opacity-70"><div className="absolute -right-16 -top-24 h-80 w-80 rounded-full blur-3xl" style={{background:profile.accent}}/><div className="absolute bottom-0 right-1/3 h-52 w-52 rounded-full blur-3xl" style={{background:"#6855ff"}}/></div>}
@@ -129,7 +125,6 @@ export default function EvaBrandPage() {
           {sent?<p className="self-center text-lg font-medium">Gracias. Registramos tu interés con RiBuzz.</p>:<form onSubmit={submit} className="grid content-start gap-3 sm:grid-cols-2"><input name="name" required minLength={2} placeholder="Tu nombre" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none"/><input name="email" type="email" required placeholder="Tu correo" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none"/><input name="phone" type="tel" required placeholder="WhatsApp" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none sm:col-span-2"/><label className="flex gap-2 text-xs leading-relaxed sm:col-span-2"><input name="consent" type="checkbox" required className="mt-0.5 accent-black"/>Autorizo a RiBuzz a tratar mis datos para contactarme sobre este concepto digital.</label>{error&&<p role="alert" className="text-sm sm:col-span-2">{error}</p>}<button disabled={busy} className="rounded-full bg-[#211d19] px-6 py-3 text-sm font-semibold text-white disabled:opacity-60 sm:col-span-2">{busy?"Guardando…":"Quiero recibir la ruta"}</button></form>}
         </div>
       </section>
-      <footer className="flex flex-wrap justify-between gap-3 py-8 text-[11px] opacity-55"><span>Concepto de RiBuzz · propuesta independiente</span><span>Identidad y participación EVA pendientes de confirmación cuando aplique</span></footer>
     </div>
   </main>;
 }
