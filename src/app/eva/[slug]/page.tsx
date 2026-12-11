@@ -7,7 +7,7 @@ import rawProspects from "@/data/eva-prospects.json";
 
 type LandingProfile = {
   layout: string; background: string; ink: string; accent: string; surface: string;
-  eyebrow: string; headline: string; body: string; cta: string;
+  eyebrow: string; headline: string; body: string; cta: string; ctaHref?: string; routes?: string[];
   experienceTitle: string; experiencePrompt: string; options: string[];
   recommendations: string[]; note: string;
 };
@@ -129,18 +129,21 @@ export default function EvaBrandPage() {
     "https://dellaterra.co/collections/biodegradable-fiber",
     "https://dellaterra.co/collections/tierra-y-tiempo",
   ];
-  const recommendationLinks = brand.name === "Della Terra"
-    ? dellaTerraRoutes
-    : brand.name === "NNT Lab"
-      ? nntRoutes
-      : profile.options.map(() => channels[0]?.href ?? "");
-  const primaryCtaHref = brand.name === "Della Terra"
-    ? "https://dellaterra.co/collections/all"
-    : brand.name === "NNT Lab"
-      ? "https://www.nntlab.com.co/collections/perfumes"
-      : brand.name === "LaMachaMex"
-        ? "#coleccion"
-        : channels[0]?.href;
+  const recommendationLinks = profile.routes?.length
+    ? profile.routes
+    : brand.name === "Della Terra"
+      ? dellaTerraRoutes
+      : brand.name === "NNT Lab"
+        ? nntRoutes
+        : profile.options.map(() => channels[0]?.href ?? "");
+  const primaryCtaHref = profile.ctaHref
+    ?? (brand.name === "Della Terra"
+      ? "https://dellaterra.co/collections/all"
+      : brand.name === "NNT Lab"
+        ? "https://www.nntlab.com.co/collections/perfumes"
+        : brand.name === "LaMachaMex"
+          ? "#coleccion"
+          : channels[0]?.href);
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
