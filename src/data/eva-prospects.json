@@ -1025,16 +1025,42 @@
   {
     "rank": 38,
     "name": "Senda Nelly Rojas",
-    "category": "Moda Mujer",
+    "category": "Joyerías",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/sendanellyrojas/",
+    "website": "https://senda.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://senda.com.co/",
+      "https://senda.com.co/pages/nelly-rojas",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#eee8de",
+      "ink": "#30281f",
+      "accent": "#a98548",
+      "surface": "#fbf7f0",
+      "eyebrow": "Joyas de autor · sensibilidad artística",
+      "headline": "Encuentra una pieza que se vuelva parte de tu historia.",
+      "body": "Una experiencia para descubrir joyas creadas en Colombia con piedras, materiales nobles y oficio artesanal.",
+      "cta": "Buscar mi pieza",
+      "experienceTitle": "¿Qué quieres que simbolice?",
+      "experiencePrompt": "Elige una intención y explora el universo de SENDA.",
+      "options": [
+        "Un momento que quiero recordar",
+        "Un símbolo que me representa",
+        "Un regalo con significado"
+      ],
+      "recommendations": [
+        "Explora piezas para conmemorar un momento especial.",
+        "Descubre joyas y símbolos con una historia propia.",
+        "Encuentra un detalle para alguien importante."
+      ],
+      "note": "Concepto basado en la historia pública de SENDA y la sensibilidad artística de Nelly Rojas."
+    }
   },
   {
     "rank": 39,
@@ -1067,12 +1093,40 @@
     "name": "The Nylon Club",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/thenylonclub/",
+    "website": "https://www.thenylonclub.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://www.thenylonclub.com/",
+      "https://www.thenylonclub.com/pages/quienes-somos",
+      "https://www.pixnoy.com/es/profile/thenylonclub/"
+    ],
+    "landing": {
+      "layout": "chromatic",
+      "background": "#19171b",
+      "ink": "#fff8f6",
+      "accent": "#f05a98",
+      "surface": "#2b252b",
+      "eyebrow": "Lingerie, hosiery & unapologetic self-expression",
+      "headline": "Más color. Más textura. Más tú.",
+      "body": "Una ruta para descubrir medias, tops y prendas íntimas que convierten el detalle en protagonista.",
+      "cta": "Armar mi look",
+      "experienceTitle": "¿Qué quieres que se note?",
+      "experiencePrompt": "Elige el acento para explorar las piezas.",
+      "options": [
+        "Un print que hable por mí",
+        "Textura con actitud",
+        "Un esencial para repetir"
+      ],
+      "recommendations": [
+        "Descubre estampados y colores de las colecciones actuales.",
+        "Explora fishnets, medias y prendas con textura.",
+        "Mira los esenciales y básicos de larga duración."
+      ],
+      "note": "La marca se describe como moda íntima hecha en Colombia con foco en diseño, sensualidad y sostenibilidad; cada producto mantiene sus propias características y garantías."
+    }
   },
   {
     "rank": 42,
@@ -1132,11 +1186,38 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://vorndesign.com.co/",
+    "confidence": "media",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://vorndesign.com.co/",
+      "https://vorndesign.com/pages/about"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0ede5",
+      "ink": "#302c28",
+      "accent": "#867a6a",
+      "surface": "#faf8f2",
+      "eyebrow": "Elevated knitwear · comfort with natural elegance",
+      "headline": "Sentirte cómoda también puede verse elegante.",
+      "body": "Prendas de punto y piezas atemporales para armar un armario suave, versátil y fácil de llevar.",
+      "cta": "Descubrir mi tejido",
+      "experienceTitle": "¿Qué buscas en una prenda para repetir?",
+      "experiencePrompt": "Escoge la sensación que quieres priorizar.",
+      "options": [
+        "Suavidad y comodidad",
+        "Elegancia sin esfuerzo",
+        "Una pieza que combine con todo"
+      ],
+      "recommendations": [
+        "Explora tejidos cómodos para acompañar tus días.",
+        "Descubre prendas versátiles de estética natural.",
+        "Mira colores y siluetas que puedan funcionar en varios looks."
+      ],
+      "note": "La dirección visual se basa en la descripción pública de VORN como marca de knitwear con comodidad y elegancia natural."
+    }
   },
   {
     "rank": 47,
