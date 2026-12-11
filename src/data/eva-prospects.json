@@ -1,0 +1,902 @@
+[
+  {
+    "rank": 1,
+    "name": "Aurora Makeup",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 2,
+    "name": "Dr Glowly",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 3,
+    "name": "Five Skin",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 4,
+    "name": "Kika Nieto Beauty",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 5,
+    "name": "Lacobell",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 6,
+    "name": "NNT Lab",
+    "category": "Beauty",
+    "score": 86,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 7,
+    "name": "Agybo",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 8,
+    "name": "Alda y Romero",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 9,
+    "name": "Amézquita",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 10,
+    "name": "Anarias Atelier",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 11,
+    "name": "Bethel Minimal",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 12,
+    "name": "Bolero y Olé",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 13,
+    "name": "Casa Alba",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 14,
+    "name": "Closet Up",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 15,
+    "name": "Della Terra",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 16,
+    "name": "Diluvio Raincoats",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 17,
+    "name": "Divina Castidad",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 18,
+    "name": "Entresueños",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 19,
+    "name": "Espuar",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 20,
+    "name": "Hello Miu",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 21,
+    "name": "In the Bodies",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 22,
+    "name": "Juliana Sánchez",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 23,
+    "name": "Kitara",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 24,
+    "name": "Koronkoro",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 25,
+    "name": "La Oculta",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 26,
+    "name": "LIVIN Easywear",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 27,
+    "name": "Magdalena 1721",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 28,
+    "name": "Maho",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 29,
+    "name": "Mano Sagrada",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 30,
+    "name": "Marea Magdalena",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 31,
+    "name": "Marmara Wear",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 32,
+    "name": "Marolo",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 33,
+    "name": "Más Cincuenta y Siete",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 34,
+    "name": "Orbon",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 35,
+    "name": "Palms Capra",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 36,
+    "name": "Renasce",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 37,
+    "name": "Ronner",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 38,
+    "name": "Senda Nelly Rojas",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 39,
+    "name": "Shaloom",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 40,
+    "name": "Sol & Neptuno",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 41,
+    "name": "The Nylon Club",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 42,
+    "name": "Triskel",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 43,
+    "name": "Utópico",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 44,
+    "name": "Verdelimón",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 45,
+    "name": "Vibes",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 46,
+    "name": "Vorn",
+    "category": "Moda Mujer",
+    "score": 85,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 47,
+    "name": "1986 Studios",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 48,
+    "name": "Ariché",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 49,
+    "name": "By Ana Plata",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 50,
+    "name": "Daniela Madrid",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 51,
+    "name": "Karrousel",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 52,
+    "name": "Kelly Bello Design",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 53,
+    "name": "Luisa Lopez",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 54,
+    "name": "Musae",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 55,
+    "name": "Oche Oche",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 56,
+    "name": "Sodhana",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 57,
+    "name": "Studs by Lucie",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 58,
+    "name": "Vold",
+    "category": "Joyerías",
+    "score": 84,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 59,
+    "name": "Alesia",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 60,
+    "name": "Ammo Eyewear",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 61,
+    "name": "Bluhen",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 62,
+    "name": "Divina Accesorios",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 63,
+    "name": "Handells",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 64,
+    "name": "Madame Pompom",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 65,
+    "name": "Red Flag Swimwear",
+    "category": "Swimwear",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 66,
+    "name": "Renesme Hairclips",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 67,
+    "name": "Society Bags",
+    "category": "Accesorios",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 68,
+    "name": "Sofía del Mar",
+    "category": "Swimwear",
+    "score": 83,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 69,
+    "name": "Love Tree Leather",
+    "category": "Zapatos",
+    "score": 82,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 70,
+    "name": "MICLOTT",
+    "category": "Moda Hombre",
+    "score": 82,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 71,
+    "name": "Aura Wellness",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 72,
+    "name": "Auroma Termoterapia",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 73,
+    "name": "FHN Nutrition",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 74,
+    "name": "Harmony Life",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 75,
+    "name": "PLÜG-E",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 76,
+    "name": "SAKROS",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 77,
+    "name": "Termox",
+    "category": "Wellness",
+    "score": 80,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 78,
+    "name": "Alú Baby",
+    "category": "Kids",
+    "score": 77,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 79,
+    "name": "El Animalario",
+    "category": "Pets",
+    "score": 76,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 80,
+    "name": "GOOMS",
+    "category": "Pets",
+    "score": 76,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 81,
+    "name": "Mungos Pet",
+    "category": "Pets",
+    "score": 76,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 82,
+    "name": "TruPet Kitchen",
+    "category": "Pets",
+    "score": 76,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 83,
+    "name": "Amasa",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 84,
+    "name": "Artesanías de Boyacá",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 85,
+    "name": "Artree",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 86,
+    "name": "Besos al Alma",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 87,
+    "name": "Bogotá Chirriada",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 88,
+    "name": "Decoraíces",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 89,
+    "name": "GOAT Design",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 90,
+    "name": "Haven and Hush",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 91,
+    "name": "Le Petit Perfumes",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 92,
+    "name": "Make It Burn",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 93,
+    "name": "Malba Home",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 94,
+    "name": "Nübe Photobooth",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 95,
+    "name": "Poética",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 96,
+    "name": "Tabi Clean",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 97,
+    "name": "Visanto Atelier",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 98,
+    "name": "Zeta",
+    "category": "Hogar",
+    "score": 74,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 99,
+    "name": "Higgs Foods",
+    "category": "Gastronomía",
+    "score": 56,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  },
+  {
+    "rank": 100,
+    "name": "Picosa Flame",
+    "category": "Gastronomía",
+    "score": 56,
+    "instagram": "",
+    "website": "",
+    "confidence": "preliminar"
+  }
+]
