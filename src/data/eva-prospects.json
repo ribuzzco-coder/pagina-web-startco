@@ -814,40 +814,120 @@
   {
     "rank": 30,
     "name": "Marea Magdalena",
-    "category": "Moda Mujer",
+    "category": "Accesorios",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://mareamagdalena.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://mareamagdalena.com/",
+      "https://mareamagdalena.com/collections/all",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#eee6df",
+      "ink": "#2a2422",
+      "accent": "#934b47",
+      "surface": "#faf5ef",
+      "eyebrow": "Carteras que cuentan historias",
+      "headline": "¿Qué historia quieres llevar contigo?",
+      "body": "Carteras y accesorios de cuero artesanal con siluetas expresivas, materiales honestos y detalles que hacen que cada pieza se sienta personal.",
+      "cta": "Encontrar mi pieza",
+      "experienceTitle": "¿Qué va a acompañar tu próximo capítulo?",
+      "experiencePrompt": "Elige cómo quieres sentir tu próxima cartera o accesorio.",
+      "options": [
+        "Una pieza protagonista",
+        "Algo para todos los días",
+        "Una historia para regalar"
+      ],
+      "recommendations": [
+        "Explora siluetas llamativas, flecos y colores con carácter.",
+        "Descubre carteras y cinturones para acompañar distintos planes.",
+        "Encuentra una pieza con detalles que la vuelven un regalo memorable."
+      ],
+      "note": "Concepto basado en la tienda pública de Marea Magdalena; las afirmaciones de materiales se deben validar con la ficha de cada producto."
+    }
   },
   {
     "rank": 31,
     "name": "Marmara Wear",
-    "category": "Moda Mujer",
+    "category": "Swimwear",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/marmara.swimwear/",
     "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "confidence": "media",
+    "researchStatus": "parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://elespaciodigital.com/entretenimiento/emprendedores-que-brillan-en-premio-local/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e4f0ec",
+      "ink": "#173c3b",
+      "accent": "#167d78",
+      "surface": "#f8fffd",
+      "eyebrow": "Swimwear · diseño colombiano",
+      "headline": "Haz que tu próximo baño de mar tenga personalidad.",
+      "body": "Un recorrido para explorar vestidos de baño hechos en Colombia y escoger el mood que te quieres llevar al agua.",
+      "cta": "Encuentra mi estilo de playa",
+      "experienceTitle": "¿Cuál es tu plan bajo el sol?",
+      "experiencePrompt": "Elige el tipo de día para encontrar una ruta de inspiración.",
+      "options": [
+        "Playa y descanso",
+        "Deporte y movimiento",
+        "Quiero conocer la historia"
+      ],
+      "recommendations": [
+        "Explora diseños para un día tranquilo junto al mar.",
+        "Busca estilos pensados para acompañar actividades y movimiento.",
+        "Conoce la historia de la marca y su propuesta de materiales."
+      ],
+      "note": "La información pública encontrada describe a Marmara Swimwear como una marca colombiana; sitio oficial y vigencia de Instagram quedan por validar."
+    }
   },
   {
     "rank": 32,
-    "name": "Marolo",
-    "category": "Moda Mujer",
+    "name": "MAROLO",
+    "category": "Accesorios",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/marolosun/",
+    "website": "https://maroloeyewear.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://maroloeyewear.co/",
+      "https://maroloeyewear.co/pages/sobre-nosotros",
+      "https://www.pixnoy.com/es/profile/marolosun/"
+    ],
+    "landing": {
+      "layout": "chromatic",
+      "background": "#17191d",
+      "ink": "#f7f4ed",
+      "accent": "#e1bc67",
+      "surface": "#25282d",
+      "eyebrow": "Eyewear · una nueva perspectiva",
+      "headline": "¿Qué marco va con la forma en que ves el mundo?",
+      "body": "Una búsqueda rápida de gafas para combinar protección, diseño y la energía de tu próximo plan.",
+      "cta": "Encuentra mis gafas",
+      "experienceTitle": "¿Qué quieres que se note primero?",
+      "experiencePrompt": "Elige un mood para recorrer formas y colores del catálogo.",
+      "options": [
+        "Una silueta clásica",
+        "Un detalle que destaque",
+        "Gafas para un día al aire libre"
+      ],
+      "recommendations": [
+        "Explora monturas clásicas y formas fáciles de combinar.",
+        "Mira las colecciones de color y siluetas más expresivas.",
+        "Descubre gafas de sol y estilos de las colecciones beach."
+      ],
+      "note": "La tienda incluye múltiples formas, colores y colecciones; las recomendaciones no sustituyen una asesoría de salud visual."
+    }
   },
   {
     "rank": 33,
@@ -868,14 +948,41 @@
     "name": "Orbon",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/orbon.legacy/",
+    "website": "https://orbonlegacy.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
+      "https://orbonlegacy.com/",
+      "https://orbonlegacy.com/pages/about-us",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "tiktok": "https://www.tiktok.com/@orbon.legacy",
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e8f1eb",
+      "ink": "#202621",
+      "accent": "#b7d54c",
+      "surface": "#f8fbf7",
+      "eyebrow": "It’s playful. It’s casual. It’s messy.",
+      "headline": "Arma un look que no se tome demasiado en serio.",
+      "body": "Denim, tops, chaquetas y sets para expresarte con una mezcla de juego, comodidad y un poquito de desorden intencional.",
+      "cta": "Armar mi combo",
+      "experienceTitle": "¿Qué mood quieres llevar?",
+      "experiencePrompt": "Escoge una energía para empezar a construir tu combinación.",
+      "options": [
+        "Playful",
+        "Casual",
+        "Messy"
+      ],
+      "recommendations": [
+        "Explora prendas con color y carácter para levantar el look.",
+        "Combina jeans y tops para una fórmula cómoda y cotidiana.",
+        "Mira las piezas con más actitud y mezcla sin buscar perfección."
+      ],
+      "note": "Concepto inspirado en el lenguaje público de ORBON y sus colecciones de ropa."
+    }
   },
   {
     "rank": 35,
