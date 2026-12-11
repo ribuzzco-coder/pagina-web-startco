@@ -48,3 +48,6 @@ Para distinguir ubicaciones de la feria, usa enlaces como `/biondaymora/regalo?q
 La experiencia de LaMachaMex usa el mismo archivo de Sheets, pero escribe únicamente en la pestaña `LaMachaMex`, separada de los registros de Bionda y Mora. La pestaña recibe fecha, nombre, correo, celular, sabor de interés, muestra propuesta, consentimiento a RiBuzz, fecha y versión del consentimiento y origen.
 
 El receptor de Apps Script `docs/bionda-gift-leads.gs` acepta la marca `lamachamex` y enruta esos registros a esa pestaña. La muestra se guarda como propuesta y no representa premio confirmado ni redimible. Para que la conexión se active, la nueva versión del Apps Script debe publicarse conservando la URL existente en `BIONDA_SHEETS_WEBHOOK_URL`.
+
+
+La versión 9 del Apps Script conserva la URL de implementación activa y separa los registros de LaMachaMex en la pestaña `LaMachaMex`. En producción, `BIONDA_SHEETS_WEBHOOK_URL` debe apuntar a esa misma implementación; la variable quedó actualizada en Vercel y el siguiente despliegue debe cargarla.
