@@ -4,18 +4,79 @@
     "name": "Aurora Makeup",
     "category": "Beauty",
     "score": 86,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "instagram": "https://www.instagram.com/aurorapromakeup/",
+    "website": "https://aurorapromakeup.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://aurorapromakeup.com/",
+      "https://www.pixnoy.com/es/profile/aurorapromakeup/"
+    ],
+    "landing": {
+      "layout": "chromatic",
+      "background": "#17141c",
+      "ink": "#fff8f5",
+      "accent": "#ff58a9",
+      "surface": "#28212d",
+      "eyebrow": "Magic makeup · hecho en Colombia",
+      "headline": "El color también puede contar tu historia.",
+      "body": "Un recorrido por pigmentos, brillos y pequeños detalles para crear un look con intención.",
+      "cta": "Arma tu look",
+      "experienceTitle": "¿Qué energía quieres llevar hoy?",
+      "experiencePrompt": "Elige el mood y descubre por dónde empezar.",
+      "options": [
+        "Color protagonista",
+        "Brillo sutil",
+        "Look de fantasía"
+      ],
+      "recommendations": [
+        "Explora pigmentos y rubores para construir un punto focal.",
+        "Combina un shimmer con un tono que ilumine tu look.",
+        "Descubre stickers, flakes y glitters para jugar sin reglas."
+      ],
+      "note": "Concepto visual inspirado en la propuesta colorida de Aurora Pro Makeup."
+    }
   },
   {
     "rank": 2,
     "name": "Dr Glowly",
     "category": "Beauty",
     "score": 86,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "instagram": "https://www.instagram.com/drglowly/",
+    "website": "https://www.drglowly.com/",
+    "confidence": "alta",
+    "tiktok": "https://www.tiktok.com/@drglowly",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://www.drglowly.com/",
+      "https://www.drglowly.com/pages/nuestra-historia"
+    ],
+    "landing": {
+      "layout": "glow",
+      "background": "#f2f0e8",
+      "ink": "#21332d",
+      "accent": "#a2bb67",
+      "surface": "#fffdf7",
+      "eyebrow": "Botánica + ciencia cosmética",
+      "headline": "Encuentra un ritual que se sienta tuyo.",
+      "body": "Fórmulas con ingredientes botánicos y activos cosméticos, explicadas para que elijas con más claridad.",
+      "cta": "Encuentra mi ruta glow",
+      "experienceTitle": "¿Qué quieres priorizar en tu rutina?",
+      "experiencePrompt": "Tu elección abre una ruta de productos para explorar; no reemplaza una valoración dermatológica.",
+      "options": [
+        "Hidratación y confort",
+        "Equilibrio del brillo",
+        "Un toque de luminosidad"
+      ],
+      "recommendations": [
+        "Explora fórmulas hidratantes con zanahoria, lychees y ácido hialurónico.",
+        "Conoce las opciones con mangostino y niacinamida para tu cuidado diario.",
+        "Mira los shimmers y glosses para sumar luz a tu look."
+      ],
+      "note": "Recomendaciones de exploración basadas en el catálogo público; no son consejo médico."
+    }
   },
   {
     "rank": 3,
@@ -24,7 +85,10 @@
     "score": 86,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 4,
@@ -32,8 +96,38 @@
     "category": "Beauty",
     "score": 86,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://www.621.com.co/",
+    "confidence": "media",
+    "researchStatus": "parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://www.621.com.co/products/combo-limpieza-6-21",
+      "https://www.findglocal.com/CO/Bogot%C3%A1/103043044726124/621-Haircare-Bogot%C3%A1"
+    ],
+    "landing": {
+      "layout": "hairritual",
+      "background": "#eee8f4",
+      "ink": "#302637",
+      "accent": "#8e6bc1",
+      "surface": "#faf7ff",
+      "eyebrow": "6:21 HairCare · cuidado capilar",
+      "headline": "Dale a tu pelo una rutina que puedas sostener.",
+      "body": "Una ruta para explorar el cuidado capilar de 6:21 HairCare y encontrar por dónde empezar según lo que buscas.",
+      "cta": "Encuentra mi rutina",
+      "experienceTitle": "¿Qué quieres cuidar en tu pelo?",
+      "experiencePrompt": "Elige un objetivo para conocer la colección de cuidado capilar.",
+      "options": [
+        "Limpieza y rutina base",
+        "Suavidad y manejo",
+        "Quiero explorar todo"
+      ],
+      "recommendations": [
+        "Conoce los combos de limpieza y los pasos de la rutina.",
+        "Explora los productos de tratamiento y cuidado diario.",
+        "Empieza por la tienda y revisa los detalles de cada fórmula."
+      ],
+      "note": "El vínculo de 6:21 con Kika Nieto se conserva en la fuente oficial del producto; asistencia EVA sigue pendiente."
+    }
   },
   {
     "rank": 5,
@@ -41,35 +135,158 @@
     "category": "Beauty",
     "score": 86,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://lacobell.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://lacobell.com/",
+      "https://lacobell.com/collections/all"
+    ],
+    "landing": {
+      "layout": "bodycare",
+      "background": "#f5e6e2",
+      "ink": "#392925",
+      "accent": "#bd7569",
+      "surface": "#fff8f4",
+      "eyebrow": "Cuidado corporal consciente",
+      "headline": "Un ritual para volver a sentirte en casa en tu piel.",
+      "body": "Una guía de exploración por las fórmulas corporales de Lacobell, con información clara para elegir según la zona y el tipo de rutina.",
+      "cta": "Explorar mi rutina",
+      "experienceTitle": "¿Qué parte de tu rutina quieres priorizar?",
+      "experiencePrompt": "Conoce productos, ingredientes y modo de uso publicados por la marca antes de elegir.",
+      "options": [
+        "Hidratación corporal",
+        "Una rutina para zonas específicas",
+        "Quiero conocer ingredientes"
+      ],
+      "recommendations": [
+        "Empieza por revisar la colección corporal y sus ingredientes.",
+        "Explora los productos por zona y consulta sus instrucciones de uso.",
+        "Lee las fichas y políticas de la marca para elegir con contexto."
+      ],
+      "note": "La experiencia no promete resultados ni sustituye orientación profesional."
+    }
   },
   {
     "rank": 6,
     "name": "NNT Lab",
     "category": "Beauty",
     "score": 86,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "instagram": "https://www.instagram.com/nntlab/",
+    "website": "https://www.nntlab.com.co/",
+    "confidence": "alta",
+    "socialHub": "https://linktr.ee/nntlab",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://www.nntlab.com.co/",
+      "https://linktr.ee/nntlab",
+      "https://www.nntlab.com.co/pages/about-us"
+    ],
+    "landing": {
+      "layout": "olfactive",
+      "background": "#181815",
+      "ink": "#f4efe3",
+      "accent": "#c89a59",
+      "surface": "#26251f",
+      "eyebrow": "Slow perfumery · handcrafted in Colombia",
+      "headline": "¿A qué lugar quieres volver por un instante?",
+      "body": "Perfumes creados a mano que convierten ciudades, paisajes y recuerdos colombianos en una experiencia olfativa.",
+      "cta": "Buscar mi aroma",
+      "experienceTitle": "Elige el comienzo de tu viaje",
+      "experiencePrompt": "Una primera pista para explorar la colección de NNT LAB.",
+      "options": [
+        "Una ciudad que llevo conmigo",
+        "Maderas y calma",
+        "Quiero probar antes de elegir"
+      ],
+      "recommendations": [
+        "Explora la colección Colombia y encuentra una ciudad que te hable.",
+        "Empieza por Santal Wood y las fragancias de carácter amaderado.",
+        "Conoce los Discovery Sets antes de elegir tu perfume de firma."
+      ],
+      "note": "La recomendación orienta la exploración; las notas olfativas se deben validar en el catálogo."
+    }
   },
   {
     "rank": 7,
     "name": "Agybo",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "instagram": "https://www.instagram.com/agybo/",
+    "website": "https://agybo.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://agybo.com/",
+      "https://co.linkedin.com/company/agybo",
+      "https://podcasts.apple.com/jp/podcast/agybo-la-marca-de-ropa-que-utilizan-los-famosos/id1766832900?i=1000702515853"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#fff2df",
+      "ink": "#28221f",
+      "accent": "#ee6b55",
+      "surface": "#fffaf3",
+      "eyebrow": "Amor, gratitud y buena onda",
+      "headline": "Vístete como te quieres sentir.",
+      "body": "Prendas para el día a día con color, comodidad y un mensaje que se lleva puesto.",
+      "cta": "Encuentra mi mood",
+      "experienceTitle": "¿Qué buena onda te quieres poner?",
+      "experiencePrompt": "Elige un mood para empezar a recorrer las prendas y colecciones.",
+      "options": [
+        "Cómodo, pero con actitud",
+        "Color que levanta el día",
+        "Algo para compartir"
+      ],
+      "recommendations": [
+        "Explora hoodies, joggers y básicos para un look relajado.",
+        "Mira los drops y tonos que expresan tu energía.",
+        "Descubre los goodies y opciones para regalar o combinar."
+      ],
+      "note": "Una ruta de descubrimiento inspirada en el universo Agybo."
+    }
   },
   {
     "rank": 8,
-    "name": "Alda y Romero",
-    "category": "Moda Mujer",
+    "name": "Alda&Romera",
+    "category": "Joyerías",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://aldayromera.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://aldayromera.co/",
+      "https://aldayromera.co/pages/about-us"
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f1eadc",
+      "ink": "#29251f",
+      "accent": "#a78650",
+      "surface": "#fbf7ed",
+      "eyebrow": "Joyas hechas a mano en Colombia",
+      "headline": "Una joya puede guardar una parte de ti.",
+      "body": "Piezas con carácter, color y piedras que convierten una elección personal en un pequeño ritual.",
+      "cta": "Encuentra mi pieza",
+      "experienceTitle": "¿Qué quieres que cuente tu joya?",
+      "experiencePrompt": "Elige una intención y explora las piezas que pueden acompañarla.",
+      "options": [
+        "Una historia personal",
+        "Un color que me representa",
+        "Un regalo con significado"
+      ],
+      "recommendations": [
+        "Explora piezas con letras, símbolos y detalles personales.",
+        "Descubre las piedras de color y combinaciones disponibles.",
+        "Busca una pieza especial para regalar y guardar."
+      ],
+      "note": "La marca se escribe Alda&Romera; la categoría correcta es joyería."
+    }
   },
   {
     "rank": 9,
@@ -77,8 +294,38 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://www.amezquitashop.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://www.amezquitashop.com/",
+      "https://www.amezquitashop.com/pages/about-us"
+    ],
+    "landing": {
+      "layout": "threads",
+      "background": "#f0e7db",
+      "ink": "#33231c",
+      "accent": "#a94f36",
+      "surface": "#fffaf3",
+      "eyebrow": "El arte de los hilos de color",
+      "headline": "Hay historias que se llevan hilo por hilo.",
+      "body": "Una exploración de prendas que toma el telar, el simbolismo y el color como punto de partida.",
+      "cta": "Explorar mi trama",
+      "experienceTitle": "¿Qué detalle te conecta con una prenda?",
+      "experiencePrompt": "Elige una pista y descubre por dónde explorar las colecciones.",
+      "options": [
+        "El color",
+        "El símbolo",
+        "La textura"
+      ],
+      "recommendations": [
+        "Recorre las piezas donde el color lleva la voz principal.",
+        "Conoce la inspiración simbólica detrás de las colecciones.",
+        "Explora chaquetas y prendas donde el tejido y el detalle se encuentran."
+      ],
+      "note": "Concepto basado en la narrativa pública de Amézquita; no replica sus diseños."
+    }
   },
   {
     "rank": 10,
@@ -86,8 +333,39 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://www.anariasatelier.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://www.anariasatelier.com/",
+      "https://www.anariasatelier.com/pages/historia",
+      "https://www.anariasatelier.com/pages/tailored"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#eee9e0",
+      "ink": "#292622",
+      "accent": "#80674f",
+      "surface": "#f8f5ef",
+      "eyebrow": "Moda de diseño colombiano · Cali",
+      "headline": "Una pieza que acompañe tu próximo capítulo.",
+      "body": "Diseño femenino con historia, atención al detalle y una ruta especial para imaginar una prenda hecha a tu medida.",
+      "cta": "Encuentra mi pieza",
+      "experienceTitle": "¿Para qué momento estás buscando?",
+      "experiencePrompt": "Elige una ocasión para recorrer la colección con una intención.",
+      "options": [
+        "Un día que pide algo especial",
+        "Una pieza para repetir",
+        "Quiero imaginar algo a medida"
+      ],
+      "recommendations": [
+        "Explora las piezas de ocasión y los detalles de la colección.",
+        "Descubre camisas, pantalones y capas pensadas para combinar.",
+        "Conoce el servicio Tailored y la experiencia en Casa Anarias."
+      ],
+      "note": "La ruta conecta con las colecciones y el servicio Tailored publicados por Anarias."
+    }
   },
   {
     "rank": 11,
@@ -96,7 +374,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 12,
@@ -104,8 +385,38 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar"
+    "website": "https://boleroyole.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "pendiente",
+    "evidence": [
+      "https://boleroyole.com/",
+      "https://boleroyole.com/pages/about"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f4eee6",
+      "ink": "#2b2926",
+      "accent": "#a8644f",
+      "surface": "#fffdf9",
+      "eyebrow": "Prendas atemporales · hechas en Colombia",
+      "headline": "Vestirte bien también puede sentirse fácil.",
+      "body": "Piezas versátiles para acompañar distintos momentos: blusas, blazers, chalecos, pantalones y pijamas.",
+      "cta": "Arma mi combinación",
+      "experienceTitle": "¿Qué momento quieres vestir?",
+      "experiencePrompt": "Escoge el plan y empieza por las piezas que mejor lo acompañan.",
+      "options": [
+        "Día de trabajo",
+        "Plan sin afán",
+        "Quiero una pieza que dure"
+      ],
+      "recommendations": [
+        "Explora blusas y blazers para una combinación pulida.",
+        "Mira las prendas cómodas y pijamas para bajar el ritmo.",
+        "Descubre las piezas atemporales y sus opciones de talla."
+      ],
+      "note": "Propuesta de recorrido sobre el catálogo público de Bolero & Olé."
+    }
   },
   {
     "rank": 13,
@@ -114,7 +425,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 14,
@@ -123,7 +437,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 15,
@@ -132,7 +449,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 16,
@@ -141,7 +461,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 17,
@@ -150,7 +473,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 18,
@@ -159,7 +485,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 19,
@@ -168,7 +497,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 20,
@@ -177,7 +509,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 21,
@@ -186,7 +521,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 22,
@@ -195,7 +533,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 23,
@@ -204,7 +545,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 24,
@@ -213,7 +557,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 25,
@@ -222,7 +569,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 26,
@@ -231,7 +581,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 27,
@@ -240,7 +593,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 28,
@@ -249,7 +605,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 29,
@@ -258,7 +617,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 30,
@@ -267,7 +629,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 31,
@@ -276,7 +641,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 32,
@@ -285,7 +653,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 33,
@@ -294,7 +665,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 34,
@@ -303,7 +677,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 35,
@@ -312,7 +689,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 36,
@@ -321,7 +701,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 37,
@@ -330,7 +713,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 38,
@@ -339,7 +725,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 39,
@@ -348,7 +737,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 40,
@@ -357,7 +749,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 41,
@@ -366,7 +761,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 42,
@@ -375,7 +773,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 43,
@@ -384,7 +785,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 44,
@@ -393,7 +797,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 45,
@@ -402,7 +809,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 46,
@@ -411,7 +821,10 @@
     "score": 85,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 47,
@@ -420,7 +833,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 48,
@@ -429,7 +845,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 49,
@@ -438,7 +857,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 50,
@@ -447,7 +869,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 51,
@@ -456,7 +881,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 52,
@@ -465,7 +893,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 53,
@@ -474,7 +905,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 54,
@@ -483,7 +917,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 55,
@@ -492,7 +929,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 56,
@@ -501,7 +941,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 57,
@@ -510,7 +953,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 58,
@@ -519,7 +965,10 @@
     "score": 84,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 59,
@@ -528,7 +977,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 60,
@@ -537,7 +989,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 61,
@@ -546,7 +1001,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 62,
@@ -555,7 +1013,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 63,
@@ -564,7 +1025,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 64,
@@ -573,7 +1037,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 65,
@@ -582,7 +1049,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 66,
@@ -591,7 +1061,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 67,
@@ -600,7 +1073,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 68,
@@ -609,7 +1085,10 @@
     "score": 83,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 69,
@@ -618,7 +1097,10 @@
     "score": 82,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 70,
@@ -627,7 +1109,10 @@
     "score": 82,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 71,
@@ -636,7 +1121,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 72,
@@ -645,7 +1133,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 73,
@@ -654,7 +1145,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 74,
@@ -663,7 +1157,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 75,
@@ -672,7 +1169,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 76,
@@ -681,7 +1181,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 77,
@@ -690,7 +1193,10 @@
     "score": 80,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 78,
@@ -699,7 +1205,10 @@
     "score": 77,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 79,
@@ -708,7 +1217,10 @@
     "score": 76,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 80,
@@ -717,7 +1229,10 @@
     "score": 76,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 81,
@@ -726,7 +1241,10 @@
     "score": 76,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 82,
@@ -735,7 +1253,10 @@
     "score": 76,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 83,
@@ -744,7 +1265,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 84,
@@ -753,7 +1277,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 85,
@@ -762,7 +1289,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 86,
@@ -771,7 +1301,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 87,
@@ -780,7 +1313,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 88,
@@ -789,7 +1325,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 89,
@@ -798,7 +1337,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 90,
@@ -807,7 +1349,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 91,
@@ -816,7 +1361,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 92,
@@ -825,7 +1373,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 93,
@@ -834,7 +1385,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 94,
@@ -843,7 +1397,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 95,
@@ -852,7 +1409,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 96,
@@ -861,7 +1421,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 97,
@@ -870,7 +1433,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 98,
@@ -879,7 +1445,10 @@
     "score": 74,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 99,
@@ -888,7 +1457,10 @@
     "score": 56,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   },
   {
     "rank": 100,
@@ -897,6 +1469,9 @@
     "score": 56,
     "instagram": "",
     "website": "",
-    "confidence": "preliminar"
+    "confidence": "preliminar",
+    "researchStatus": "pendiente",
+    "attendanceStatus": "pendiente",
+    "evidence": []
   }
 ]
