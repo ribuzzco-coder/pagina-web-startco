@@ -19,7 +19,7 @@ type Prospect = {
 };
 type BrandAssets = {
   heroImage?: string; logoImage?: string; title?: string; description?: string;
-  sourceUrl?: string; galleryImages?: { url: string; alt: string }[];
+  sourceUrl?: string; galleryImages?: { url: string; alt: string }[]; products?: { url: string; name: string; href: string; price?: string }[];
 };
 const prospects = rawProspects as unknown as Prospect[];
 const fallbacks: Record<string, LandingProfile> = {
@@ -102,6 +102,7 @@ export default function EvaBrandPage() {
   ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const heroImage = brand.heroImage || assets?.heroImage;
   const logoImage = assets?.logoImage;
+  const featuredProducts = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -176,17 +177,17 @@ export default function EvaBrandPage() {
         </div>
       </section>}
 
-      {officialImages.length>1&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
+      {featuredProducts.length>0&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="flex items-end justify-between gap-4">
           <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>The edit</p><h2 className="mt-2 text-2xl font-bold leading-none">La selección</h2></div>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6">
-          {officialImages.slice(0,6).map((image,index)=><a key={image.url} href={channels[0]?.href||image.url} target="_blank" rel="noreferrer" className="group block">
+          {featuredProducts.map((product,index)=><a key={product.href} href={product.href} target="_blank" rel="noreferrer" className="group block">
             <div className="relative aspect-[3/4] overflow-hidden" style={{background:profile.background}}>
-              <img src={image.url} alt={image.alt||`Selección visual 0${index+1} de ${brand.name}`} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
+              <img src={product.url} alt={product.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
             </div>
-            <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{image.alt||`${brand.name} · ${String(index+1).padStart(2,"0")}`}</p>
+            <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{product.name}</p>{product.price&&<p className="mt-1 text-xs opacity-65">{product.price}</p>}
           </a>)}
         </div>
       </section>}
