@@ -16,7 +16,7 @@ type Prospect = {
   instagram?: string; website?: string; tiktok?: string; socialHub?: string;
   heroImage?: string; curatedHeroImage?: string; curatedGallery?: {url:string;alt:string}[]; imageCurationStatus?: string; imageSource?: string; confidence: string;
   curatedProducts?: { url: string; name: string; href: string; price?: string }[];
-  researchStatus?: string; attendanceStatus?: string; evidence?: string[];
+  researchStatus?: string; attendanceStatus?: string; attendanceWeek?: number; evidence?: string[];
   landing?: LandingProfile;
 };
 type BrandAssets = {
@@ -195,7 +195,7 @@ export default function EvaBrandPage() {
                 
                 {primaryCtaHref&&<a href={primaryCtaHref} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
               </div>
-              <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">{brand.name === "LaMachaMex" ? "PROSPECTO" : `${String(brand.rank).padStart(2,"0")} / EVA`}</span>
+              <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">{brand.name === "LaMachaMex" || !brand.attendanceWeek ? "LANDING DE MARCA" : `${String(brand.rank).padStart(2,"0")} / EVA`}</span>
             </div>
           </div>
         </div>
