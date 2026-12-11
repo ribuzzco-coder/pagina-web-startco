@@ -182,11 +182,12 @@
     "confidence": "alta",
     "socialHub": "https://linktr.ee/nntlab",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://www.nntlab.com.co/",
       "https://linktr.ee/nntlab",
-      "https://www.nntlab.com.co/pages/about-us"
+      "https://www.nntlab.com.co/pages/about-us",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
     "landing": {
       "layout": "olfactive",
@@ -222,11 +223,12 @@
     "website": "https://agybo.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://agybo.com/",
       "https://co.linkedin.com/company/agybo",
-      "https://podcasts.apple.com/jp/podcast/agybo-la-marca-de-ropa-que-utilizan-los-famosos/id1766832900?i=1000702515853"
+      "https://podcasts.apple.com/jp/podcast/agybo-la-marca-de-ropa-que-utilizan-los-famosos/id1766832900?i=1000702515853",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
     "landing": {
       "layout": "goodvibes",
@@ -301,10 +303,11 @@
     "website": "https://www.amezquitashop.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://www.amezquitashop.com/",
-      "https://www.amezquitashop.com/pages/about-us"
+      "https://www.amezquitashop.com/pages/about-us",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
     "landing": {
       "layout": "threads",
@@ -396,10 +399,11 @@
     "website": "https://boleroyole.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://boleroyole.com/",
-      "https://boleroyole.com/pages/about"
+      "https://boleroyole.com/pages/about",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
     "landing": {
       "layout": "timeless",
@@ -461,11 +465,12 @@
     "website": "https://dellaterra.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://dellaterra.co/",
       "https://dellaterra.co/pages/tiendas",
-      "https://dellaterra.co/pages/preguntas-frecuentes"
+      "https://dellaterra.co/pages/preguntas-frecuentes",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
     "heroImage": "https://dellaterra.co/cdn/shop/files/Surf-Check-Tee-White-Front2.jpg?v=1795145505&width=1000",
     "imageSource": "https://dellaterra.co/",
@@ -633,8 +638,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 23,
@@ -642,11 +649,39 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "website": "https://kitara.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://kitara.com.co/",
+      "https://kitara.com.co/pages/nosotros",
+      "https://kitara.com.co/collections"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#eee7dd",
+      "ink": "#2b2622",
+      "accent": "#806d56",
+      "surface": "#faf7f1",
+      "eyebrow": "Moda para transformar tu estilo",
+      "headline": "¿Qué versión de ti quieres vestir hoy?",
+      "body": "Prendas con actitud y detalles que invitan a salirse de lo convencional: chaquetas, kimonos, tops y piezas para armar un look propio.",
+      "cta": "Diseñar mi look",
+      "experienceTitle": "¿Qué hace que una pieza se sienta tuya?",
+      "experiencePrompt": "Elige el detalle que más te representa y explora la colección desde ahí.",
+      "options": [
+        "Una silueta distinta",
+        "Un detalle que sorprenda",
+        "Una pieza para usar mucho"
+      ],
+      "recommendations": [
+        "Busca chaquetas y kimonos que cambien la silueta del look.",
+        "Explora prendas con detalles de diseño que dan carácter.",
+        "Descubre básicos y piezas para combinar en distintos planes."
+      ],
+      "note": "Concepto inspirado en la narrativa pública de Kitara sobre transformar el estilo y desafiar la moda tradicional."
+    }
   },
   {
     "rank": 24,
@@ -665,12 +700,40 @@
     "name": "La Oculta",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/laoculta_lw/",
+    "website": "https://laocultalw.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://laocultalw.com/",
+      "https://laocultalw.com/pages/about-us",
+      "https://laocultalw.com/collections/shop"
+    ],
+    "landing": {
+      "layout": "earth",
+      "background": "#e9e3d9",
+      "ink": "#28231e",
+      "accent": "#76654d",
+      "surface": "#f7f3eb",
+      "eyebrow": "Colombia × África · diseño con historia",
+      "headline": "Dos culturas. Un mismo lenguaje para vestir.",
+      "body": "Una experiencia para descubrir prendas y accesorios nacidos del encuentro entre referencias colombianas y africanas, con materiales artesanales y una paleta sobria.",
+      "cta": "Explorar mi universo",
+      "experienceTitle": "¿Qué historia quieres llevar contigo?",
+      "experiencePrompt": "Elige una dimensión del universo La Oculta para recorrer sus piezas.",
+      "options": [
+        "Encuentro de culturas",
+        "Texturas artesanales",
+        "Una pieza atemporal"
+      ],
+      "recommendations": [
+        "Conoce las colecciones que cruzan referentes de Colombia y África.",
+        "Explora prendas y accesorios donde importan los materiales y las manos.",
+        "Descubre los clásicos pensados para permanecer más allá de una temporada."
+      ],
+      "note": "Concepto basado en el universo público de La Oculta; no se atribuyen certificaciones ni beneficios que no estén validados."
+    }
   },
   {
     "rank": 26,
@@ -678,11 +741,39 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "website": "https://co.lvneasy.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://co.lvneasy.com/",
+      "https://co.lvneasy.com/collections/all",
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f1eee9",
+      "ink": "#282b2a",
+      "accent": "#817e70",
+      "surface": "#fbfaf7",
+      "eyebrow": "Hecho para ti · hecho en Colombia",
+      "headline": "Un día más fácil empieza con lo que te pones.",
+      "body": "Una selección de ropa femenina cómoda y versátil, creada para acompañar tus planes cotidianos sin perder tu estilo.",
+      "cta": "Encontrar mi esencial",
+      "experienceTitle": "¿Qué necesitas que tu ropa haga por ti?",
+      "experiencePrompt": "Escoge el plan y encuentra una ruta para explorar la colección.",
+      "options": [
+        "Comodidad todo el día",
+        "Un básico para combinar",
+        "Una pieza para salir"
+      ],
+      "recommendations": [
+        "Explora las prendas easywear para moverte con comodidad.",
+        "Descubre básicos y colores fáciles de integrar a tu armario.",
+        "Revisa bodies y piezas para elevar un look de plan o salida."
+      ],
+      "note": "La tienda pública cuenta con catálogo activo y tallas/productos por categoría; la personalización final debe seguir la guía visual oficial."
+    }
   },
   {
     "rank": 27,
@@ -729,8 +820,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 31,
@@ -765,8 +858,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 34,
@@ -777,8 +872,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 35,
@@ -789,8 +886,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 36,
@@ -825,8 +924,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 39,
@@ -849,8 +950,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 41,
@@ -897,8 +1000,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 45,
@@ -909,8 +1014,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 46,
@@ -957,8 +1064,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 50,
@@ -993,8 +1102,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 53,
@@ -1065,8 +1176,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 59,
@@ -1161,8 +1274,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 67,
@@ -1209,8 +1324,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 71,
@@ -1269,8 +1386,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 76,
@@ -1353,8 +1472,10 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "evidence": [
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
+    ]
   },
   {
     "rank": 83,
