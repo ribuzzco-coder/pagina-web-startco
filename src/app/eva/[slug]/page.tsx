@@ -192,7 +192,7 @@ export default function EvaBrandPage() {
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
               <div className="absolute inset-0" style={{background:"linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.16) 48%, rgba(0,0,0,.72) 100%)"}} />
-              <div className="absolute bottom-4 left-4 right-4 text-white">
+              <div className={"absolute bottom-4 left-4 right-4 text-white "+(brand.name === "BSOUL" ? "flex flex-col items-center text-center sm:items-start sm:text-left" : "")}>
                 <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
                 <h1 className="mt-2 max-w-[18rem] text-[1.55rem] font-semibold leading-[1.04] tracking-[-.035em] sm:text-[1.8rem] sm:leading-[1.02]">{profile.headline}</h1>
                 
