@@ -539,7 +539,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "https://www.instagram.com/closetup.co/",
-    "website": "https://www.closetup.co/",
+    "website": "",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -624,36 +624,41 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
+    "website": "https://diluvioraincoats.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": [],
+    "evidence": [
+      "https://diluvioraincoats.com/",
+      "https://diluvioraincoats.com/pages/conocenos"
+    ],
     "landing": {
       "layout": "atelier",
-      "background": "#f1e5ed",
-      "ink": "#342430",
-      "accent": "#a55f83",
-      "surface": "#fff9fc",
-      "eyebrow": "Diseño para llevar a tu manera",
-      "headline": "Encuentra una pieza que se sienta muy tú.",
-      "body": "Una experiencia breve para descubrir Diluvio Raincoats, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
-      "cta": "Algo para todos los días",
-      "experienceTitle": "¿Qué te gustaría encontrar en Diluvio Raincoats?",
-      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "background": "#e8e7e3",
+      "ink": "#282b2a",
+      "accent": "#677e7c",
+      "surface": "#f8f8f4",
+      "eyebrow": "Prendas para cuando cambia el clima",
+      "headline": "Que la lluvia no decida cómo te vistes.",
+      "body": "Explora chaquetas y gabardinas con diseño para recorrer la ciudad, viajar y encontrar tu propia forma de llevar los días lluviosos.",
+      "cta": "Encontrar mi abrigo",
+      "experienceTitle": "¿Para qué plan buscas una prenda?",
+      "experiencePrompt": "Elige el contexto que más se parece a tu día.",
       "options": [
-        "Algo para todos los días",
-        "Una ocasión especial",
-        "Quiero descubrir novedades"
+        "Lluvia en la ciudad",
+        "Un viaje por Colombia",
+        "Quiero explorar colecciones"
       ],
       "recommendations": [
-        "Explora piezas versátiles para acompañar tu rutina.",
-        "Encuentra una opción para ese plan que ya tienes en mente.",
-        "Conoce las novedades y encuentra tu próxima favorita."
+        "Descubre siluetas pensadas para acompañarte en días lluviosos.",
+        "Conoce la colección Viaje por Colombia y sus referencias locales.",
+        "Explora las colecciones y encuentra el diseño que conecta contigo."
       ],
-      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+      "note": "Concepto basado en la tienda y colecciones oficiales. Los colores se proponen para esta adaptación y deben validarse con la marca."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "heroImage": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_abr2022_93_edit.jpg?v=1759533302&width=1600",
+    "imageSource": "https://diluvioraincoats.com/"
   },
   {
     "rank": 17,
@@ -855,7 +860,7 @@
     "name": "Juliana Sánchez",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "https://www.instagram.com/julianasanchez/",
+    "instagram": "",
     "website": "",
     "confidence": "media",
     "researchStatus": "pendiente",
@@ -890,7 +895,8 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "socialHub": ""
   },
   {
     "rank": 23,
@@ -2937,42 +2943,45 @@
     "name": "PLÜG-E",
     "category": "Wellness",
     "score": 80,
-    "instagram": "https://www.instagram.com/pluge.co/",
-    "website": "",
+    "instagram": "",
+    "website": "https://www.pluge.co/",
     "confidence": "media",
-    "researchStatus": "pendiente",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
-      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+      "https://www.pixnoy.com/es/post/6730701417523263584255/",
+      "https://www.pluge.co/",
+      "https://co.linkedin.com/company/plug-ear"
     ],
     "landing": {
-      "layout": "glow",
-      "background": "#e8eee4",
-      "ink": "#27352b",
-      "accent": "#65835d",
-      "surface": "#f7faf5",
-      "eyebrow": "Un ritual cotidiano para ti",
-      "headline": "Un pequeño cambio puede abrir una pausa nueva.",
-      "body": "Una experiencia breve para descubrir PLÜG-E, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
-      "cta": "Busco más energía",
-      "experienceTitle": "¿Qué te gustaría encontrar en PLÜG-E?",
-      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "layout": "timeless",
+      "background": "#e7edf2",
+      "ink": "#1d2730",
+      "accent": "#3c728e",
+      "surface": "#f7fafc",
+      "eyebrow": "Protección auditiva para disfrutar más",
+      "headline": "Cuida tu audición sin bajarle el volumen a tus planes.",
+      "body": "Conoce protectores auditivos reutilizables para distintos contextos y encuentra la opción que encaja con tu rutina.",
+      "cta": "Encontrar mi opción",
+      "experienceTitle": "¿En qué momento quieres proteger tu audición?",
+      "experiencePrompt": "Elige el contexto para explorar la colección. Esta guía no reemplaza una recomendación profesional.",
       "options": [
-        "Quiero una pausa",
-        "Busco más energía",
-        "Estoy explorando opciones"
+        "Conciertos y música",
+        "Trabajo o estudio",
+        "Ciudad y vida cotidiana"
       ],
       "recommendations": [
-        "Explora productos o experiencias para acompañar tus pausas.",
-        "Descubre opciones que puedan integrarse a tu rutina activa.",
-        "Conoce la propuesta y encuentra por dónde empezar."
+        "Revisa las referencias creadas para experiencias de música y eventos.",
+        "Explora opciones para entornos laborales o de concentración.",
+        "Conoce la colección y consulta con la marca cuál referencia se ajusta a tus necesidades."
       ],
-      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+      "note": "Concepto basado en la información publicada por PLÜG-E. Verificar tono visual y orientación del producto con la marca antes de presentar."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "tiktok": ""
   },
   {
     "rank": 76,
@@ -3605,40 +3614,44 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "https://www.instagram.com/makeitburncandles/",
-    "website": "https://makeitburn.co/",
+    "website": "https://www.makeitburn.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
-      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+      "https://www.pixnoy.com/es/post/6730701417523263584255/",
+      "https://www.makeitburn.co/",
+      "https://www.makeitburn.co/pages/co-lab"
     ],
     "landing": {
-      "layout": "timeless",
-      "background": "#e7e9e3",
-      "ink": "#292e28",
-      "accent": "#6c7861",
-      "surface": "#f9faf6",
-      "eyebrow": "Hazlo sentir más tuyo",
-      "headline": "Pequeños detalles, otra manera de habitar.",
-      "body": "Una experiencia breve para descubrir Make It Burn, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
-      "cta": "Busco un regalo",
-      "experienceTitle": "¿Qué te gustaría encontrar en Make It Burn?",
-      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "layout": "chromatic",
+      "background": "#171615",
+      "ink": "#fff8ed",
+      "accent": "#ff613b",
+      "surface": "#292624",
+      "eyebrow": "Esculturas efímeras · hechas en Bogotá",
+      "headline": "Una pieza para disfrutar, contemplar y dejar transformarse.",
+      "body": "Explora esculturas en cera, piezas para regalar y colaboraciones creadas a partir de una idea propia.",
+      "cta": "Encontrar mi pieza",
+      "experienceTitle": "¿Qué tipo de pieza te gustaría descubrir?",
+      "experiencePrompt": "Elige una ruta para recorrer el universo de Make it Burn.",
       "options": [
-        "Quiero transformar un espacio",
-        "Busco un regalo",
-        "Solo estoy explorando"
+        "Una pieza para mi espacio",
+        "Un regalo con intención",
+        "Quiero crear algo personalizado"
       ],
       "recommendations": [
-        "Descubre detalles para darle carácter a tu casa.",
-        "Encuentra un objeto especial para regalar.",
-        "Recorre la propuesta y guarda inspiración para después."
+        "Explora esculturas de cera y objetos de culto para tu espacio.",
+        "Descubre piezas especiales para celebrar o sorprender.",
+        "Conoce el proceso de cocreación para transformar una idea en una escultura."
       ],
-      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+      "note": "Concepto inspirado en la tienda y los servicios de cocreación publicados por Make it Burn. Verificar dirección visual final con la marca."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "heroImage": "https://www.makeitburn.co/cdn/shop/collections/Portada1_1_fb9bfb21-d036-4509-9921-21ac17fc9d26.jpg?v=1793163811&width=1200",
+    "imageSource": "https://www.makeitburn.co/"
   },
   {
     "rank": 93,
@@ -3683,7 +3696,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "https://www.instagram.com/nuebephotobooth/",
-    "website": "https://nuebephotobooth.com/",
+    "website": "",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
