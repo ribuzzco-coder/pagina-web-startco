@@ -5,11 +5,11 @@ type Attributes = Record<string, string>;
 const prospects = rawProspects as unknown as ProspectSource[];
 
 function slugify(value: string) {
-  return value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 function attributes(tag: string): Attributes {
   const result: Attributes = {};
-  const pattern = /([^\\s=]+)\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))/g;
+  const pattern = /([^\s=]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g;
   for (const match of tag.matchAll(pattern)) result[match[1].toLowerCase()] = match[2] ?? match[3] ?? match[4] ?? "";
   return result;
 }
@@ -19,9 +19,9 @@ function absoluteHttpUrl(value: string | undefined, base: string) {
   catch { return undefined; }
 }
 function readIdentity(html: string, sourceUrl: string) {
-  const meta = [...html.matchAll(/<meta\\b[^>]*>/gi)].map(([tag]) => attributes(tag));
-  const links = [...html.matchAll(/<link\\b[^>]*>/gi)].map(([tag]) => attributes(tag));
-  const images = [...html.matchAll(/<img\\b[^>]*>/gi)].map(([tag]) => attributes(tag));
+  const meta = [...html.matchAll(/<meta\b[^>]*>/gi)].map(([tag]) => attributes(tag));
+  const links = [...html.matchAll(/<link\b[^>]*>/gi)].map(([tag]) => attributes(tag));
+  const images = [...html.matchAll(/<img\b[^>]*>/gi)].map(([tag]) => attributes(tag));
   const metaContent = (...keys: string[]) => {
     for (const key of keys) {
       const found = meta.find((item) => [item.property, item.name, item.itemprop].some((value) => value?.toLowerCase() === key))?.content;
@@ -36,17 +36,17 @@ function readIdentity(html: string, sourceUrl: string) {
   const logoCandidate = absoluteHttpUrl(explicitLogo, sourceUrl)
     ?? absoluteHttpUrl(logoImage?.src ?? logoImage?.["data-src"] ?? logoImage?.["data-lazy-src"], sourceUrl)
     ?? absoluteHttpUrl(logoLink, sourceUrl)
-    ?? absoluteHttpUrl(links.find((item) => /\\bicon\\b/i.test(item.rel ?? ""))?.href, sourceUrl);
-  const title = metaContent("og:site_name", "og:title") ?? html.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i)?.[1]?.replace(/<[^>]+>/g, "").trim();
-  const description = metaContent("og:description", "description", "twitter:description")?.replace(/\\s+/g, " ").trim().slice(0, 320);
+    ?? absoluteHttpUrl(links.find((item) => /\bicon\b/i.test(item.rel ?? ""))?.href, sourceUrl);
+  const title = metaContent("og:site_name", "og:title") ?? html.match(/<title[^>]*>([\s\S]*?)<[/]title>/i)?.[1]?.replace(/<[^>]+>/g, "").trim();
+  const description = metaContent("og:description", "description", "twitter:description")?.replace(/\s+/g, " ").trim().slice(0, 320);
   const candidates = images.map((item) => {
     const srcset = item.srcset ?? item["data-srcset"] ?? "";
-    const firstSrcset = srcset.split(",")[0]?.trim().split(/\\s+/)[0];
+    const firstSrcset = srcset.split(",")[0]?.trim().split(/\s+/)[0];
     const url = absoluteHttpUrl(item.src ?? item["data-src"] ?? item["data-lazy-src"] ?? item["data-original"] ?? firstSrcset, sourceUrl);
-    const label = (item.alt ?? item.title ?? "").replace(/\\s+/g, " ").trim();
-    const signature = `${url ?? ""} ${label} ${item.class ?? ""} ${item.id ?? ""}`.toLowerCase();
+    const label = (item.alt ?? item.title ?? "").replace(/\s+/g, " ").trim();
+    const signature = [url ?? "", label, item.class ?? "", item.id ?? ""].join(" ").toLowerCase();
     return { url, alt: label, width: Number(item.width ?? 0), signature };
-  }).filter((item) => item.url && !/(logo|icon|avatar|sprite|pixel|tracking|placeholder|badge|payment)/i.test(item.signature) && !/\\.svg(?:[?#]|$)/i.test(item.url));
+  }).filter((item) => item.url && !/(logo|icon|avatar|sprite|pixel|tracking|placeholder|badge|payment)/i.test(item.signature) && !/\.svg(?:[?#]|$)/i.test(item.url));
   const galleryImages: { url: string; alt: string }[] = [];
   for (const item of candidates) {
     if (item.url === heroImage || item.url === logoCandidate || galleryImages.some((image) => image.url === item.url)) continue;
