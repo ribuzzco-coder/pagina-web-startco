@@ -14,7 +14,7 @@ type LandingProfile = {
 type Prospect = {
   rank: number; name: string; category: string; score: number;
   instagram?: string; website?: string; tiktok?: string; socialHub?: string;
-  heroImage?: string; imageSource?: string; confidence: string;
+  heroImage?: string; curatedHeroImage?: string; curatedGallery?: {url:string;alt:string}[]; imageCurationStatus?: string; imageSource?: string; confidence: string;
   curatedProducts?: { url: string; name: string; href: string; price?: string }[];
   researchStatus?: string; attendanceStatus?: string; evidence?: string[];
   landing?: LandingProfile;
@@ -102,20 +102,22 @@ export default function EvaBrandPage() {
   ].filter((item): item is {label:string;href:string} => Boolean(item));
   const curatedImages = brand.name === "LaMachaMex" ? (brand.curatedProducts ?? []).map((product) => ({url:product.url,alt:product.name})) : [];
   const officialImages = brand.name === "LaMachaMex"
-    ? [...(brand.heroImage ? [{url:brand.heroImage,alt:`Campaña de ${brand.name}`}] : []), ...curatedImages]
+    ? [...(brand.heroImage ? [{url:brand.heroImage,alt:"Campaña de "+brand.name}] : []), ...curatedImages]
     : [
-        ...(brand.heroImage ? [{url:brand.heroImage,alt:`Imagen de ${brand.name}`}] : []),
-        ...(assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
-        ...(assets?.galleryImages ?? []),
-      ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
-  const liveHero = assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? assets.heroImage : undefined;
+        ...(brand.curatedHeroImage ? [{url:brand.curatedHeroImage,alt:"Imagen seleccionada de "+brand.name}] : []),
+        ...(brand.curatedGallery ?? []),
+        ...(brand.heroImage ? [{url:brand.heroImage,alt:"Imagen de "+brand.name}] : []),
+        ...(assets?.title !== "Instagram" && assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark|favicon|icon/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:"Imagen destacada de "+brand.name}] : []),
+        ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []),
+      ].filter((item,index,array) => !/logo|wordmark|favicon|icon/i.test(item.url) && array.findIndex((other) => other.url === item.url) === index);
+  const liveHero = assets?.title !== "Instagram" && assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark|favicon|icon/i.test(assets.heroImage) ? assets.heroImage : undefined;
   const logoImage = assets?.logoImage;
   const isLaMacha = brand.name === "LaMachaMex";
-  const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.heroImage, liveHero, ...(assets?.galleryImages ?? []).map((image) => image.url)]).filter((url, index, list): url is string => Boolean(url) && list.indexOf(url) === index && url !== logoImage);
+  const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.curatedHeroImage, brand.heroImage, liveHero, ...(brand.curatedGallery ?? []).map((image) => image.url), ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []).map((image) => image.url)]).filter((url, index, list): url is string => Boolean(url) && list.indexOf(url) === index && url !== logoImage && !/logo|wordmark|favicon|icon/i.test(url));
   const heroImage = heroCandidates[heroImageIndex];
-  const featuredProducts: { url: string; name: string; href: string; price?: string }[] = brand.name === "LaMachaMex" && brand.curatedProducts?.length
-    ? brand.curatedProducts
-    : assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
+  const featuredProducts: { url: string; name: string; href: string; price?: string }[] = brand.curatedProducts?.length
+    ? brand.curatedProducts.slice(0,6)
+    : assets?.title !== "Instagram" && assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || brand.name+" · "+String(index+1).padStart(2,"0"),href:channels[0]?.href || image.url}));
   const nntRoutes = [
     "https://www.nntlab.com.co/collections/colombia",
     "https://www.nntlab.com.co/products/santal",
