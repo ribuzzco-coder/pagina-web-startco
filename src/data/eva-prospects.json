@@ -38,7 +38,8 @@
       "note": "Concepto visual inspirado en la propuesta colorida de Aurora Pro Makeup."
     },
     "heroImage": "https://aurorapromakeup.com/cdn/shop/files/cover1-1.jpg?v=1769565460&width=900",
-    "imageSource": "https://aurorapromakeup.com/"
+    "imageSource": "https://aurorapromakeup.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 2,
@@ -80,7 +81,8 @@
       "note": "Recomendaciones de exploración basadas en el catálogo público; no son consejo médico."
     },
     "heroImage": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-duo-glow-tamarindo-bronze-hot-goji-a8720765.png?v=1796572272&width=1600",
-    "imageSource": "https://www.drglowly.com/products/duo-glow-shimmer-lip-gloss"
+    "imageSource": "https://www.drglowly.com/products/duo-glow-shimmer-lip-gloss",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 3,
@@ -92,7 +94,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#f5e7e7",
+      "ink": "#342325",
+      "accent": "#b45471",
+      "surface": "#fffafa",
+      "eyebrow": "Un ritual, muchas formas de sentirte bien",
+      "headline": "Tu momento de cuidado empieza por elegir.",
+      "body": "Una experiencia breve para descubrir Five Skin, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero armar mi rutina",
+      "experienceTitle": "¿Qué te gustaría encontrar en Five Skin?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero armar mi rutina",
+        "Busco un regalo",
+        "Quiero probar algo nuevo"
+      ],
+      "recommendations": [
+        "Descubre productos para construir una rutina a tu ritmo.",
+        "Encuentra un detalle pensado para regalar cuidado.",
+        "Explora novedades y elige por dónde comenzar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 4,
@@ -131,7 +158,8 @@
         "Empieza por la tienda y revisa los detalles de cada fórmula."
       ],
       "note": "El vínculo de 6:21 con Kika Nieto se conserva en la fuente oficial del producto; asistencia EVA sigue pendiente."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 5,
@@ -170,7 +198,8 @@
         "Lee las fichas y políticas de la marca para elegir con contexto."
       ],
       "note": "La experiencia no promete resultados ni sustituye orientación profesional."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 6,
@@ -212,7 +241,8 @@
         "Conoce los Discovery Sets antes de elegir tu perfume de firma."
       ],
       "note": "La recomendación orienta la exploración; las notas olfativas se deben validar en el catálogo."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 7,
@@ -253,7 +283,8 @@
         "Descubre los goodies y opciones para regalar o combinar."
       ],
       "note": "Una ruta de descubrimiento inspirada en el universo Agybo."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 8,
@@ -292,7 +323,8 @@
         "Busca una pieza especial para regalar y guardar."
       ],
       "note": "La marca se escribe Alda&Romera; la categoría correcta es joyería."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 9,
@@ -334,7 +366,8 @@
       "note": "Concepto basado en la narrativa pública de Amézquita; no replica sus diseños."
     },
     "heroImage": "https://www.amezquitashop.com/cdn/shop/files/PRAGAKHAKIPERSA.webp?v=1784668198&width=900",
-    "imageSource": "https://www.amezquitashop.com/"
+    "imageSource": "https://www.amezquitashop.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 10,
@@ -376,19 +409,49 @@
       "note": "La ruta conecta con las colecciones y el servicio Tailored publicados por Anarias."
     },
     "heroImage": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-03.webp?quality=90&v=1795822477&width=960",
-    "imageSource": "https://www.anariasatelier.com/"
+    "imageSource": "https://www.anariasatelier.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 11,
     "name": "Bethel Minimal",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
+    "instagram": "https://www.instagram.com/bethelminimal/",
+    "website": "https://amobethel.com/",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e2ece8",
+      "ink": "#25342e",
+      "accent": "#587f6b",
+      "surface": "#f8fcf9",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Bethel Minimal, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Bethel Minimal?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 12,
@@ -430,7 +493,8 @@
       "note": "Propuesta de recorrido sobre el catálogo público de Bolero & Olé."
     },
     "heroImage": "https://boleroyole.com/cdn/shop/files/BOLERO1335.jpg?v=1794602781&width=900",
-    "imageSource": "https://boleroyole.com/"
+    "imageSource": "https://boleroyole.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 13,
@@ -442,19 +506,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Una nueva forma de expresar tu estilo.",
+      "body": "Una experiencia breve para descubrir Casa Alba, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Casa Alba?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 14,
     "name": "Closet Up",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
+    "instagram": "https://www.instagram.com/closetup.co/",
+    "website": "https://www.closetup.co/",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e2ece8",
+      "ink": "#25342e",
+      "accent": "#587f6b",
+      "surface": "#f8fcf9",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Closet Up, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Closet Up?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 15,
@@ -497,7 +615,8 @@
         "Mira camisas, chaquetas y capas para moverte entre planes."
       ],
       "note": "Ruta inspirada en la narrativa de Della Terra y su catálogo de moda consciente; materiales y afirmaciones de sostenibilidad deben revisarse producto a producto."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 16,
@@ -509,7 +628,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Diluvio Raincoats, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Diluvio Raincoats?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 17,
@@ -549,7 +693,8 @@
         "Busca los diseños más expresivos, con texturas y detalles inesperados."
       ],
       "note": "Concepto basado en la narrativa pública de diseño y expresión de Divina Castidad."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 18,
@@ -591,7 +736,8 @@
         "Descubre vestidos de baño y piezas fáciles de empacar."
       ],
       "note": "La marca está atravesando una transición pública de Entresueños a Tacit · Everyday Style; valida nombre, handles y colección antes de entregar el concepto."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 19,
@@ -603,7 +749,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e7df",
+      "ink": "#2b211f",
+      "accent": "#a95255",
+      "surface": "#fffaf6",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Espuar, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Espuar?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 20,
@@ -615,7 +786,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e2ece8",
+      "ink": "#25342e",
+      "accent": "#587f6b",
+      "surface": "#f8fcf9",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Hello Miu, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Hello Miu?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 21,
@@ -627,21 +823,74 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir In the Bodies, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero descubrir novedades",
+      "experienceTitle": "¿Qué te gustaría encontrar en In the Bodies?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 22,
     "name": "Juliana Sánchez",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/julianasanchez/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Juliana Sánchez, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero descubrir novedades",
+      "experienceTitle": "¿Qué te gustaría encontrar en Juliana Sánchez?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 23,
@@ -681,7 +930,8 @@
         "Descubre básicos y piezas para combinar en distintos planes."
       ],
       "note": "Concepto inspirado en la narrativa pública de Kitara sobre transformar el estilo y desafiar la moda tradicional."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 24,
@@ -693,7 +943,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Koronkoro, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Koronkoro?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 25,
@@ -733,7 +1008,8 @@
         "Descubre los clásicos pensados para permanecer más allá de una temporada."
       ],
       "note": "Concepto basado en el universo público de La Oculta; no se atribuyen certificaciones ni beneficios que no estén validados."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 26,
@@ -773,7 +1049,8 @@
         "Revisa bodies y piezas para elevar un look de plan o salida."
       ],
       "note": "La tienda pública cuenta con catálogo activo y tallas/productos por categoría; la personalización final debe seguir la guía visual oficial."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 27,
@@ -785,7 +1062,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e9e2d8",
+      "ink": "#2f2922",
+      "accent": "#8b6c4b",
+      "surface": "#faf7f1",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Una nueva forma de expresar tu estilo.",
+      "body": "Una experiencia breve para descubrir Magdalena 1721, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero descubrir novedades",
+      "experienceTitle": "¿Qué te gustaría encontrar en Magdalena 1721?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 28,
@@ -797,7 +1099,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e2ece8",
+      "ink": "#25342e",
+      "accent": "#587f6b",
+      "surface": "#f8fcf9",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Una nueva forma de expresar tu estilo.",
+      "body": "Una experiencia breve para descubrir Maho, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Maho?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 29,
@@ -809,7 +1136,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Mano Sagrada, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Mano Sagrada?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 30,
@@ -849,7 +1201,8 @@
         "Encuentra una pieza con detalles que la vuelven un regalo memorable."
       ],
       "note": "Concepto basado en la tienda pública de Marea Magdalena; las afirmaciones de materiales se deben validar con la ficha de cada producto."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 31,
@@ -860,9 +1213,12 @@
     "website": "",
     "confidence": "media",
     "researchStatus": "parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://elespaciodigital.com/entretenimiento/emprendedores-que-brillan-en-premio-local/"
+      "https://elespaciodigital.com/entretenimiento/emprendedores-que-brillan-en-premio-local/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
     ],
     "landing": {
       "layout": "goodvibes",
@@ -887,7 +1243,8 @@
         "Conoce la historia de la marca y su propuesta de materiales."
       ],
       "note": "La información pública encontrada describe a Marmara Swimwear como una marca colombiana; sitio oficial y vigencia de Instagram quedan por validar."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 32,
@@ -898,11 +1255,14 @@
     "website": "https://maroloeyewear.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
       "https://maroloeyewear.co/",
       "https://maroloeyewear.co/pages/sobre-nosotros",
-      "https://www.pixnoy.com/es/profile/marolosun/"
+      "https://www.pixnoy.com/es/profile/marolosun/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
     ],
     "landing": {
       "layout": "chromatic",
@@ -927,7 +1287,8 @@
         "Descubre gafas de sol y estilos de las colecciones beach."
       ],
       "note": "La tienda incluye múltiples formas, colores y colecciones; las recomendaciones no sustituyen una asesoría de salud visual."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 33,
@@ -941,7 +1302,32 @@
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e7df",
+      "ink": "#2b211f",
+      "accent": "#a95255",
+      "surface": "#fffaf6",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Una nueva forma de expresar tu estilo.",
+      "body": "Una experiencia breve para descubrir Más Cincuenta y Siete, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Más Cincuenta y Siete?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 34,
@@ -982,7 +1368,8 @@
         "Mira las piezas con más actitud y mezcla sin buscar perfección."
       ],
       "note": "Concepto inspirado en el lenguaje público de ORBON y sus colecciones de ropa."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 35,
@@ -1022,7 +1409,8 @@
         "Mira esenciales para combinar en más de un plan."
       ],
       "note": "Concepto basado en las categorías y narrativa pública de Palms Capra; ajustar el catálogo a las colecciones vigentes al entregar."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 36,
@@ -1034,7 +1422,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e2ece8",
+      "ink": "#25342e",
+      "accent": "#587f6b",
+      "surface": "#f8fcf9",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Renasce, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Renasce?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 37,
@@ -1046,7 +1459,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Ronner, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Ronner?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 38,
@@ -1086,7 +1524,8 @@
         "Encuentra un detalle para alguien importante."
       ],
       "note": "Concepto basado en la historia pública de SENDA y la sensibilidad artística de Nelly Rojas."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 39,
@@ -1098,7 +1537,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e9e2d8",
+      "ink": "#2f2922",
+      "accent": "#8b6c4b",
+      "surface": "#faf7f1",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Shaloom, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Shaloom?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 40,
@@ -1112,7 +1576,32 @@
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e9e2d8",
+      "ink": "#2f2922",
+      "accent": "#8b6c4b",
+      "surface": "#faf7f1",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Encuentra una pieza que se sienta muy tú.",
+      "body": "Una experiencia breve para descubrir Sol & Neptuno, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Sol & Neptuno?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 41,
@@ -1123,11 +1612,14 @@
     "website": "https://www.thenylonclub.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
       "https://www.thenylonclub.com/",
       "https://www.thenylonclub.com/pages/quienes-somos",
-      "https://www.pixnoy.com/es/profile/thenylonclub/"
+      "https://www.pixnoy.com/es/profile/thenylonclub/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
     ],
     "landing": {
       "layout": "chromatic",
@@ -1152,31 +1644,90 @@
         "Mira los esenciales y básicos de larga duración."
       ],
       "note": "La marca se describe como moda íntima hecha en Colombia con foco en diseño, sensualidad y sostenibilidad; cada producto mantiene sus propias características y garantías."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 42,
     "name": "Triskel",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/triskelactive/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#f1e5ed",
+      "ink": "#342430",
+      "accent": "#a55f83",
+      "surface": "#fff9fc",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Una nueva forma de expresar tu estilo.",
+      "body": "Una experiencia breve para descubrir Triskel, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Triskel?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 43,
     "name": "Utópico",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/utopicoclothes/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e9e2d8",
+      "ink": "#2f2922",
+      "accent": "#8b6c4b",
+      "surface": "#faf7f1",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Utópico, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Algo para todos los días",
+      "experienceTitle": "¿Qué te gustaría encontrar en Utópico?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 44,
@@ -1216,7 +1767,8 @@
         "Mira prendas y accesorios resort que complementan el swimwear."
       ],
       "note": "La tienda organiza swimwear, resortwear, accesorios y líneas infantiles; el concepto ayuda a navegar por el plan de uso."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 45,
@@ -1230,7 +1782,32 @@
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#e9e2d8",
+      "ink": "#2f2922",
+      "accent": "#8b6c4b",
+      "surface": "#faf7f1",
+      "eyebrow": "Diseño para llevar a tu manera",
+      "headline": "Tu próximo look puede empezar aquí.",
+      "body": "Una experiencia breve para descubrir Vibes, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una ocasión especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Vibes?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para todos los días",
+        "Una ocasión especial",
+        "Quiero descubrir novedades"
+      ],
+      "recommendations": [
+        "Explora piezas versátiles para acompañar tu rutina.",
+        "Encuentra una opción para ese plan que ya tienes en mente.",
+        "Conoce las novedades y encuentra tu próxima favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 46,
@@ -1269,7 +1846,8 @@
         "Mira colores y siluetas que puedan funcionar en varios looks."
       ],
       "note": "La dirección visual se basa en la descripción pública de VORN como marca de knitwear con comodidad y elegancia natural."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 47,
@@ -1281,7 +1859,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir 1986 Studios, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una pieza para mí",
+      "experienceTitle": "¿Qué te gustaría encontrar en 1986 Studios?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 48,
@@ -1293,7 +1896,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Ariché, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo con significado",
+      "experienceTitle": "¿Qué te gustaría encontrar en Ariché?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 49,
@@ -1307,7 +1935,32 @@
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#eee8e4",
+      "ink": "#302724",
+      "accent": "#9c6e70",
+      "surface": "#fcf8f5",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Elige un detalle que hable por ti.",
+      "body": "Una experiencia breve para descubrir By Ana Plata, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo con significado",
+      "experienceTitle": "¿Qué te gustaría encontrar en By Ana Plata?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 50,
@@ -1319,19 +1972,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#eee8e4",
+      "ink": "#302724",
+      "accent": "#9c6e70",
+      "surface": "#fcf8f5",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Elige un detalle que hable por ti.",
+      "body": "Una experiencia breve para descubrir Daniela Madrid, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero conocer la colección",
+      "experienceTitle": "¿Qué te gustaría encontrar en Daniela Madrid?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 51,
     "name": "Karrousel",
     "category": "Joyerías",
     "score": 84,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/karrouseljewelry/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#e8e9e1",
+      "ink": "#252b25",
+      "accent": "#75815e",
+      "surface": "#f8f9f4",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Hay historias que también se llevan puestas.",
+      "body": "Una experiencia breve para descubrir Karrousel, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo con significado",
+      "experienceTitle": "¿Qué te gustaría encontrar en Karrousel?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 52,
@@ -1371,7 +2078,8 @@
         "Encuentra una pieza que puedas llevar como un gesto propio."
       ],
       "note": "La marca habla de joyas para celebrar momentos importantes y ofrece personalización; diseños, piedras y tiempos deben confirmarse con su equipo."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 53,
@@ -1383,7 +2091,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Luisa Lopez, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una pieza para mí",
+      "experienceTitle": "¿Qué te gustaría encontrar en Luisa Lopez?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 54,
@@ -1395,7 +2128,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Musae, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo con significado",
+      "experienceTitle": "¿Qué te gustaría encontrar en Musae?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 55,
@@ -1407,31 +2165,114 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Oche Oche, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una pieza para mí",
+      "experienceTitle": "¿Qué te gustaría encontrar en Oche Oche?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 56,
     "name": "Sodhana",
     "category": "Joyerías",
     "score": 84,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/sodhana_jewerly/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#eee8e4",
+      "ink": "#302724",
+      "accent": "#9c6e70",
+      "surface": "#fcf8f5",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Elige un detalle que hable por ti.",
+      "body": "Una experiencia breve para descubrir Sodhana, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Una pieza para mí",
+      "experienceTitle": "¿Qué te gustaría encontrar en Sodhana?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 57,
     "name": "Studs by Lucie",
     "category": "Joyerías",
     "score": 84,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/luciejewelry_/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Studs by Lucie, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero conocer la colección",
+      "experienceTitle": "¿Qué te gustaría encontrar en Studs by Lucie?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 58,
@@ -1445,7 +2286,32 @@
     "attendanceStatus": "mencionada-como-participante-en-prensa",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#f2ead8",
+      "ink": "#2b2417",
+      "accent": "#98783d",
+      "surface": "#fbf7ed",
+      "eyebrow": "Detalles para llevar contigo",
+      "headline": "Una pieza puede guardar mucho más que un recuerdo.",
+      "body": "Una experiencia breve para descubrir Vold, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo con significado",
+      "experienceTitle": "¿Qué te gustaría encontrar en Vold?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Una pieza para mí",
+        "Un regalo con significado",
+        "Quiero conocer la colección"
+      ],
+      "recommendations": [
+        "Descubre piezas para hacer parte de tu día a día.",
+        "Encuentra un detalle para celebrar a alguien especial.",
+        "Explora la colección y sus diferentes formas de expresión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 59,
@@ -1457,7 +2323,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#efe8dc",
+      "ink": "#28231e",
+      "accent": "#99714c",
+      "surface": "#fffaf3",
+      "eyebrow": "El detalle que completa",
+      "headline": "A veces todo empieza por un detalle.",
+      "body": "Una experiencia breve para descubrir Alesia, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para un plan especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Alesia?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 60,
@@ -1469,7 +2360,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#efe8dc",
+      "ink": "#28231e",
+      "accent": "#99714c",
+      "surface": "#fffaf3",
+      "eyebrow": "El detalle que completa",
+      "headline": "A veces todo empieza por un detalle.",
+      "body": "Una experiencia breve para descubrir Ammo Eyewear, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para mi look diario",
+      "experienceTitle": "¿Qué te gustaría encontrar en Ammo Eyewear?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 61,
@@ -1481,7 +2397,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#efe8dc",
+      "ink": "#28231e",
+      "accent": "#99714c",
+      "surface": "#fffaf3",
+      "eyebrow": "El detalle que completa",
+      "headline": "A veces todo empieza por un detalle.",
+      "body": "Una experiencia breve para descubrir Bluhen, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para mi look diario",
+      "experienceTitle": "¿Qué te gustaría encontrar en Bluhen?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 62,
@@ -1493,19 +2434,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#e6ebe8",
+      "ink": "#242b26",
+      "accent": "#5d786c",
+      "surface": "#f8fbf9",
+      "eyebrow": "El detalle que completa",
+      "headline": "Encuentra ese acento que cambia el conjunto.",
+      "body": "Una experiencia breve para descubrir Divina Accesorios, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para un plan especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Divina Accesorios?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 63,
     "name": "Handells",
     "category": "Accesorios",
     "score": 83,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/handellsoficial/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "threads",
+      "background": "#e6ebe8",
+      "ink": "#242b26",
+      "accent": "#5d786c",
+      "surface": "#f8fbf9",
+      "eyebrow": "El detalle que completa",
+      "headline": "Encuentra ese acento que cambia el conjunto.",
+      "body": "Una experiencia breve para descubrir Handells, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para mi look diario",
+      "experienceTitle": "¿Qué te gustaría encontrar en Handells?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 64,
@@ -1517,33 +2512,115 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#efe8dc",
+      "ink": "#28231e",
+      "accent": "#99714c",
+      "surface": "#fffaf3",
+      "eyebrow": "El detalle que completa",
+      "headline": "A veces todo empieza por un detalle.",
+      "body": "Una experiencia breve para descubrir Madame Pompom, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para un plan especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Madame Pompom?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 65,
     "name": "Red Flag Swimwear",
     "category": "Swimwear",
     "score": 83,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/redflagswimwear/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f3e5e1",
+      "ink": "#3a2924",
+      "accent": "#d17b66",
+      "surface": "#fff9f6",
+      "eyebrow": "Listo para el próximo plan",
+      "headline": "Tu próxima escapada empieza con una buena elección.",
+      "body": "Una experiencia breve para descubrir Red Flag Swimwear, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un día de playa",
+      "experienceTitle": "¿Qué te gustaría encontrar en Red Flag Swimwear?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Un día de playa",
+        "Estoy preparando un viaje",
+        "Quiero ver opciones"
+      ],
+      "recommendations": [
+        "Explora alternativas para tus días de sol.",
+        "Busca piezas que acompañen los planes que tienes por delante.",
+        "Descubre la colección y elige tu siguiente favorita."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 66,
     "name": "Renesme Hairclips",
     "category": "Accesorios",
     "score": 83,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/renesme_hairclips/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "threads",
+      "background": "#e9e5ee",
+      "ink": "#282331",
+      "accent": "#71658d",
+      "surface": "#faf9fc",
+      "eyebrow": "El detalle que completa",
+      "headline": "Tu próxima pieza favorita está por descubrirse.",
+      "body": "Una experiencia breve para descubrir Renesme Hairclips, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Para un plan especial",
+      "experienceTitle": "¿Qué te gustaría encontrar en Renesme Hairclips?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 67,
@@ -1555,7 +2632,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "threads",
+      "background": "#e9e5ee",
+      "ink": "#282331",
+      "accent": "#71658d",
+      "surface": "#faf9fc",
+      "eyebrow": "El detalle que completa",
+      "headline": "Tu próxima pieza favorita está por descubrirse.",
+      "body": "Una experiencia breve para descubrir Society Bags, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy buscando un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Society Bags?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para mi look diario",
+        "Para un plan especial",
+        "Estoy buscando un regalo"
+      ],
+      "recommendations": [
+        "Explora accesorios que puedas combinar a tu manera.",
+        "Encuentra una pieza para llevar a tu próximo plan.",
+        "Descubre detalles que se sienten especiales para regalar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 68,
@@ -1566,9 +2668,12 @@
     "website": "https://sofiadelmar.co/",
     "confidence": "media",
     "researchStatus": "parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://www.pixnoy.com/es/profile/sofiadelmar.sw/"
+      "https://www.pixnoy.com/es/profile/sofiadelmar.sw/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
     ],
     "landing": {
       "layout": "goodvibes",
@@ -1593,33 +2698,91 @@
         "Descubre estampados y siluetas con más presencia."
       ],
       "note": "El perfil de Instagram enlaza a sofiadelmar.co; confirmar que esa web sigue activa y corresponde al catálogo de la marca antes de entregar."
-    }
+    },
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
   },
   {
     "rank": 69,
     "name": "Love Tree Leather",
     "category": "Zapatos",
     "score": 82,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/lovetreeleather/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "atelier",
+      "background": "#eee6df",
+      "ink": "#302522",
+      "accent": "#97654d",
+      "surface": "#faf6f2",
+      "eyebrow": "El siguiente paso empieza aquí",
+      "headline": "Encuentra el par para tu próximo plan.",
+      "body": "Una experiencia breve para descubrir Love Tree Leather, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco versatilidad",
+      "experienceTitle": "¿Qué te gustaría encontrar en Love Tree Leather?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Para todos los días",
+        "Para una ocasión especial",
+        "Busco versatilidad"
+      ],
+      "recommendations": [
+        "Explora alternativas para acompañarte en tu rutina.",
+        "Encuentra un diseño para ese plan importante.",
+        "Descubre opciones que puedan funcionar en más de una ocasión."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 70,
     "name": "MICLOTT",
     "category": "Moda Hombre",
     "score": 82,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/miclottdesign/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#e7e5e2",
+      "ink": "#25282a",
+      "accent": "#52657b",
+      "surface": "#faf9f7",
+      "eyebrow": "Diseño que acompaña tu día",
+      "headline": "El siguiente plan empieza con lo que llevas.",
+      "body": "Una experiencia breve para descubrir MICLOTT, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un esencial",
+      "experienceTitle": "¿Qué te gustaría encontrar en MICLOTT?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Un esencial",
+        "Una pieza protagonista",
+        "Quiero ver la colección"
+      ],
+      "recommendations": [
+        "Encuentra prendas para sumar a tu rotación cotidiana.",
+        "Explora opciones con más carácter para tu próximo look.",
+        "Recorre la colección y encuentra lo que te representa."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 71,
@@ -1631,7 +2794,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#e2eeef",
+      "ink": "#233538",
+      "accent": "#56828a",
+      "surface": "#f7fbfb",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Empieza por lo que tu día necesita hoy.",
+      "body": "Una experiencia breve para descubrir Aura Wellness, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero una pausa",
+      "experienceTitle": "¿Qué te gustaría encontrar en Aura Wellness?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 72,
@@ -1643,7 +2831,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#efe8df",
+      "ink": "#342c24",
+      "accent": "#a37a4d",
+      "surface": "#fcf9f4",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Encuentra una forma de cuidar tu bienestar.",
+      "body": "Una experiencia breve para descubrir Auroma Termoterapia, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy explorando opciones",
+      "experienceTitle": "¿Qué te gustaría encontrar en Auroma Termoterapia?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 73,
@@ -1655,7 +2868,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#e2eeef",
+      "ink": "#233538",
+      "accent": "#56828a",
+      "surface": "#f7fbfb",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Empieza por lo que tu día necesita hoy.",
+      "body": "Una experiencia breve para descubrir FHN Nutrition, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy explorando opciones",
+      "experienceTitle": "¿Qué te gustaría encontrar en FHN Nutrition?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 74,
@@ -1667,33 +2905,115 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#efe8df",
+      "ink": "#342c24",
+      "accent": "#a37a4d",
+      "surface": "#fcf9f4",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Encuentra una forma de cuidar tu bienestar.",
+      "body": "Una experiencia breve para descubrir Harmony Life, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy explorando opciones",
+      "experienceTitle": "¿Qué te gustaría encontrar en Harmony Life?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 75,
     "name": "PLÜG-E",
     "category": "Wellness",
     "score": 80,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/pluge.co/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "glow",
+      "background": "#e8eee4",
+      "ink": "#27352b",
+      "accent": "#65835d",
+      "surface": "#f7faf5",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Un pequeño cambio puede abrir una pausa nueva.",
+      "body": "Una experiencia breve para descubrir PLÜG-E, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco más energía",
+      "experienceTitle": "¿Qué te gustaría encontrar en PLÜG-E?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 76,
     "name": "SAKROS",
     "category": "Wellness",
     "score": 80,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/sakros.co/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "glow",
+      "background": "#e2eeef",
+      "ink": "#233538",
+      "accent": "#56828a",
+      "surface": "#f7fbfb",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Empieza por lo que tu día necesita hoy.",
+      "body": "Una experiencia breve para descubrir SAKROS, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy explorando opciones",
+      "experienceTitle": "¿Qué te gustaría encontrar en SAKROS?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 77,
@@ -1705,69 +3025,238 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "glow",
+      "background": "#e8eee4",
+      "ink": "#27352b",
+      "accent": "#65835d",
+      "surface": "#f7faf5",
+      "eyebrow": "Un ritual cotidiano para ti",
+      "headline": "Un pequeño cambio puede abrir una pausa nueva.",
+      "body": "Una experiencia breve para descubrir Termox, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy explorando opciones",
+      "experienceTitle": "¿Qué te gustaría encontrar en Termox?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero una pausa",
+        "Busco más energía",
+        "Estoy explorando opciones"
+      ],
+      "recommendations": [
+        "Explora productos o experiencias para acompañar tus pausas.",
+        "Descubre opciones que puedan integrarse a tu rutina activa.",
+        "Conoce la propuesta y encuentra por dónde empezar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 78,
     "name": "Alú Baby",
     "category": "Kids",
     "score": 77,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/alu_baby.co/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e6edf4",
+      "ink": "#29323c",
+      "accent": "#6a8dac",
+      "surface": "#fafcff",
+      "eyebrow": "Pequeños momentos, grandes sonrisas",
+      "headline": "Encuentra algo especial para celebrar.",
+      "body": "Una experiencia breve para descubrir Alú Baby, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Un regalo para celebrar",
+      "experienceTitle": "¿Qué te gustaría encontrar en Alú Baby?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Un regalo para celebrar",
+        "Algo para su día a día",
+        "Quiero ver novedades"
+      ],
+      "recommendations": [
+        "Descubre ideas para una fecha especial.",
+        "Explora productos pensados para su rutina.",
+        "Conoce las novedades y encuentra inspiración."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 79,
     "name": "El Animalario",
     "category": "Pets",
     "score": 76,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/elanimalario/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f0e4e4",
+      "ink": "#342626",
+      "accent": "#ac6668",
+      "surface": "#fff9f9",
+      "eyebrow": "Para quien siempre te acompaña",
+      "headline": "Consentir también puede ser parte de la rutina.",
+      "body": "Una experiencia breve para descubrir El Animalario, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Estoy conociendo la marca",
+      "experienceTitle": "¿Qué te gustaría encontrar en El Animalario?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero sorprenderlo",
+        "Busco algo para todos los días",
+        "Estoy conociendo la marca"
+      ],
+      "recommendations": [
+        "Encuentra una idea para celebrar a tu compañero.",
+        "Explora opciones para sumar a sus momentos cotidianos.",
+        "Conoce la propuesta y elige por dónde comenzar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 80,
     "name": "GOOMS",
     "category": "Pets",
     "score": 76,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/gooms_co/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f0e4e4",
+      "ink": "#342626",
+      "accent": "#ac6668",
+      "surface": "#fff9f9",
+      "eyebrow": "Para quien siempre te acompaña",
+      "headline": "Consentir también puede ser parte de la rutina.",
+      "body": "Una experiencia breve para descubrir GOOMS, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero sorprenderlo",
+      "experienceTitle": "¿Qué te gustaría encontrar en GOOMS?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero sorprenderlo",
+        "Busco algo para todos los días",
+        "Estoy conociendo la marca"
+      ],
+      "recommendations": [
+        "Encuentra una idea para celebrar a tu compañero.",
+        "Explora opciones para sumar a sus momentos cotidianos.",
+        "Conoce la propuesta y elige por dónde comenzar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 81,
     "name": "Mungos Pet",
     "category": "Pets",
     "score": 76,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/mungospet/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e9ede6",
+      "ink": "#29332a",
+      "accent": "#71835b",
+      "surface": "#f8fbf6",
+      "eyebrow": "Para quien siempre te acompaña",
+      "headline": "Descubre algo para su próximo plan favorito.",
+      "body": "Una experiencia breve para descubrir Mungos Pet, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero sorprenderlo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Mungos Pet?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero sorprenderlo",
+        "Busco algo para todos los días",
+        "Estoy conociendo la marca"
+      ],
+      "recommendations": [
+        "Encuentra una idea para celebrar a tu compañero.",
+        "Explora opciones para sumar a sus momentos cotidianos.",
+        "Conoce la propuesta y elige por dónde comenzar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 82,
     "name": "TruPet Kitchen",
     "category": "Pets",
     "score": 76,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/trupetkitchen/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
     "evidence": [
-      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
-    ]
+      "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#e9ede6",
+      "ink": "#29332a",
+      "accent": "#71835b",
+      "surface": "#f8fbf6",
+      "eyebrow": "Para quien siempre te acompaña",
+      "headline": "Descubre algo para su próximo plan favorito.",
+      "body": "Una experiencia breve para descubrir TruPet Kitchen, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero sorprenderlo",
+      "experienceTitle": "¿Qué te gustaría encontrar en TruPet Kitchen?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero sorprenderlo",
+        "Busco algo para todos los días",
+        "Estoy conociendo la marca"
+      ],
+      "recommendations": [
+        "Encuentra una idea para celebrar a tu compañero.",
+        "Explora opciones para sumar a sus momentos cotidianos.",
+        "Conoce la propuesta y elige por dónde comenzar."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 83,
@@ -1779,7 +3268,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#eee9df",
+      "ink": "#30291f",
+      "accent": "#9b704b",
+      "surface": "#faf7f0",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Un espacio también cuenta quién eres.",
+      "body": "Una experiencia breve para descubrir Amasa, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Amasa?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 84,
@@ -1791,7 +3305,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Artesanías de Boyacá, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Artesanías de Boyacá?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 85,
@@ -1803,7 +3342,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Artree, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Solo estoy explorando",
+      "experienceTitle": "¿Qué te gustaría encontrar en Artree?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 86,
@@ -1815,19 +3379,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#eee9df",
+      "ink": "#30291f",
+      "accent": "#9b704b",
+      "surface": "#faf7f0",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Un espacio también cuenta quién eres.",
+      "body": "Una experiencia breve para descubrir Besos al Alma, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Besos al Alma?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 87,
     "name": "Bogotá Chirriada",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/bogota_chirriada/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Bogotá Chirriada, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Bogotá Chirriada?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 88,
@@ -1839,19 +3457,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#eee9df",
+      "ink": "#30291f",
+      "accent": "#9b704b",
+      "surface": "#faf7f0",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Un espacio también cuenta quién eres.",
+      "body": "Una experiencia breve para descubrir Decoraíces, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Decoraíces?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 89,
     "name": "GOAT Design",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/goat_design/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir GOAT Design, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en GOAT Design?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 90,
@@ -1863,7 +3535,32 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#eee9df",
+      "ink": "#30291f",
+      "accent": "#9b704b",
+      "surface": "#faf7f0",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Un espacio también cuenta quién eres.",
+      "body": "Una experiencia breve para descubrir Haven and Hush, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Solo estoy explorando",
+      "experienceTitle": "¿Qué te gustaría encontrar en Haven and Hush?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 91,
@@ -1875,19 +3572,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Le Petit Perfumes, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Solo estoy explorando",
+      "experienceTitle": "¿Qué te gustaría encontrar en Le Petit Perfumes?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 92,
     "name": "Make It Burn",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
+    "instagram": "https://www.instagram.com/makeitburncandles/",
+    "website": "https://makeitburn.co/",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#e7e9e3",
+      "ink": "#292e28",
+      "accent": "#6c7861",
+      "surface": "#f9faf6",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Pequeños detalles, otra manera de habitar.",
+      "body": "Una experiencia breve para descubrir Make It Burn, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Make It Burn?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 93,
@@ -1899,19 +3650,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Malba Home, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Malba Home?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 94,
     "name": "Nübe Photobooth",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
+    "instagram": "https://www.instagram.com/nuebephotobooth/",
+    "website": "https://nuebephotobooth.com/",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#eee9df",
+      "ink": "#30291f",
+      "accent": "#9b704b",
+      "surface": "#faf7f0",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Un espacio también cuenta quién eres.",
+      "body": "Una experiencia breve para descubrir Nübe Photobooth, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Nübe Photobooth?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 95,
@@ -1923,31 +3728,114 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Poética, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Poética?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 96,
     "name": "Tabi Clean",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/tabiclean/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Tabi Clean, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero transformar un espacio",
+      "experienceTitle": "¿Qué te gustaría encontrar en Tabi Clean?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 97,
     "name": "Visanto Atelier",
     "category": "Hogar",
     "score": 74,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/visanto.atelier/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Visanto Atelier, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Solo estoy explorando",
+      "experienceTitle": "¿Qué te gustaría encontrar en Visanto Atelier?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 98,
@@ -1959,19 +3847,73 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "timeless",
+      "background": "#f0e4dc",
+      "ink": "#332720",
+      "accent": "#b36c50",
+      "surface": "#fff9f5",
+      "eyebrow": "Hazlo sentir más tuyo",
+      "headline": "Encuentra inspiración para tu próximo rincón.",
+      "body": "Una experiencia breve para descubrir Zeta, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Zeta?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Quiero transformar un espacio",
+        "Busco un regalo",
+        "Solo estoy explorando"
+      ],
+      "recommendations": [
+        "Descubre detalles para darle carácter a tu casa.",
+        "Encuentra un objeto especial para regalar.",
+        "Recorre la propuesta y guarda inspiración para después."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 99,
     "name": "Higgs Foods",
     "category": "Gastronomía",
     "score": 56,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/higgsfoods/",
     "website": "",
-    "confidence": "preliminar",
+    "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
-    "evidence": []
+    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "evidence": [
+      "https://www.pixnoy.com/es/profile/feriaeva.co/",
+      "https://www.pixnoy.com/es/post/6713155263342663286647/",
+      "https://www.pixnoy.com/es/post/6730701417523263584255/"
+    ],
+    "landing": {
+      "layout": "bodycare",
+      "background": "#efe4e0",
+      "ink": "#392420",
+      "accent": "#b05b47",
+      "surface": "#fff9f7",
+      "eyebrow": "Un antojo merece su momento",
+      "headline": "Elige una ruta para encontrar tu nuevo favorito.",
+      "body": "Una experiencia breve para descubrir Higgs Foods, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Busco un regalo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Higgs Foods?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para compartir",
+        "Quiero probar algo nuevo",
+        "Busco un regalo"
+      ],
+      "recommendations": [
+        "Encuentra opciones para poner al centro de la mesa.",
+        "Explora sabores nuevos y elige tu próxima sorpresa.",
+        "Descubre ideas para regalar un momento delicioso."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   },
   {
     "rank": 100,
@@ -1983,6 +3925,31 @@
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [],
+    "landing": {
+      "layout": "bodycare",
+      "background": "#efe4e0",
+      "ink": "#392420",
+      "accent": "#b05b47",
+      "surface": "#fff9f7",
+      "eyebrow": "Un antojo merece su momento",
+      "headline": "Elige una ruta para encontrar tu nuevo favorito.",
+      "body": "Una experiencia breve para descubrir Picosa Flame, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
+      "cta": "Quiero probar algo nuevo",
+      "experienceTitle": "¿Qué te gustaría encontrar en Picosa Flame?",
+      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "options": [
+        "Algo para compartir",
+        "Quiero probar algo nuevo",
+        "Busco un regalo"
+      ],
+      "recommendations": [
+        "Encuentra opciones para poner al centro de la mesa.",
+        "Explora sabores nuevos y elige tu próxima sorpresa.",
+        "Descubre ideas para regalar un momento delicioso."
+      ],
+      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+    },
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
   }
 ]
