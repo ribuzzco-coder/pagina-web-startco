@@ -234,7 +234,7 @@ export default function EvaBrandPage() {
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
           {featuredProducts.map((product,index)=><a key={product.href} href={product.href} target="_blank" rel="noreferrer" className="group block">
-            <div className={"relative aspect-square overflow-hidden p-2 "+art.shape} style={{background:brand.name === "LaMachaMex"?"#fff4bd":profile.background,borderRadius:art.radius}}>
+            <div className={"relative overflow-hidden "+(brand.name === "BSOUL" ? "aspect-[3/4] p-0" : "aspect-square p-2")+" "+art.shape} style={{background:brand.name === "LaMachaMex"?"#fff4bd":profile.background,borderRadius:art.radius}}>
               <img src={product.url} alt={product.name} className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.02]" loading="lazy" referrerPolicy="no-referrer"/>
             </div>
             <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{product.name}</p>{product.price&&<p className="mt-1 text-xs opacity-65">{product.price}</p>}
@@ -242,7 +242,7 @@ export default function EvaBrandPage() {
         </div>
       </section>}
 
-      <section id="historia" className="grid grid-cols-[.88fr_1.12fr] border-t" style={{borderColor:`${profile.accent}33`}}>
+      <section id="historia" className="grid grid-cols-1 border-t sm:grid-cols-[.88fr_1.12fr]" style={{borderColor:`${profile.accent}33`}}>
         <div className={"relative min-h-64 overflow-hidden "+art.shape} style={{background:profile.background,borderRadius:art.radius}}>
           {officialImages[1]&&<img src={officialImages[1].url} alt={officialImages[1].alt||`Detalle editorial de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/>}
         </div>
