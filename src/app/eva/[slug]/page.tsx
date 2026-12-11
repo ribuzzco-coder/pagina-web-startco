@@ -113,7 +113,7 @@ export default function EvaBrandPage() {
   const liveHero = assets?.title !== "Instagram" && assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark|favicon|icon/i.test(assets.heroImage) ? assets.heroImage : undefined;
   const logoImage = assets?.logoImage;
   const isLaMacha = brand.name === "LaMachaMex";
-  const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.curatedHeroImage, brand.heroImage, liveHero, ...(brand.curatedGallery ?? []).map((image) => image.url), ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []).map((image) => image.url)]).filter((url, index, list): url is string => Boolean(url) && list.indexOf(url) === index && url !== logoImage && !/logo|wordmark|favicon|icon/i.test(url));
+  const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.curatedHeroImage, brand.heroImage, liveHero, ...(brand.curatedGallery ?? []).map((image) => image.url), ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []).map((image) => image.url)]).filter((url, index, list): url is string => typeof url === "string" && list.indexOf(url) === index && url !== logoImage && !/logo|wordmark|favicon|icon/i.test(url));
   const heroImage = heroCandidates[heroImageIndex];
   const featuredProducts: { url: string; name: string; href: string; price?: string }[] = brand.curatedProducts?.length
     ? brand.curatedProducts.slice(0,6)
