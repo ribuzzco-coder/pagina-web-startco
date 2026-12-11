@@ -28,9 +28,7 @@ export async function POST(request: Request) {
     const parsed = schema.safeParse(await readJsonBody<unknown>(request));
     if (!parsed.success) return apiError(400, "INVALID_PAYLOAD", "Revisa tus datos y acepta el tratamiento para continuar.");
 
-    const webhook = parsed.data.brand === "LaMachaMex"
-      ? env.BIONDA_SHEETS_WEBHOOK_URL
-      : env.GOOGLE_SHEETS_WEBHOOK_URL;
+    const webhook = env.FERIA_EVA_SHEETS_WEBHOOK_URL;
     if (!webhook) return apiError(503, "LEAD_STORAGE_NOT_CONFIGURED", "El registro está temporalmente en configuración.");
 
     const submittedAt = new Date().toISOString();
@@ -39,19 +37,25 @@ export async function POST(request: Request) {
       "Medio · cebolla asada": "Muestra propuesta · Rayo Asador",
       "Alto · habanero": "Muestra propuesta · Dragón Inmortal",
     };
-    const isLamacha = parsed.data.brand === "LaMachaMex";
+    const isLamacha = parsed.data.brand.toLowerCase() === "lamachamex";
+    const brandSlug = parsed.data.brand
+      .normalize("NFD")
+      .replace(/[\\u0300-\\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "");
     const response = await fetch(webhook, {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
         ...parsed.data,
-        brand: isLamacha ? "lamachamex" : parsed.data.brand,
+        brand: brandSlug,
         brandLabel: parsed.data.brand,
         productInterest: parsed.data.preference,
         preference: parsed.data.preference,
         samplePrize: isLamacha ? sampleByPreference[parsed.data.preference] ?? "Muestra propuesta" : "",
-        consentVersion: isLamacha ? "lamachamex-muestra-propuesta-v1" : "",
-        sourcePath: "/eva/lamachamex",
+        consentVersion: isLamacha ? "lamachamex-muestra-propuesta-v1" : "feria-eva-lead-v1",
+        sourcePath: `/eva/${brandSlug}`,
         source: "feria-eva-brand-experience",
         submittedAt,
         consentAt: submittedAt,
