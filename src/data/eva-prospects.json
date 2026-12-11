@@ -4011,6 +4011,26 @@
     },
     "imageSource": "https://www.lamachamex.com/",
     "landingStatus": "concepto-personalizado-raspa-y-gana-pendiente-de-aprobacion",
-    "heroImage": "https://cdn.shopify.com/s/files/1/0677/9430/5268/files/ChatGPT_Image_11_sept_2026_09_41_59_a.m..png"
+    "heroImage": "https://cdn.shopify.com/s/files/1/0677/9430/5268/files/ChatGPT_Image_11_sept_2026_09_41_59_a.m..png",
+    "curatedProducts": [
+      {
+        "url": "https://www.lamachamex.com/cdn/shop/files/gempages_554242232824103796-6510b6a2-1025-4ccc-bc60-06e32eaf0337.jpg?v=1740872054&width=1200",
+        "name": "Dragón Inmortal · Habaneros secos",
+        "href": "https://www.lamachamex.com/products/salsa-la-macha-3",
+        "price": "$27.900"
+      },
+      {
+        "url": "https://www.lamachamex.com/cdn/shop/files/gempages_554242232824103796-40742947-ed23-4669-8643-1c55cdbdb938.jpg?v=1740872083&width=1200",
+        "name": "Rayo Asador · Cebolla asada",
+        "href": "https://www.lamachamex.com/",
+        "price": "$27.900"
+      },
+      {
+        "url": "https://www.lamachamex.com/cdn/shop/files/gempages_554242232824103796-4cd30c03-1cb6-4ae5-9731-1baca9c57683.jpg?v=1740872105&width=1200",
+        "name": "Místico Nocturno · Arándanos",
+        "href": "https://www.lamachamex.com/",
+        "price": "$27.900"
+      }
+    ]
   }
 ]
