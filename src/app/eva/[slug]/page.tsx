@@ -123,6 +123,7 @@ export default function EvaBrandPage() {
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (!brand) return;
     setBusy(true); setError("");
     const form = new FormData(event.currentTarget);
     try {
