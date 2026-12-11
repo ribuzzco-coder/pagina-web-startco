@@ -8,7 +8,7 @@
     "website": "https://aurorapromakeup.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://aurorapromakeup.com/",
       "https://www.pixnoy.com/es/profile/aurorapromakeup/"
@@ -99,7 +99,12 @@
         "href": "https://aurorapromakeup.com/products/lumi-face-stickers"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 192,
+    "standLabel": "Stand 192 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 2,
@@ -111,7 +116,7 @@
     "confidence": "alta",
     "tiktok": "https://www.tiktok.com/@drglowly",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.drglowly.com/",
       "https://www.drglowly.com/pages/nuestra-historia"
@@ -202,7 +207,12 @@
         "href": "https://www.drglowly.com/products/shimmer-mangostino-pearl"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 166,
+    "standLabel": "Stand 166 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 3,
@@ -213,7 +223,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -242,7 +252,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 130,
+    "standLabel": "Stand 130 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 4,
@@ -323,7 +338,7 @@
     "website": "https://lacobell.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://lacobell.com/",
       "https://lacobell.com/collections/all"
@@ -413,7 +428,12 @@
       }
     ],
     "imageSource": "https://lacobell.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 199,
+    "standLabel": "Stand 199 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 6,
@@ -425,7 +445,7 @@
     "confidence": "alta",
     "socialHub": "https://linktr.ee/nntlab",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.nntlab.com.co/",
       "https://linktr.ee/nntlab",
@@ -508,7 +528,12 @@
         "href": "https://www.nntlab.com.co/collections/perfumes/products/medellin"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 179,
+    "standLabel": "Stand 179 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 7,
@@ -519,7 +544,7 @@
     "website": "https://agybo.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://agybo.com/",
       "https://co.linkedin.com/company/agybo",
@@ -611,7 +636,12 @@
       }
     ],
     "imageSource": "https://agybo.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 42,
+    "standLabel": "Stand 42 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 8,
@@ -764,7 +794,7 @@
     "website": "https://www.anariasatelier.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.anariasatelier.com/",
       "https://www.anariasatelier.com/pages/historia",
@@ -856,7 +886,12 @@
         "href": "https://www.anariasatelier.com/products/top-vuelve"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 14,
+    "standLabel": "Stand 14 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 11,
@@ -867,7 +902,7 @@
     "website": "https://amobethel.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -927,7 +962,12 @@
         "alt": "Video by B E T H E L on November 22, 2026. May be a meme of one or more people, poster and text."
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 7,
+    "standLabel": "Stand 07 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 12,
@@ -1041,7 +1081,7 @@
     "website": "https://casaalba.shop/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -1097,7 +1137,12 @@
     ],
     "curatedProducts": [],
     "imageSource": "https://casaalba.shop/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 29,
+    "standLabel": "Stand 29 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 14,
@@ -1108,7 +1153,7 @@
     "website": "https://closetup.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -1168,7 +1213,12 @@
         "alt": "Closet Up"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 116,
+    "standLabel": "Stand 116 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 15,
@@ -1179,7 +1229,7 @@
     "website": "https://dellaterra.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://dellaterra.co/",
       "https://dellaterra.co/pages/tiendas",
@@ -1252,7 +1302,12 @@
         "href": "https://dellaterra.shop/products/camiseta-bordada-bird-watcher"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 5,
+    "standLabel": "Stand 05 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 16,
@@ -1263,7 +1318,7 @@
     "website": "https://diluvioraincoats.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://diluvioraincoats.com/",
       "https://diluvioraincoats.com/pages/conocenos"
@@ -1339,7 +1394,12 @@
         "href": "https://diluvioraincoats.com/products/ecocuero-porto-cafe?variant=51228789899396"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 91,
+    "standLabel": "Stand 91 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 17,
@@ -1452,7 +1512,7 @@
     "website": "https://www.entresuenos.com.co/",
     "confidence": "media",
     "researchStatus": "parcial-rebrand",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.entresuenos.com.co/",
       "https://www.entresuenos.com.co/pages/quienes-somos",
@@ -1513,7 +1573,12 @@
       }
     ],
     "curatedProducts": [],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 76,
+    "standLabel": "Stand 76 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 19,
@@ -1524,7 +1589,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -1553,7 +1618,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 184,
+    "standLabel": "Stand 184 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 20,
@@ -1564,7 +1634,7 @@
     "website": "https://www.vivianagrondona.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -1595,7 +1665,12 @@
     "curatedGallery": [],
     "curatedProducts": [],
     "imageSource": "https://www.vivianagrondona.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 148,
+    "standLabel": "Stand 148 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 21,
@@ -1606,7 +1681,7 @@
     "website": "https://inthebodies.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -1693,7 +1768,12 @@
       }
     ],
     "imageSource": "https://inthebodies.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 174,
+    "standLabel": "Stand 174 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 22,
@@ -1808,7 +1888,7 @@
     "website": "https://kitara.com.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://kitara.com.co/",
       "https://kitara.com.co/pages/nosotros",
@@ -1899,7 +1979,12 @@
       }
     ],
     "imageSource": "https://kitara.com.co/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 20,
+    "standLabel": "Stand 20 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 24,
@@ -1910,7 +1995,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -1939,7 +2024,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 225,
+    "standLabel": "Stand 225 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 25,
@@ -1950,7 +2040,7 @@
     "website": "https://laocultalw.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://laocultalw.com/",
       "https://laocultalw.com/pages/about-us",
@@ -2016,7 +2106,12 @@
       }
     ],
     "imageSource": "https://laocultalw.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 92,
+    "standLabel": "Stand 92 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 26,
@@ -2098,7 +2193,7 @@
     "website": "https://magdalena1721.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -2185,7 +2280,12 @@
     ],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://magdalena1721.com/",
-    "curatedHeroImage": "https://magdalena1721.com/cdn/shop/files/ChatGPT_Image_30_ago_2026_04_36_49_p.m..png?v=1788125829&amp;width=3840"
+    "curatedHeroImage": "https://magdalena1721.com/cdn/shop/files/ChatGPT_Image_30_ago_2026_04_36_49_p.m..png?v=1788125829&amp;width=3840",
+    "standNumber": 187,
+    "standLabel": "Stand 187 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 28,
@@ -2196,7 +2296,7 @@
     "website": "https://mahothebrand.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -2273,7 +2373,12 @@
       }
     ],
     "imageSource": "https://mahothebrand.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 224,
+    "standLabel": "Stand 224 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 29,
@@ -2284,7 +2389,7 @@
     "website": "https://www.manosagrada.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -2371,7 +2476,12 @@
       }
     ],
     "imageSource": "https://www.manosagrada.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 143,
+    "standLabel": "Stand 143 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 30,
@@ -2782,7 +2892,7 @@
     "website": "https://www.palmscapra.com/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.palmscapra.com/",
       "https://www.palmscapra.com/pages/about-us",
@@ -2842,7 +2952,12 @@
     ],
     "curatedProducts": [],
     "imageSource": "https://www.palmscapra.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 154,
+    "standLabel": "Stand 154 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 36,
@@ -2853,7 +2968,7 @@
     "website": "https://www.renasce.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -2940,7 +3055,12 @@
       }
     ],
     "imageSource": "https://www.renasce.co/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 46,
+    "standLabel": "Stand 46 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 37,
@@ -2951,7 +3071,7 @@
     "website": "https://ronnerdesign.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -3007,7 +3127,12 @@
     "curatedProducts": [],
     "imageSource": "https://ronnerdesign.com/",
     "imageCurationStatus": "seleccionada-fuente-oficial",
-    "curatedHeroImage": "https://ronnerdesign.com/cdn/shop/files/Copy_of_GOOGLE_BANNER_1200_x_628_px.png?v=1754598158&width=2048"
+    "curatedHeroImage": "https://ronnerdesign.com/cdn/shop/files/Copy_of_GOOGLE_BANNER_1200_x_628_px.png?v=1754598158&width=2048",
+    "standNumber": 43,
+    "standLabel": "Stand 43 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 38,
@@ -3089,7 +3214,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "atelier",
@@ -3118,7 +3243,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 28,
+    "standLabel": "Stand 28 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 40,
@@ -3277,7 +3407,7 @@
     "website": "https://triskelactive.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -3337,7 +3467,12 @@
         "alt": "1"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 214,
+    "standLabel": "Stand 214 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 43,
@@ -3590,7 +3725,7 @@
     "website": "https://vorndesign.com.co/",
     "confidence": "media",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://vorndesign.com.co/",
       "https://vorndesign.com/pages/about"
@@ -3680,7 +3815,12 @@
       }
     ],
     "imageSource": "https://vorndesign.com.co/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 114,
+    "standLabel": "Stand 114 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 47,
@@ -3691,7 +3831,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "gemstone",
@@ -3720,7 +3860,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 223,
+    "standLabel": "Stand 223 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 48,
@@ -3831,7 +3976,7 @@
     "website": "https://www.danielamadrid.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "gemstone",
@@ -3887,7 +4032,12 @@
     ],
     "curatedProducts": [],
     "imageSource": "https://www.danielamadrid.co/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 215,
+    "standLabel": "Stand 215 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 51,
@@ -3898,7 +4048,7 @@
     "website": "https://karrousel.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -3958,7 +4108,12 @@
         "alt": "Video by Karrousel on December 06, 2026. May be an image of macrame, anklet, choker, top and text."
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 221,
+    "standLabel": "Stand 221 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 52,
@@ -3969,7 +4124,7 @@
     "website": "https://www.kellybellodesign.com.co/",
     "confidence": "alta",
     "researchStatus": "verificada-parcial",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.kellybellodesign.com.co/",
       "https://www.kellybellodesign.com.co/pages/about",
@@ -4060,7 +4215,12 @@
       }
     ],
     "imageSource": "https://www.kellybellodesign.com.co/",
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 205,
+    "standLabel": "Stand 205 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 53,
@@ -4071,7 +4231,7 @@
     "website": "https://www.luisalopez.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "gemstone",
@@ -4127,7 +4287,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://www.luisalopez.co/",
-    "curatedHeroImage": "https://www.luisalopez.co/cdn/shop/files/Diseno_sin_titulo_b8e2b7cf-950b-42af-81ef-ba1e394b6445.jpg?v=1610374027&width=2048"
+    "curatedHeroImage": "https://www.luisalopez.co/cdn/shop/files/Diseno_sin_titulo_b8e2b7cf-950b-42af-81ef-ba1e394b6445.jpg?v=1610374027&width=2048",
+    "standNumber": 157,
+    "standLabel": "Stand 157 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 54,
@@ -4138,7 +4303,7 @@
     "website": "https://www.musae.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "gemstone",
@@ -4194,7 +4359,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://www.musae.com.co/es",
-    "curatedHeroImage": "https://firebasestorage.googleapis.com/v0/b/musae-jewelry.appspot.com/o/SEO%2Fmusae.com.webp?alt=media&amp;token=53730b46-cd74-4efd-af5e-b341e27f42c0"
+    "curatedHeroImage": "https://firebasestorage.googleapis.com/v0/b/musae-jewelry.appspot.com/o/SEO%2Fmusae.com.webp?alt=media&amp;token=53730b46-cd74-4efd-af5e-b341e27f42c0",
+    "standNumber": 173,
+    "standLabel": "Stand 173 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 55,
@@ -4205,7 +4375,7 @@
     "website": "https://ocheoche.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "gemstone",
@@ -4292,7 +4462,12 @@
     ],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://www.ocheoche.com/",
-    "curatedHeroImage": "https://www.ocheoche.com/cdn/shop/files/Captura_de_pantalla_2026-06-25_a_las_12.05.43_a.m..png?crop=center&amp;height=970&amp;v=1782363957&amp;width=970"
+    "curatedHeroImage": "https://www.ocheoche.com/cdn/shop/files/Captura_de_pantalla_2026-06-25_a_las_12.05.43_a.m..png?crop=center&amp;height=970&amp;v=1782363957&amp;width=970",
+    "standNumber": 171,
+    "standLabel": "Stand 171 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 56,
@@ -4303,7 +4478,7 @@
     "website": "https://sodhana.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -4394,7 +4569,12 @@
         "name": "ANILLO MER EMERALD",
         "href": "https://sodhana.com.co/products/anillo-oval-emerald?variant=47749831295060"
       }
-    ]
+    ],
+    "standNumber": 209,
+    "standLabel": "Stand 209 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 57,
@@ -4405,7 +4585,7 @@
     "website": "https://luciejewelry.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -4465,7 +4645,12 @@
         "alt": "Aretes Mapa"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 167,
+    "standLabel": "Stand 167 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 58,
@@ -4476,7 +4661,7 @@
     "website": "https://voldjewels.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-como-participante-en-prensa",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
@@ -4534,7 +4719,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://voldjewels.com/",
-    "curatedHeroImage": "https://voldjewels.com/cdn/shop/files/IMG_1100_53abf6d0-1bf3-47c2-be19-bfffb59c6deb.jpg?crop=center&height=1200&v=1714666928&width=1200"
+    "curatedHeroImage": "https://voldjewels.com/cdn/shop/files/IMG_1100_53abf6d0-1bf3-47c2-be19-bfffb59c6deb.jpg?crop=center&height=1200&v=1714666928&width=1200",
+    "standNumber": 216,
+    "standLabel": "Stand 216 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 59,
@@ -4545,7 +4735,7 @@
     "website": "https://alesia.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "threads",
@@ -4601,7 +4791,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://alesia.com.co/",
-    "curatedHeroImage": "https://alesia.com.co/cdn/shop/files/IMG_0634-alergia.jpg?v=1796518770&width=1500"
+    "curatedHeroImage": "https://alesia.com.co/cdn/shop/files/IMG_0634-alergia.jpg?v=1796518770&width=1500",
+    "standNumber": 125,
+    "standLabel": "Stand 125 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 60,
@@ -4612,7 +4807,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "threads",
@@ -4641,7 +4836,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 159,
+    "standLabel": "Stand 159 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 61,
@@ -4652,7 +4852,7 @@
     "website": "https://bluhen.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "threads",
@@ -4719,7 +4919,12 @@
     ],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://bluhen.com.co/",
-    "curatedHeroImage": "https://bluhen.com.co/cdn/shop/files/BLUHEN_ORGANIZADORES.png?v=1776360744&amp;width=3840"
+    "curatedHeroImage": "https://bluhen.com.co/cdn/shop/files/BLUHEN_ORGANIZADORES.png?v=1776360744&amp;width=3840",
+    "standNumber": 83,
+    "standLabel": "Stand 83 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 62,
@@ -4861,7 +5066,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "threads",
@@ -4890,7 +5095,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 219,
+    "standLabel": "Stand 219 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 65,
@@ -5075,7 +5285,7 @@
     "website": "https://society-bags.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "threads",
@@ -5131,7 +5341,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://society-bags.com/",
-    "curatedHeroImage": "https://society-bags.com/cdn/shop/files/PAGxx6.jpg?v=1789949310&amp;width=3840"
+    "curatedHeroImage": "https://society-bags.com/cdn/shop/files/PAGxx6.jpg?v=1789949310&amp;width=3840",
+    "standNumber": 129,
+    "standLabel": "Stand 129 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 68,
@@ -5214,7 +5429,7 @@
     "website": "https://www.lovetreeleather.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -5274,7 +5489,12 @@
         "alt": "Love Tree Leather. Tienda de Calzado | Hecho en Colombia"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 86,
+    "standLabel": "Stand 86 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 70,
@@ -5285,7 +5505,7 @@
     "website": "https://miclott.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/",
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
@@ -5346,7 +5566,12 @@
         "alt": "MICLOTT"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 208,
+    "standLabel": "Stand 208 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 71,
@@ -5357,7 +5582,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -5386,7 +5611,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 53,
+    "standLabel": "Stand 53 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 72,
@@ -5397,7 +5627,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -5426,7 +5656,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 19,
+    "standLabel": "Stand 19 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 73,
@@ -5437,7 +5672,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -5466,7 +5701,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 178,
+    "standLabel": "Stand 178 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 74,
@@ -5477,7 +5717,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -5506,7 +5746,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 160,
+    "standLabel": "Stand 160 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 75,
@@ -5694,7 +5939,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "glow",
@@ -5723,7 +5968,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 72,
+    "standLabel": "Stand 72 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 78,
@@ -5842,7 +6092,7 @@
     "website": "https://elanimalario.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -5902,7 +6152,12 @@
         "alt": "Hora de pasear"
       }
     ],
-    "curatedProducts": []
+    "curatedProducts": [],
+    "standNumber": 188,
+    "standLabel": "Stand 188 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 80,
@@ -6164,7 +6419,7 @@
     "website": "https://www.amasaceramica.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "timeless",
@@ -6220,7 +6475,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://www.amasaceramica.com/",
-    "curatedHeroImage": "https://static.wixstatic.com/media/231383_1e2efdbee06545ed98d2002bd35d2f99%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/231383_1e2efdbee06545ed98d2002bd35d2f99%7Emv2.jpg"
+    "curatedHeroImage": "https://static.wixstatic.com/media/231383_1e2efdbee06545ed98d2002bd35d2f99%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/231383_1e2efdbee06545ed98d2002bd35d2f99%7Emv2.jpg",
+    "standNumber": 158,
+    "standLabel": "Stand 158 - Pabellón 94 Semana 1",
+    "standLocation": "Pabellón 94",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 84,
@@ -6370,7 +6630,7 @@
     "website": "https://besosalma.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "timeless",
@@ -6400,7 +6660,12 @@
     "curatedGallery": [],
     "curatedProducts": [],
     "imageCurationStatus": "fuente-oficial-disponible-por-curar",
-    "imageSource": "https://besosalma.com/"
+    "imageSource": "https://besosalma.com/",
+    "standNumber": 247,
+    "standLabel": "Stand 247 - Pabellón Home Semana 1",
+    "standLocation": "Pabellón Home",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 87,
@@ -6731,7 +6996,7 @@
     "website": "https://www.makeitburn.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -6825,7 +7090,12 @@
         "href": "https://www.makeitburn.co/products/dino-cumple"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial"
+    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "standNumber": 254,
+    "standLabel": "Stand 254 - Pabellón Home Semana 1",
+    "standLocation": "Pabellón Home",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 93,
@@ -7007,7 +7277,7 @@
     "website": "https://tabiclean.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -7098,7 +7368,12 @@
         "name": "Pack de repuestos Tabi Clean Jabón de Manos: 4 cajas, 8 tabletas efervescentes que rinden ",
         "href": "https://tabiclean.com/products/pack-repuestos-jabon-de-manos-8-tabletas-288-litros"
       }
-    ]
+    ],
+    "standNumber": 230,
+    "standLabel": "Stand 230 - Pabellón Home Semana 1",
+    "standLocation": "Pabellón Home",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 97,
@@ -7109,7 +7384,7 @@
     "website": "",
     "confidence": "media",
     "researchStatus": "pendiente",
-    "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [
       "https://www.pixnoy.com/es/profile/feriaeva.co/",
       "https://www.pixnoy.com/es/post/6713155263342663286647/",
@@ -7141,7 +7416,12 @@
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fvisanto.atelier%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageCurationStatus": "requiere-activos-publicos-de-instagram",
+    "standNumber": 234,
+    "standLabel": "Stand 234 - Pabellón Home Semana 1",
+    "standLocation": "Pabellón Home",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 98,
@@ -7152,7 +7432,7 @@
     "website": "",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "timeless",
@@ -7181,7 +7461,12 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-por-identificar",
+    "standNumber": 265,
+    "standLabel": "Stand 265 - Pabellón Home Semana 1",
+    "standLocation": "Pabellón Home",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 99,
@@ -7263,7 +7548,7 @@
     "website": "https://picosaflame.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
-    "attendanceStatus": "pendiente",
+    "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
     "evidence": [],
     "landing": {
       "layout": "bodycare",
@@ -7319,7 +7604,12 @@
     "curatedProducts": [],
     "imageCurationStatus": "seleccionada-fuente-oficial",
     "imageSource": "https://picosaflame.com/",
-    "curatedHeroImage": "https://picosaflame.com/cdn/shop/files/uvas_forradas_portada_v4.png?v=1796336234&amp;width=3840"
+    "curatedHeroImage": "https://picosaflame.com/cdn/shop/files/uvas_forradas_portada_v4.png?v=1796336234&amp;width=3840",
+    "standNumber": 51,
+    "standLabel": "Stand 51 - Parque la 93 Semana 1",
+    "standLocation": "Parque la 93",
+    "attendanceWeek": 1,
+    "standEvidenceUrl": "https://mapaferiaeva.com/bogota/"
   },
   {
     "rank": 101,
