@@ -122,109 +122,120 @@ export default function EvaBrandPage() {
     } finally { setBusy(false); }
   }
 
-  return <main style={{background:profile.background,color:profile.ink,fontFamily:"var(--font-jost), sans-serif"}} className="min-h-screen">
-    <header className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-5 sm:px-10">
-      <a href="#inicio" aria-label={`${brand.name} — inicio`} className="flex min-h-10 items-center rounded-full px-3 py-1.5 shadow-sm" style={{background:isDarkColor(profile.background)?profile.surface:"#fff"}}>
-        {logoImage ? <img src={logoImage} alt={brand.name} className={`max-h-10 max-w-36 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="text-lg font-semibold uppercase tracking-[.16em]" style={{color:profile.ink}}>{brand.name}</span>}
-      </a>
-      <nav aria-label="Navegación de marca" className="flex items-center gap-2 text-[10px] uppercase tracking-[.14em] sm:gap-6 sm:text-xs">
-        <a href="#inicio" className="opacity-70 hover:opacity-100">01 / Home</a>
-        {channels[0] && <a href={channels[0].href} target="_blank" rel="noreferrer" className="opacity-70 hover:opacity-100">02 / Shop ↗</a>}
-        <a href="#historia" className="hidden opacity-70 hover:opacity-100 sm:inline">03 / Historia</a>
-      </nav>
-    </header>
-
-    <div className="mx-auto max-w-[1440px] px-5 sm:px-10">
-      <section id="inicio" className="grid min-h-[76vh] items-center gap-8 pb-14 pt-8 md:grid-cols-[.92fr_1.08fr] md:gap-12 md:pb-20 md:pt-10">
-        <div className="order-2 md:order-1">
-          <p className="text-[10px] uppercase tracking-[.26em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</p>
-          <h1 className="mt-6 max-w-2xl text-5xl leading-[.96] tracking-[-.055em] sm:text-7xl lg:text-[5.6rem]">{profile.headline}</h1>
-          <p className="mt-6 max-w-lg text-base leading-relaxed opacity-75 sm:text-lg">{profile.body}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {channels[0] && <a href={channels[0].href} target="_blank" rel="noreferrer" className="rounded-full px-6 py-3 text-sm font-semibold text-white shadow-lg" style={{background:profile.accent}}>Shop now ↗</a>}
-            <a href="#coleccion" className={btn}>Descubrir la marca ↓</a>
-          </div>
-          <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-current/15 pt-4 text-[10px] uppercase tracking-[.18em] opacity-55">
-            {profile.options.slice(0,3).map((item,index)=><span key={item}>0{index+1} &nbsp; {item}</span>)}
+  return <main className="min-h-screen text-[#1d1a13]" style={{background:profile.background,fontFamily:"var(--font-jost), sans-serif"}}>
+    <div className="mx-auto min-h-screen w-full max-w-[480px] shadow-[0_24px_80px_rgba(46,39,26,0.12)]" style={{background:profile.surface,color:profile.ink}}>
+      <section id="inicio" className="relative">
+        <div className="relative overflow-hidden px-4 pb-5 pt-4" style={{background:profile.background}}>
+          <div className="absolute inset-0 opacity-50" style={{background:\`linear-gradient(135deg, \${profile.surface} 0%, \${profile.background} 48%, \${profile.accent} 150%)\`}} />
+          <div className="relative grid min-h-[68svh] grid-cols-[.72fr_1fr] grid-rows-[auto_1fr] gap-3">
+            <div className="col-span-2 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <span className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</span>
+                <span className="h-px w-8" style={{background:\`\${profile.accent}66\`}} />
+              </div>
+              {logoImage ? <img src={logoImage} alt={brand.name} className={\`h-auto w-16 object-contain \${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}\`} referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
+            </div>
+            <div className="relative col-span-2 min-h-[23rem] overflow-hidden" style={{background:profile.surface}}>
+              {heroImage ? <img src={heroImage} alt={\`Campaña de \${brand.name}\`} className="absolute inset-0 h-full w-full object-cover" loading="eager" referrerPolicy="no-referrer"/> :
+                <div className="absolute inset-0 flex items-center justify-center" style={{background:\`radial-gradient(circle at 70% 28%, \${profile.accent}88, transparent 35%), linear-gradient(145deg, \${profile.background}, \${profile.surface})\`}}>
+                  {logoImage ? <img src={logoImage} alt={brand.name} className={\`w-3/5 object-contain \${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}\`} referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
+                </div>}
+              <div className="absolute inset-0" style={{background:\`linear-gradient(180deg, \${profile.ink}0A 0%, \${profile.ink}1F 50%, \${profile.ink}B8 100%)\`}} />
+              <div className="absolute bottom-4 left-4 right-4 text-white">
+                <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
+                <h1 className="mt-2 max-w-[18rem] text-[1.8rem] font-semibold leading-[1.02] tracking-[-.035em]">{profile.headline}</h1>
+                <p className="mt-2 max-w-[19rem] text-sm leading-5 text-white/85">{profile.body}</p>
+                {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
+              </div>
+              <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">0{brand.rank} / EVA</span>
+            </div>
           </div>
         </div>
-        <div className="relative order-1 min-h-[52vh] overflow-hidden md:order-2 md:min-h-[72vh]" style={{background:profile.surface,borderRadius:art.radius}}>
-          {heroImage ? <img src={heroImage} alt={`Campaña e identidad de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="eager" referrerPolicy="no-referrer"/> :
-            <div className="absolute inset-0 flex items-center justify-center p-8 text-center" style={{background:`radial-gradient(circle at 75% 25%, ${profile.accent}55, transparent 35%), ${profile.surface}`}}>
-              <span className="max-w-sm text-5xl leading-tight tracking-[-.06em] opacity-70 sm:text-7xl">{brand.name}</span>
-            </div>}
-          {officialImages[1] && <div className="absolute bottom-20 right-5 z-10 h-28 w-24 overflow-hidden rounded-2xl border-4 border-white shadow-2xl transition duration-500 hover:-translate-y-2 sm:bottom-24 sm:right-8 sm:h-44 sm:w-36"><img src={officialImages[1].url} alt={`Detalle visual de ${brand.name}`} className="h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/><span className="absolute inset-x-0 bottom-0 bg-black/45 px-2 py-1 text-center text-[8px] uppercase tracking-[.14em] text-white">{art.label}</span></div>}\n          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10"/>
-          <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 text-white sm:p-8">
-            <div><p className="text-[10px] uppercase tracking-[.22em] opacity-80">{brand.category}</p><p className="mt-2 text-2xl tracking-tight sm:text-4xl">{brand.name}</p></div>
-            <span className="text-xs uppercase tracking-[.2em] opacity-70">0{brand.rank} / EVA</span>
-          </div>
+
+        <div className="grid grid-cols-3 border-y" style={{borderColor:\`\${profile.accent}33\`}}>
+          {profile.options.slice(0,3).map((note,index)=><div key={note} className="border-r px-3 py-4 last:border-r-0" style={{borderColor:\`\${profile.accent}33\`}}>
+            <p className="text-[.62rem] font-bold uppercase leading-4 tracking-[.13em]" style={{color:profile.accent}}>{note}</p>
+          </div>)}
         </div>
       </section>
 
-      {channels.length > 0 && <section id="canales" className="border-t border-current/15 py-14 sm:py-20">
-        <div className="mb-7 flex items-end justify-between gap-5"><div><p className="text-[10px] uppercase tracking-[.24em] opacity-55">02 / Encuéntranos</p><h2 className="mt-3 text-3xl tracking-tight sm:text-4xl">La marca, en todos sus espacios.</h2></div><span className="hidden text-xs opacity-50 sm:block">Canales oficiales ↗</span></div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {channels.length>0&&<section id="canales" className="px-5 py-6">
+        <div className="grid gap-2">
           {channels.map((channel,index)=>{
             const visual=officialImages[(index+1)%Math.max(officialImages.length,1)];
-            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative flex min-h-64 flex-col justify-between overflow-hidden p-5 text-white" style={{background:profile.accent,borderRadius:art.radius}}>
-              {visual && <img src={visual.url} alt={visual.alt || `${channel.label} de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy" referrerPolicy="no-referrer"/>}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/5 to-black/10"/>
-              <div className="relative flex justify-between text-[10px] uppercase tracking-[.2em]"><span>0{index+1}</span><span>↗</span></div>
-              <div className="relative"><p className="text-xs uppercase tracking-[.16em] opacity-75">{channel.label==="Tienda / web"?"Explora la colección":"Síguenos y conversemos"}</p><h3 className="mt-2 text-2xl">{channelNames[channel.label] ?? channel.label}</h3></div>
+            const label=channelNames[channel.label] ?? channel.label;
+            const caption=channel.label==="Tienda / web"?"Novedades y colección":channel.label==="Instagram"?"Diario visual y comunidad":channel.label==="TikTok"?"Videos y momentos":"Atención y disponibilidad";
+            return <a key={channel.label} href={channel.href} target="_blank" rel="noreferrer" className="group relative block min-h-[7.4rem] overflow-hidden" style={{background:profile.accent}}>
+              {visual&&<img src={visual.url} alt={visual.alt||\`Imagen de \${brand.name}\`} className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>}
+              <div className="absolute inset-0" style={{background:\`linear-gradient(90deg, \${profile.ink}CC, \${profile.ink}29)\`}} />
+              <div className="absolute inset-0 flex items-end justify-between gap-4 p-4 text-white">
+                <span><span className="block text-[.62rem] font-bold uppercase tracking-[.2em] text-white/70">0{index+1}</span><span className="mt-2 block text-base font-bold uppercase tracking-[.13em]">{label}</span><span className="mt-1 block text-xs leading-4 text-white/75">{caption}</span></span><span aria-hidden="true" className="text-lg transition group-hover:translate-x-1">↗</span>
+              </div>
             </a>;
           })}
         </div>
       </section>}
 
-      {officialImages.length>1 && <section id="the-edit" className="border-t border-current/15 py-14 sm:py-20">
-        <div className="mb-7 flex items-end justify-between gap-5"><div><p className="text-[10px] uppercase tracking-[.24em] opacity-55">03 / The edit</p><h2 className="mt-3 text-3xl tracking-tight sm:text-4xl">Un vistazo al universo {brand.name}.</h2></div><span className="hidden text-xs opacity-50 sm:block">Imágenes de sus canales públicos</span></div>
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {officialImages.slice(0,6).map((image,index)=><figure key={image.url} className={`group relative overflow-hidden ${index===0?"col-span-2 row-span-2 min-h-[28rem]":"min-h-52 sm:min-h-64"}`} style={{background:profile.surface,borderRadius:art.radius}}>
-            <img src={image.url} alt={image.alt || `Visual ${index+1} de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
-            <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/50 to-transparent px-4 pb-4 pt-12 text-xs text-white">{image.alt || `Selección visual 0${index+1}`}</figcaption>
-          </figure>)}
+      {officialImages.length>1&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:\`\${profile.accent}33\`}}>
+        <div className="flex items-end justify-between gap-4">
+          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>The edit</p><h2 className="mt-2 text-2xl font-bold leading-none">{profile.experienceTitle}</h2></div>
+          {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
+        </div>
+        <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6">
+          {officialImages.slice(0,6).map((image,index)=><a key={image.url} href={channels[0]?.href||image.url} target="_blank" rel="noreferrer" className="group block">
+            <div className="relative aspect-[3/4] overflow-hidden" style={{background:profile.background}}>
+              <img src={image.url} alt={image.alt||\`Selección visual 0\${index+1} de \${brand.name}\`} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
+            </div>
+            <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{image.alt||\`\${brand.name} · \${String(index+1).padStart(2,"0")}\`}</p>
+          </a>)}
         </div>
       </section>}
 
-      <section id="historia" className="grid gap-6 border-t border-current/15 py-14 sm:py-20 md:grid-cols-[1.05fr_.95fr] md:gap-12">
-        <div className="relative min-h-[24rem] overflow-hidden" style={{background:profile.surface,borderRadius:art.radius}}>
-          {officialImages[1] ? <img src={officialImages[1].url} alt={officialImages[1].alt || `Universo visual de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/> : <div className="absolute inset-0" style={{background:`radial-gradient(circle at 75% 25%, ${profile.accent}80, transparent 35%), ${profile.surface}`}}/>}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"/>
-          <span className="absolute bottom-5 left-5 text-xs uppercase tracking-[.2em] text-white/80">Made to be discovered · {brand.name}</span>
+      <section id="historia" className="grid grid-cols-[.88fr_1.12fr] border-t" style={{borderColor:\`\${profile.accent}33\`}}>
+        <div className="relative min-h-64" style={{background:profile.background}}>
+          {officialImages[1]&&<img src={officialImages[1].url} alt={officialImages[1].alt||\`Detalle editorial de \${brand.name}\`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer"/>}
         </div>
-        <div className="flex flex-col justify-center py-5 md:py-10">
-          <p className="text-[10px] uppercase tracking-[.24em]" style={{color:profile.accent}}>04 / La historia</p>
-          <h2 className="mt-4 max-w-lg text-4xl leading-[1.02] tracking-[-.04em] sm:text-6xl">Diseñada con intención. Elegida para hacerte sentir.</h2>
-          <p className="mt-6 text-lg leading-relaxed opacity-80">{assets?.description || profile.body}</p>
-          <p className="mt-4 max-w-xl text-sm leading-relaxed opacity-55">{profile.note}</p>
-          <div className="mt-7">{channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className={btn}>Conocer la propuesta ↗</a>}</div>
+        <div className="flex flex-col justify-center px-5 py-6">
+          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Our story</p>
+          <h2 className="mt-3 text-xl font-bold leading-tight">{profile.headline}</h2>
+          <p className="mt-4 text-sm leading-6 opacity-75">{assets?.description||profile.body}</p>
+          {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Conocer la marca ↗</a>}
         </div>
       </section>
 
-      <section id="coleccion" className="border-t border-current/15 py-14 sm:py-20">
-        <div className="grid gap-8 md:grid-cols-[.8fr_1.2fr]">
-          <div><p className="text-[10px] uppercase tracking-[.24em] opacity-55">05 / Tu selección</p><h2 className="mt-4 max-w-md text-4xl leading-tight tracking-[-.04em] sm:text-5xl">{profile.experienceTitle}</h2><p className="mt-3 max-w-sm text-sm leading-relaxed opacity-65">{profile.experiencePrompt}</p></div>
-          <div className="grid gap-3 sm:grid-cols-3">{profile.options.slice(0,3).map((option,index)=>{
-            const visual=officialImages[(index+2)%Math.max(officialImages.length,1)];
-            return <button type="button" key={option} onClick={()=>setChoice(index)} aria-pressed={choice===index} className="group relative min-h-64 overflow-hidden p-5 text-left text-white transition hover:-translate-y-1 sm:min-h-80" style={{background:profile.accent,borderRadius:profile.layout==="chromatic"?"1.5rem":"0.75rem"}}>
-              {visual&&<img src={visual.url} alt={visual.alt||option} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy" referrerPolicy="no-referrer"/>}
-              <span className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/10"/>
-              <span className="relative flex h-full min-h-56 flex-col justify-between sm:min-h-72"><span className="text-[10px] uppercase tracking-[.2em]">0{index+1} / {choice===index?"Selected":"Explore"}</span><span className="text-xl leading-tight sm:text-2xl">{option}<span className="ml-2 opacity-70">↗</span></span></span>
-            </button>;
-          })}</div>
-          {choice!==null&&<div className="grid gap-4 rounded-[1.5rem] p-5 text-sm leading-relaxed sm:grid-cols-[1fr_auto] sm:items-center md:col-start-2" style={{background:profile.surface,border:`1px solid ${profile.accent}44`}}><div><span className="text-[10px] uppercase tracking-[.2em]" style={{color:profile.accent}}>Tu ruta · 0{choice+1}</span><p className="mt-2 text-base">{profile.recommendations[choice]}</p></div>{channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="w-fit rounded-full px-5 py-3 text-xs font-semibold text-white" style={{background:profile.accent}}>Seguir explorando ↗</a>}</div>}
+      <section id="coleccion" className="border-t px-5 py-7" style={{borderColor:\`\${profile.accent}33\`}}>
+        <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Encuentra tu ruta</p>
+        <h2 className="mt-2 text-2xl font-bold leading-tight">{profile.experienceTitle}</h2>
+        <p className="mt-2 text-sm leading-5 opacity-70">{profile.experiencePrompt}</p>
+        <div className="mt-5 grid gap-2">
+          {profile.options.slice(0,3).map((option,index)=><button type="button" key={option} onClick={()=>setChoice(index)} aria-pressed={choice===index} className="flex items-center justify-between gap-3 border px-4 py-3 text-left transition" style={{borderColor:choice===index?profile.accent:\`\${profile.accent}55\`,background:choice===index?\`\${profile.accent}12\`:"transparent"}}>
+            <span><span className="mr-3 text-[.62rem] font-bold tracking-[.16em]" style={{color:profile.accent}}>0{index+1}</span><span className="text-sm font-semibold">{option}</span></span><span aria-hidden="true">{choice===index?"✓":"↗"}</span>
+          </button>)}
         </div>
+        {choice!==null&&<div className="mt-4 border-l-2 px-4 py-3" style={{borderColor:profile.accent,background:\`\${profile.accent}0C\`}}>
+          <p className="text-sm leading-5">{profile.recommendations[choice]}</p>
+          {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Seguir explorando ↗</a>}
+        </div>}
       </section>
 
-      <section id="contacto" className="relative mb-8 overflow-hidden p-6 text-white sm:mb-12 sm:p-10" style={{background:profile.accent,borderRadius:profile.layout==="chromatic"?"2rem":"1rem"}}>
-        {officialImages[3]&&<img src={officialImages[3].url} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover opacity-20" loading="lazy" referrerPolicy="no-referrer"/>}<div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/20 to-transparent"/><div className="relative">
-        <div className="grid gap-8 md:grid-cols-[.8fr_1.2fr]">
-          <div><p className="text-[10px] uppercase tracking-[.22em] opacity-75">06 / Sigue la conversación</p><h2 className="mt-3 text-3xl leading-tight sm:text-4xl">Recibe novedades de {brand.name}.</h2><p className="mt-3 text-sm leading-relaxed opacity-80">Déjanos tus datos para recibir información sobre esta experiencia. RiBuzz administra este formulario; la marca no recibe tus datos automáticamente.</p></div>
-          {sent?<p className="self-center text-lg font-medium">Gracias. Registramos tu interés con RiBuzz.</p>:<form onSubmit={submit} className="grid content-start gap-3 sm:grid-cols-2"><input name="name" required minLength={2} placeholder="Tu nombre" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none"/><input name="email" type="email" required placeholder="Tu correo" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none"/><input name="phone" type="tel" required placeholder="WhatsApp" className="rounded-xl bg-white px-4 py-3 text-sm text-[#211d19] outline-none sm:col-span-2"/><label className="flex gap-2 text-xs leading-relaxed sm:col-span-2"><input name="consent" type="checkbox" required className="mt-0.5 accent-black"/>Autorizo a RiBuzz a tratar mis datos para contactarme sobre esta experiencia.</label>{error&&<p role="alert" className="text-sm sm:col-span-2">{error}</p>}<button disabled={busy} className="rounded-full bg-[#211d19] px-6 py-3 text-sm font-semibold text-white disabled:opacity-60 sm:col-span-2">{busy?"Guardando…":"Quiero recibir novedades"}</button></form>}
+      <section id="contacto" className="border-t px-5 py-7" style={{borderColor:\`\${profile.accent}33\`}}>
+        <div className="text-center">
+          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Need help?</p>
+          <h2 className="mt-3 text-2xl font-bold leading-tight">¿Quieres saber más de {brand.name}?</h2>
+          <p className="mt-2 text-sm leading-5 opacity-70">Déjanos tus datos y te compartimos novedades y recomendaciones.</p>
         </div>
-        </div>
+        {sent?<p className="mt-5 text-center text-sm font-semibold">Gracias. Recibimos tu interés.</p>:<form onSubmit={submit} className="mt-5 grid gap-2">
+          <input name="name" required minLength={2} placeholder="Tu nombre" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:\`\${profile.accent}55\`,color:profile.ink}}/>
+          <input name="email" type="email" required placeholder="Tu correo" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:\`\${profile.accent}55\`,color:profile.ink}}/>
+          <input name="phone" type="tel" required placeholder="WhatsApp" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:\`\${profile.accent}55\`,color:profile.ink}}/>
+          <label className="flex gap-2 py-1 text-[.66rem] leading-4 opacity-75"><input name="consent" type="checkbox" required className="mt-0.5"/>Autorizo a RiBuzz a tratar mis datos para contactarme sobre esta experiencia.</label>
+          {error&&<p role="alert" className="text-sm">{error}</p>}
+          <button disabled={busy} className="w-full border px-5 py-4 text-sm font-bold uppercase tracking-[.14em] transition disabled:opacity-60" style={{borderColor:profile.ink,background:"transparent",color:profile.ink}}>{busy?"Guardando…":"Quiero recibir novedades"}</button>
+        </form>}
+        {channels.find((item)=>item.label==="Canales")&&<a href={channels.find((item)=>item.label==="Canales")!.href} target="_blank" rel="noreferrer" className="mt-3 inline-flex w-full items-center justify-center border px-5 py-4 text-sm font-bold uppercase tracking-[.14em]" style={{borderColor:profile.accent,color:profile.accent}}>Escríbenos ↗</a>}
       </section>
-      <p className="pb-8 text-center text-[10px] leading-relaxed opacity-45">Concepto independiente de RiBuzz; no es un sitio oficial ni implica afiliación o aprobación de {brand.name}. La asistencia a Feria EVA debe confirmarse con la marca u organización.</p>
+
+      <p className="border-t px-5 py-4 text-center text-[.58rem] leading-4 opacity-50" style={{borderColor:\`\${profile.accent}33\`}}>Concepto independiente de RiBuzz. No es un sitio oficial ni implica afiliación o aprobación de {brand.name}. La asistencia a Feria EVA debe confirmarse con la marca u organización.</p>
     </div>
   </main>;
 }
