@@ -186,7 +186,7 @@ export default function EvaBrandPage() {
               </div>
               {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-32 object-contain" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
-            <div className={"relative col-span-2 min-h-[23rem] overflow-hidden "+(brand.name === "BSOUL" ? "aspect-[9/16] max-h-[36rem] sm:aspect-auto sm:max-h-none" : "")+" "+art.shape} style={{background:profile.surface,borderRadius:art.radius}}>
+            <div className={"relative col-span-2 overflow-hidden "+(brand.name === "BSOUL" ? "aspect-[9/16] min-h-[31rem] max-h-[40rem] rounded-[1.25rem] sm:aspect-auto sm:min-h-[23rem] sm:max-h-none sm:rounded-[45%_45%_1.25rem_1.25rem]" : "min-h-[23rem] "+art.shape)} style={{background:profile.surface,borderRadius:brand.name === "BSOUL" ? undefined : art.radius}}>
               {heroImage ? <picture className="absolute inset-0 h-full w-full">{brand.curatedHeroImageMobile&&<source media="(max-width: 749px)" srcSet={brand.curatedHeroImageMobile}/>}<img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/></picture> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
@@ -194,7 +194,7 @@ export default function EvaBrandPage() {
               <div className="absolute inset-0" style={{background:"linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.16) 48%, rgba(0,0,0,.72) 100%)"}} />
               <div className="absolute bottom-4 left-4 right-4 text-white">
                 <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
-                <h1 className="mt-2 max-w-[18rem] text-[1.8rem] font-semibold leading-[1.02] tracking-[-.035em]">{profile.headline}</h1>
+                <h1 className="mt-2 max-w-[18rem] text-[1.55rem] font-semibold leading-[1.04] tracking-[-.035em] sm:text-[1.8rem] sm:leading-[1.02]">{profile.headline}</h1>
                 
                 {primaryCtaHref&&<a href={primaryCtaHref} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
               </div>
