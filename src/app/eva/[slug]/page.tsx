@@ -12,7 +12,7 @@ type LandingProfile = {
   recommendations: string[]; note: string;
 };
 type Prospect = {
-  rank: number; name: string; category: string; score: number;
+  rank: number; name: string; category: string; score: number; logoImage?: string;
   instagram?: string; website?: string; tiktok?: string; socialHub?: string;
   heroImage?: string; curatedHeroImage?: string; curatedHeroImageMobile?: string; curatedGallery?: {url:string;alt:string}[]; imageCurationStatus?: string; imageSource?: string; confidence: string;
   curatedProducts?: { url: string; name: string; href: string; price?: string }[];
@@ -112,7 +112,7 @@ export default function EvaBrandPage() {
         ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []),
       ].filter((item,index,array) => isBrandImage(item.url) && array.findIndex((other) => other.url === item.url) === index);
   const liveHero = assets?.title !== "Instagram" && assets?.heroImage && assets.heroImage !== assets.logoImage && isBrandImage(assets.heroImage) ? assets.heroImage : undefined;
-  const logoImage = assets?.logoImage;
+  const logoImage = brand.logoImage ?? (assets?.title !== "Instagram" ? assets?.logoImage : undefined);
   const isLaMacha = brand.name === "LaMachaMex";
   const heroCandidates = (isLaMacha ? [brand.heroImage, ...curatedImages.map((image) => image.url)] : [brand.curatedHeroImage, brand.heroImage, liveHero, ...(brand.curatedGallery ?? []).map((image) => image.url), ...(assets?.title !== "Instagram" ? assets?.galleryImages ?? [] : []).map((image) => image.url)]).filter((url, index, list): url is string => typeof url === "string" && list.indexOf(url) === index && url !== logoImage && isBrandImage(url));
   const heroImage = heroCandidates[heroImageIndex];
@@ -249,7 +249,7 @@ export default function EvaBrandPage() {
         <div className="flex flex-col justify-center px-5 py-6">
           <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>La marca</p>
           
-          <p className="mt-4 text-base font-medium leading-6 opacity-80">{assets?.description||profile.body}</p>
+          <p className="mt-4 text-base font-medium leading-6 opacity-80">{(assets?.title !== "Instagram" ? assets?.description : undefined)||profile.body}</p>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="mt-4 text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Conocer la marca ↗</a>}
         </div>
       </section>
