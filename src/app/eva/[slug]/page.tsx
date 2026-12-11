@@ -93,6 +93,7 @@ export default function EvaBrandPage() {
   if (!brand) return <main className="min-h-screen bg-[#171717] p-10 text-white">Esta página no está disponible.</main>;
 
   const brandName = brand.name;
+  const brandLabel = brand.name === "Entresueños" ? "Tacit" : brand.name;
   const brandCategory = brand.category;
   const profile = brand.landing ?? fallbacks[brand.category] ?? fallbacks.Hogar;
   const channels = [
@@ -184,16 +185,16 @@ export default function EvaBrandPage() {
                 <span className="min-w-0 truncate text-[.58rem] font-bold uppercase tracking-[.16em] sm:text-[.66rem] sm:tracking-[.22em]" style={{color:profile.accent}}>01 / {profile.eyebrow}</span>
                 <span className="hidden h-px w-8 sm:block" style={{background:`${profile.accent}66`}} />
               </div>
-              {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-24 object-contain sm:max-w-32" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
+              {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-24 object-contain sm:max-w-32" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name === "Entresueños" ? "Tacit" : brand.name}</span>}
             </div>
-            <div className={"relative col-span-1 mx-auto w-full overflow-hidden sm:col-span-2 "+(brand.name === "BSOUL" ? "aspect-[9/16] min-h-[31rem] max-h-[40rem] rounded-[1.25rem] sm:aspect-auto sm:min-h-[23rem] sm:max-h-none sm:rounded-[45%_45%_1.25rem_1.25rem]" : ["Casa Alba","Ronner","Entresueños"].includes(brand.name) ? "aspect-[4/5] min-h-[30rem] max-h-[39rem] "+art.shape+" sm:aspect-auto sm:min-h-[23rem] sm:max-h-none" : "min-h-[23rem] "+art.shape)} style={{background:profile.surface,borderRadius:brand.name === "BSOUL" ? undefined : art.radius}}>
+            <div className={"relative col-span-1 mx-auto w-full overflow-hidden sm:col-span-2 "+(brand.name === "BSOUL" ? "aspect-[9/16] min-h-[31rem] max-h-[40rem] rounded-[1.25rem] sm:aspect-auto sm:min-h-[23rem] sm:max-h-none sm:rounded-[45%_45%_1.25rem_1.25rem]" : ["Casa Alba","Entresueños"].includes(brand.name) ? "aspect-[2/3] min-h-0 max-h-[930px] w-full max-w-[620px] "+art.shape+" sm:aspect-[2/3] sm:min-h-0 sm:max-h-[930px]" : brand.name === "Ronner" ? "aspect-[4/5] min-h-[30rem] max-h-[39rem] "+art.shape+" sm:aspect-auto sm:min-h-[23rem] sm:max-h-none" : "min-h-[23rem] "+art.shape)} style={{background:profile.surface,borderRadius:brand.name === "BSOUL" ? undefined : art.radius}}>
               {heroImage ? <picture className="absolute inset-0 h-full w-full">{brand.curatedHeroImageMobile&&<source media="(max-width: 749px)" srcSet={brand.curatedHeroImageMobile}/>}<img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":brand.name === "Casa Alba"?"center 38%":brand.name === "Ronner"?"center 22%":brand.name === "Entresueños"?"center 32%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/></picture> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
               <div className="absolute inset-0" style={{background:"linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.16) 48%, rgba(0,0,0,.72) 100%)"}} />
               <div className={"absolute bottom-4 left-4 right-4 text-white "+(brand.name === "BSOUL" ? "flex flex-col items-center text-center sm:items-start sm:text-left" : "")}>
-                <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brand.name}</p>
+                <p className="text-[.62rem] font-bold uppercase tracking-[.2em] text-white/75">{brand.category} · {brandLabel}</p>
                 <h1 className="mt-2 max-w-[18rem] text-[1.55rem] font-semibold leading-[1.04] tracking-[-.035em] sm:text-[1.8rem] sm:leading-[1.02]">{profile.headline}</h1>
                 
                 {primaryCtaHref&&<a href={primaryCtaHref} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
@@ -272,7 +273,7 @@ export default function EvaBrandPage() {
       <section id="contacto" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="text-center">
           <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{brand.name === "LaMachaMex" ? "Raspa y descubre" : "Un siguiente paso"}</p>
-          <h2 className="mt-3 text-2xl font-bold leading-tight">{brand.name === "LaMachaMex" ? "Deja tus datos y descubre tu muestra." : `¿Quieres saber más de ${brand.name}?`}</h2>
+          <h2 className="mt-3 text-2xl font-bold leading-tight">{brand.name === "LaMachaMex" ? "Deja tus datos y descubre tu muestra." : `¿Quieres saber más de ${brandLabel}?`}</h2>
           <p className="mt-2 text-sm leading-5 opacity-70">{brand.name === "LaMachaMex" ? "Elige tu nivel de picante arriba. Al completar este formulario, podrás raspar la tarjeta y descubrir la muestra de esta propuesta." : "Déjanos tus datos y te compartimos novedades y recomendaciones."}</p>
         </div>
         {sent ? brand.name === "LaMachaMex"
