@@ -7806,5 +7806,270 @@
       }
     ],
     "imageCurationStatus": "seleccionada-y-revisada-fuente-oficial"
+  },
+  {
+    "rank": 103,
+    "name": "Get Moving",
+    "category": "Activewear",
+    "score": 88,
+    "instagram": "https://www.instagram.com/getmoving.col/",
+    "website": "https://getmovingshop.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
+    "attendanceStatus": "pendiente-confirmacion-de-stand",
+    "evidence": [
+      "https://getmovingshop.com/",
+      "https://getmovingshop.com/collections/sets",
+      "https://www.instagram.com/getmoving.col/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#efe7f7",
+      "ink": "#1c1624",
+      "accent": "#bd53d2",
+      "surface": "#fffaff",
+      "eyebrow": "Activewear colombiano · tecnología seamless",
+      "headline": "Muévete con la seguridad de sentirte tú.",
+      "body": "Prendas deportivas sin costuras, pensadas para acompañarte con ajuste, comodidad y confianza en cada entrenamiento y en todo lo que viene después.",
+      "cta": "Encontrar mi próximo set",
+      "experienceTitle": "¿Qué te mueve hoy?",
+      "experiencePrompt": "Elige tu ritmo y empieza a recorrer la colección.",
+      "options": [
+        "Entrenar con soporte",
+        "Un básico para todos los días",
+        "Explorar sets favoritos"
+      ],
+      "recommendations": [
+        "Descubre sets seamless para moverte con libertad y sentirte segura.",
+        "Prendas versátiles para llevar el movimiento más allá del gimnasio.",
+        "Mira los favoritos de la comunidad GetMoving Girls."
+      ],
+      "note": "Dirección visual y narrativa basadas en la tienda oficial de GetMoving y su lenguaje sobre movimiento, seguridad y tecnología seamless."
+    },
+    "imageSource": "https://getmovingshop.com/",
+    "heroImage": "https://getmovingshop.com/cdn/shop/files/banner_aqua3_1512x.jpg?v=1796917372",
+    "curatedHeroImage": "https://getmovingshop.com/cdn/shop/files/banner_aqua3_1512x.jpg?v=1796917372",
+    "curatedGallery": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Prime-Set-Merlot-3.jpg?v=1780459612&width=1200",
+        "alt": "Prime Set Merlot · GetMoving"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Agile-Negro-6.jpg?v=1738351583&width=1200",
+        "alt": "Agile Set Negro · GetMoving"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Prime-Oasis-Set-18.jpg?v=1761930778&width=1200",
+        "alt": "Prime Set Oasis · GetMoving"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Padel-Lila_Blanco-28.jpg?v=1727194548&width=1200",
+        "alt": "Padel Set Lila · GetMoving"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Prime-Set-Merlot-3.jpg?v=1780459612&width=1200",
+        "name": "Prime Set Merlot",
+        "href": "https://getmovingshop.com/collections/secondskin/products/prime-set-merlot"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Agile-Negro-6.jpg?v=1738351583&width=1200",
+        "name": "Agile Set Negro",
+        "href": "https://getmovingshop.com/collections/secondskin/products/agile-set-negro"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Prime-Oasis-Set-18.jpg?v=1761930778&width=1200",
+        "name": "Prime Set Oasis",
+        "href": "https://getmovingshop.com/collections/secondskin/products/prime-set-oasis"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0555/0535/4816/files/Padel-Lila_Blanco-28.jpg?v=1727194548&width=1200",
+        "name": "Padel Set Lila",
+        "href": "https://getmovingshop.com/collections/best-sellers"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
+    "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial"
+  },
+  {
+    "rank": 104,
+    "name": "Muar",
+    "category": "Swimwear",
+    "score": 82,
+    "instagram": "https://www.instagram.com/muar_col/",
+    "website": "https://muar.com.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
+    "attendanceStatus": "pendiente-confirmacion-de-stand",
+    "evidence": [
+      "https://muar.com.co/",
+      "https://muar.com.co/tienda/",
+      "https://www.instagram.com/muar_col/"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#ede5d8",
+      "ink": "#20343a",
+      "accent": "#cf7257",
+      "surface": "#fbf7ef",
+      "eyebrow": "Muar Beachwear · Colombia",
+      "headline": "El verano empieza en cómo te sientes.",
+      "body": "Bikinis, piezas de playa y complementos para hacer de cada escapada un lugar propio. Explora siluetas y texturas de la colección Muar.",
+      "cta": "Explorar beachwear",
+      "experienceTitle": "¿Qué paisaje estás buscando?",
+      "experiencePrompt": "Elige tu plan y descubre piezas para llevarlo contigo.",
+      "options": [
+        "Días de sol",
+        "Un conjunto para viajar",
+        "Piezas con carácter"
+      ],
+      "recommendations": [
+        "Explora bikinis para disfrutar el sol con tu propio estilo.",
+        "Encuentra piezas versátiles para empacar en tu próximo viaje.",
+        "Descubre diseños y complementos de las colecciones actuales."
+      ],
+      "note": "Concepto construido con la tienda, los nombres de colección y los productos publicados por Muar."
+    },
+    "imageSource": "https://muar.com.co/",
+    "heroImage": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-819x1024.jpg.webp",
+    "curatedHeroImage": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-819x1024.jpg.webp",
+    "curatedGallery": [
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/CORALINA_05.jpg.webp",
+        "alt": "Colección Muar Beachwear"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_02-2-819x1024.jpg.webp",
+        "alt": "Editorial Muar Beachwear"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-4-819x1024.jpg.webp",
+        "alt": "Colección Muar"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_05-29-450x600.jpg.webp",
+        "alt": "Bikini Obbi · Muar"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_04-30-450x600.jpg.webp",
+        "name": "Bikini Obbi",
+        "href": "https://muar.com.co/producto/bikini-obbi/",
+        "price": "$252.000"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_01-27-450x600.jpg.webp",
+        "name": "Bikini Rass",
+        "href": "https://muar.com.co/producto/bikini-rass/",
+        "price": "$580.000"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/Sin-titulo-1_05-26-450x600.jpg.webp",
+        "name": "Bikini Ross",
+        "href": "https://muar.com.co/producto/bikini-ross/",
+        "price": "$390.000"
+      },
+      {
+        "url": "https://muar.com.co/wp-content/uploads/2025/05/DUBAI2_02-1-450x600.jpg.webp",
+        "name": "Falda Dubai",
+        "href": "https://muar.com.co/producto/falda-dubai/",
+        "price": "$1.078.000"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
+    "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial"
+  },
+  {
+    "rank": 105,
+    "name": "Renesme",
+    "category": "Accesorios",
+    "score": 84,
+    "instagram": "https://www.instagram.com/renesme_hairclips/",
+    "tiktok": "https://www.tiktok.com/@renesme_hairclips",
+    "website": "https://renesmehair.com/",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
+    "attendanceStatus": "pendiente-confirmacion-de-stand",
+    "evidence": [
+      "https://renesmehair.com/",
+      "https://renesmehair.com/pages/sobre-nosotros",
+      "https://www.instagram.com/renesme_hairclips/",
+      "https://www.tiktok.com/@renesme_hairclips"
+    ],
+    "landing": {
+      "layout": "goodvibes",
+      "background": "#f2e8df",
+      "ink": "#2d3031",
+      "accent": "#c76e65",
+      "surface": "#fffaf5",
+      "eyebrow": "Pequeñas piezas · grandes historias",
+      "headline": "Lleva contigo una historia que te hace sonreír.",
+      "body": "Hairclips y accesorios en acetato de celulosa que convierten lo cotidiano en algo especial. Conoce a los personajes, encuentra tu favorito y hazlo parte de tu historia.",
+      "cta": "Conocer los personajes",
+      "experienceTitle": "¿Qué historia te gustaría llevar?",
+      "experiencePrompt": "Cada pieza tiene un nombre, una memoria y una forma distinta de acompañarte.",
+      "options": [
+        "Algo para el día a día",
+        "Un personaje para regalar",
+        "Ver los nuevos favoritos"
+      ],
+      "recommendations": [
+        "Descubre clips y diademas para acompañar tus días con un detalle propio.",
+        "Elige una pieza especial y encuentra una historia para regalar.",
+        "Conoce los personajes y piezas recién llegadas de Renesme."
+      ],
+      "note": "Propuesta visual y narrativa inspirada en las páginas de producto, la colección El Tiempo y la historia oficial de Renesme."
+    },
+    "imageSource": "https://renesmehair.com/",
+    "heroImage": "https://renesmehair.com/cdn/shop/files/download_afb4e7ab-cca1-4545-9b1f-792a69e74b89.jpg?v=1796181387&width=1300",
+    "curatedHeroImage": "https://renesmehair.com/cdn/shop/files/download_afb4e7ab-cca1-4545-9b1f-792a69e74b89.jpg?v=1796181387&width=1300",
+    "curatedGallery": [
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download.png?v=1796181387&width=1200",
+        "alt": "Hairclip Pablo, el anturio"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download_b63c8be5-5bab-46b8-98e3-3220ff0e8fb5.png?v=1796181387&width=1200",
+        "alt": "Hairclip Saulo, la mariposa amarilla"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download_b831410f-7cc1-4194-8037-e2fb0072ec3d.jpg?v=1796182720&width=1200",
+        "alt": "Hairclip Rafa, la ballena"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/IMG_0354.jpg?v=1794602288&width=1200",
+        "alt": "San Joaquín · Renesme"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download.png?v=1796181387&width=1200",
+        "name": "Pablo, el anturio",
+        "href": "https://renesmehair.com/products/pablo",
+        "price": "$45.000"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download_b63c8be5-5bab-46b8-98e3-3220ff0e8fb5.png?v=1796181387&width=1200",
+        "name": "Saulo, la mariposa amarilla",
+        "href": "https://renesmehair.com/products/saulo",
+        "price": "$42.000"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/download_b831410f-7cc1-4194-8037-e2fb0072ec3d.jpg?v=1796182720&width=1200",
+        "name": "Rafa, la ballena",
+        "href": "https://renesmehair.com/products/rafa-orozco",
+        "price": "$42.000"
+      },
+      {
+        "url": "https://renesmehair.com/cdn/shop/files/IMG_0354.jpg?v=1794602288&width=1200",
+        "name": "San Joaquín",
+        "href": "https://renesmehair.com/products/san-joaquin-vino",
+        "price": "$42.000"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
+    "landingStatus": "concepto-personalizado-con-investigacion-en-fuente-oficial"
   }
 ]
