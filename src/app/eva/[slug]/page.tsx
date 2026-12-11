@@ -12,7 +12,7 @@ type LandingProfile = {
 };
 type Prospect = {
   rank: number; name: string; category: string; score: number;
-  instagram?: string; website?: string; tiktok?: string; socialHub?: string;
+  instagram?: string; website?: string; tiktok?: string; socialHub?: string; heroImage?: string; imageSource?: string;
   confidence: string; researchStatus?: string; attendanceStatus?: string;
   evidence?: string[]; landing?: LandingProfile;
 };
@@ -95,8 +95,10 @@ export default function EvaBrandPage() {
           <p className="mt-8 max-w-lg text-xs leading-relaxed opacity-55">Concepto independiente creado por RiBuzz. No es un sitio oficial ni implica afiliación o aprobación de {brand.name}.</p>
         </div>
         <div className={`relative min-h-[360px] overflow-hidden rounded-[2rem] p-6 shadow-2xl sm:p-9 ${profile.layout === "olfactive" ? "border border-white/10" : "border border-black/5"}`} style={{background:profile.surface}}>
+          {brand.heroImage && <img src={brand.heroImage} alt={`Imagen de referencia de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer" />}
+          {brand.heroImage && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />}
           <div aria-hidden className="absolute right-[-40px] top-[-40px] h-48 w-48 rounded-full opacity-20" style={{background:profile.accent}}/>
-          <div className="relative flex h-full min-h-[310px] flex-col justify-between">
+          <div className="relative flex h-full min-h-[310px] flex-col justify-between" style={brand.heroImage ? {color:"#fff"} : undefined}>
             <div className="flex items-center justify-between text-[10px] uppercase tracking-[.2em] opacity-50"><span>{profile.layout === "olfactive" ? "Scent notes" : "Brand edit"}</span><span>0{brand.rank}</span></div>
             <div className="py-10">
               <span className="text-xs uppercase tracking-[.18em] opacity-55">{brand.category}</span>
@@ -105,7 +107,7 @@ export default function EvaBrandPage() {
             </div>
             <div className="flex items-end justify-between gap-4 text-xs opacity-65"><span>Descubrimiento<br/>personalizado</span><span className="text-3xl" style={{color:profile.accent}}>✳</span></div>
           </div>
-        </div>
+        {brand.imageSource && <a href={brand.imageSource} target="_blank" rel="noreferrer" className="absolute bottom-3 right-5 text-[9px] text-white/70">Imagen: fuente oficial ↗</a>}</div>
       </section>
 
       <section id="experiencia" className="grid gap-6 border-y border-current/15 py-12 md:grid-cols-[.75fr_1.25fr] md:py-16">
