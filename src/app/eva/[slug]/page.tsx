@@ -65,6 +65,8 @@ export default function EvaBrandPage() {
 
   if (!brand) return <main className="min-h-screen bg-[#171717] p-10 text-white">Esta página no está disponible.</main>;
 
+  const brandName = brand.name;
+  const brandCategory = brand.category;
   const profile = brand.landing ?? fallbacks[brand.category] ?? fallbacks.Hogar;
   const channels = [
     brand.website ? { label:"Tienda / web", href:brand.website } : null,
@@ -88,7 +90,7 @@ export default function EvaBrandPage() {
       const response = await fetch("/api/eva-leads", {
         method:"POST",
         headers:{"content-type":"application/json"},
-        body:JSON.stringify({ name:form.get("name"), email:form.get("email"), phone:form.get("phone"), brand:brand.name, category:brand.category, preference:choice === null ? "" : profile.options[choice], consent:form.get("consent") === "on" })
+        body:JSON.stringify({ name:form.get("name"), email:form.get("email"), phone:form.get("phone"), brand:brandName, category:brandCategory, preference:choice === null ? "" : profile.options[choice], consent:form.get("consent") === "on" })
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.message ?? "No se pudo guardar tu registro. Intenta más tarde.");
