@@ -36,13 +36,13 @@ export default function EvaProspectsPage() {
         const hasProfile = Boolean(brand.website || brand.instagram);
         const hasConcept = Boolean(brand.landing);
         const press = brand.attendanceStatus === "mencionada-como-participante-en-prensa";
-        return <Link key={brand.rank} href={\`/eva/\${slug}\`} className="rounded-2xl border border-black/10 bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-lg">
+        return <Link key={brand.rank} href={"/eva/" + slug} className="rounded-2xl border border-black/10 bg-white p-5 transition hover:-translate-y-0.5 hover:shadow-lg">
           <div className="flex justify-between gap-2 text-xs text-black/50"><span>#{brand.rank} · {brand.category}</span><span>{press ? "EVA: prensa" : "EVA: por confirmar"}</span></div>
           <h2 className="mt-3 text-2xl font-semibold">{brand.name}</h2>
           <p className="mt-2 font-sans text-sm text-black/60">{hasConcept ? "Abrir concepto personalizado ↗" : "Abrir concepto inicial ↗"}</p>
           <div className="mt-4 flex flex-wrap gap-2 text-[10px] uppercase tracking-wide">
-            <span className={\`rounded-full px-2.5 py-1 \${hasProfile ? "bg-[#e5eddf] text-[#34513a]" : "bg-[#eeeae4] text-[#71675d]"}\`}>{hasProfile ? "Perfil investigado" : "Investigación pendiente"}</span>
-            <span className={\`rounded-full px-2.5 py-1 \${hasConcept ? "bg-[#f2e6d8] text-[#785336]" : "bg-[#eeeae4] text-[#71675d]"}\`}>{hasConcept ? "Diseño individual" : "Diseño pendiente"}</span>
+            <span className={hasProfile ? "rounded-full px-2.5 py-1 bg-[#e5eddf] text-[#34513a]" : "rounded-full px-2.5 py-1 bg-[#eeeae4] text-[#71675d]"}>{hasProfile ? "Perfil investigado" : "Investigación pendiente"}</span>
+            <span className={hasConcept ? "rounded-full px-2.5 py-1 bg-[#f2e6d8] text-[#785336]" : "rounded-full px-2.5 py-1 bg-[#eeeae4] text-[#71675d]"}>{hasConcept ? "Diseño individual" : "Diseño pendiente"}</span>
           </div>
         </Link>
       })}</div>
