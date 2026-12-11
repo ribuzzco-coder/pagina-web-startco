@@ -899,7 +899,7 @@
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "imageSource": "https://amobethel.com/",
-    "imageCurationStatus": "requiere-seleccion-visual"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 12,
@@ -1077,7 +1077,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "https://www.instagram.com/closetup.co/",
-    "website": "",
+    "website": "https://closetup.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -1111,8 +1111,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fclosetup.co%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://closetup.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 15,
@@ -2071,7 +2071,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://magdalena1721.com/"
   },
   {
@@ -2358,7 +2358,7 @@
     "category": "Swimwear",
     "score": 85,
     "instagram": "https://www.instagram.com/marmara.swimwear/",
-    "website": "",
+    "website": "https://www.marmaraswimwear.com/",
     "confidence": "media",
     "researchStatus": "parcial",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -2393,8 +2393,8 @@
       "note": "La información pública encontrada describe a Marmara Swimwear como una marca colombiana; sitio oficial y vigencia de Instagram quedan por validar."
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmarmara.swimwear%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://www.marmaraswimwear.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 32,
@@ -2531,7 +2531,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://mascincuentaysiete.com/"
   },
   {
@@ -2814,7 +2814,7 @@
     "curatedGallery": [],
     "curatedProducts": [],
     "imageSource": "https://ronnerdesign.com.co/",
-    "imageCurationStatus": "requiere-seleccion-visual"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 38,
@@ -2967,7 +2967,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://solyneptuno.com/"
   },
   {
@@ -3081,7 +3081,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "https://www.instagram.com/triskelactive/",
-    "website": "",
+    "website": "https://triskelactive.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -3115,8 +3115,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftriskelactive%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://triskelactive.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 43,
@@ -3124,7 +3124,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "https://www.instagram.com/utopicoclothes/",
-    "website": "",
+    "website": "https://utopicoclothes.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -3158,8 +3158,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Futopicoclothes%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://utopicoclothes.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 44,
@@ -3303,7 +3303,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://vibesbytiv.com/"
   },
   {
@@ -3538,7 +3538,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.byanaplata.com/"
   },
   {
@@ -3614,7 +3614,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "https://www.instagram.com/karrouseljewelry/",
-    "website": "",
+    "website": "https://karrousel.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -3648,8 +3648,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fkarrouseljewelry%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://karrousel.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 52,
@@ -3791,7 +3791,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.luisalopez.co/"
   },
   {
@@ -3832,7 +3832,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.musae.com.co/"
   },
   {
@@ -3841,7 +3841,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
+    "website": "https://ocheoche.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3873,7 +3873,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://ocheoche.com/"
   },
   {
     "rank": 56,
@@ -3881,7 +3882,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "https://www.instagram.com/sodhana_jewerly/",
-    "website": "",
+    "website": "https://sodhana.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -3915,8 +3916,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsodhana_jewerly%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://sodhana.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 57,
@@ -3924,7 +3925,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "https://www.instagram.com/luciejewelry_/",
-    "website": "",
+    "website": "https://luciejewelry.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -3958,8 +3959,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fluciejewelry_%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://luciejewelry.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 58,
@@ -3967,7 +3968,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
+    "website": "https://voldjewels.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
@@ -4001,7 +4002,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://voldjewels.com/"
   },
   {
     "rank": 59,
@@ -4009,7 +4011,7 @@
     "category": "Accesorios",
     "score": 83,
     "instagram": "",
-    "website": "",
+    "website": "https://alesia.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -4041,7 +4043,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://alesia.com.co/"
   },
   {
     "rank": 60,
@@ -4089,7 +4092,7 @@
     "category": "Accesorios",
     "score": 83,
     "instagram": "",
-    "website": "",
+    "website": "https://bluhen.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -4121,7 +4124,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://bluhen.com.co/"
   },
   {
     "rank": 62,
@@ -4129,7 +4133,7 @@
     "category": "Accesorios",
     "score": 83,
     "instagram": "",
-    "website": "",
+    "website": "https://www.divinaaccesorios.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -4161,7 +4165,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://www.divinaaccesorios.com/"
   },
   {
     "rank": 63,
@@ -4252,7 +4257,7 @@
     "category": "Swimwear",
     "score": 83,
     "instagram": "https://www.instagram.com/redflagswimwear/",
-    "website": "",
+    "website": "https://redflag.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4286,8 +4291,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fredflagswimwear%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://redflag.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 66,
@@ -4295,7 +4300,7 @@
     "category": "Accesorios",
     "score": 83,
     "instagram": "https://www.instagram.com/renesme_hairclips/",
-    "website": "",
+    "website": "https://renesmehair.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4330,8 +4335,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frenesme_hairclips%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://renesmehair.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 67,
@@ -4339,7 +4344,7 @@
     "category": "Accesorios",
     "score": 83,
     "instagram": "",
-    "website": "",
+    "website": "https://society-bags.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -4371,7 +4376,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://society-bags.com/"
   },
   {
     "rank": 68,
@@ -4451,7 +4457,7 @@
     "category": "Zapatos",
     "score": 82,
     "instagram": "https://www.instagram.com/lovetreeleather/",
-    "website": "",
+    "website": "https://www.lovetreeleather.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4485,8 +4491,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Flovetreeleather%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://www.lovetreeleather.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 70,
@@ -4494,7 +4500,7 @@
     "category": "Moda Hombre",
     "score": 82,
     "instagram": "https://www.instagram.com/miclottdesign/",
-    "website": "",
+    "website": "https://miclott.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4529,8 +4535,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmiclottdesign%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://miclott.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 71,
@@ -4773,7 +4779,7 @@
     "category": "Wellness",
     "score": 80,
     "instagram": "https://www.instagram.com/sakros.co/",
-    "website": "",
+    "website": "https://sakros.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4807,8 +4813,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsakros.co%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://sakros.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 77,
@@ -4856,7 +4862,7 @@
     "category": "Kids",
     "score": 77,
     "instagram": "https://www.instagram.com/alu_baby.co/",
-    "website": "",
+    "website": "https://www.alubaby.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4890,8 +4896,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Falu_baby.co%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://www.alubaby.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 79,
@@ -4899,7 +4905,7 @@
     "category": "Pets",
     "score": 76,
     "instagram": "https://www.instagram.com/elanimalario/",
-    "website": "",
+    "website": "https://elanimalario.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4933,8 +4939,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Felanimalario%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://elanimalario.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 80,
@@ -4942,7 +4948,7 @@
     "category": "Pets",
     "score": 76,
     "instagram": "https://www.instagram.com/gooms_co/",
-    "website": "",
+    "website": "https://gooms.com.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -4976,8 +4982,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgooms_co%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://gooms.com.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 81,
@@ -4985,7 +4991,7 @@
     "category": "Pets",
     "score": 76,
     "instagram": "https://www.instagram.com/mungospet/",
-    "website": "",
+    "website": "https://mungos.co/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -5019,8 +5025,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmungospet%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://mungos.co/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 82,
@@ -5028,7 +5034,7 @@
     "category": "Pets",
     "score": 76,
     "instagram": "https://www.instagram.com/trupetkitchen/",
-    "website": "",
+    "website": "https://trupet.shop/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -5063,8 +5069,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftrupetkitchen%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://trupet.shop/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 83,
@@ -5072,7 +5078,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://www.amasaceramica.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -5104,7 +5110,8 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "fuente-oficial-por-identificar"
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
+    "imageSource": "https://www.amasaceramica.com/"
   },
   {
     "rank": 84,
@@ -5144,7 +5151,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://artesaniasdeboyaca.com/"
   },
   {
@@ -5185,7 +5192,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.artree.com.co/"
   },
   {
@@ -5226,7 +5233,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://besosalma.com/"
   },
   {
@@ -5235,7 +5242,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "https://www.instagram.com/bogota_chirriada/",
-    "website": "",
+    "website": "https://www.bogotachirriada.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -5269,8 +5276,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbogota_chirriada%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://www.bogotachirriada.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 88,
@@ -5310,7 +5317,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.decoraices.com.co/"
   },
   {
@@ -5394,7 +5401,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://www.havenandhush.com.co/"
   },
   {
@@ -5435,7 +5442,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://lepetitperfumes.com/"
   },
   {
@@ -5664,7 +5671,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://modapoetica.com/"
   },
   {
@@ -5673,7 +5680,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "https://www.instagram.com/tabiclean/",
-    "website": "",
+    "website": "https://tabiclean.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -5707,8 +5714,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftabiclean%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://tabiclean.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 97,
@@ -5799,7 +5806,7 @@
     "category": "Gastronomía",
     "score": 56,
     "instagram": "https://www.instagram.com/higgsfoods/",
-    "website": "",
+    "website": "https://www.higgsfoods.com/",
     "confidence": "media",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-en-publicacion-de-Feria-EVA-Christmas-Edition-2026",
@@ -5833,8 +5840,8 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhiggsfoods%2F&is_from_rle",
-    "imageCurationStatus": "requiere-activos-publicos-de-instagram"
+    "imageSource": "https://www.higgsfoods.com/",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar"
   },
   {
     "rank": 100,
@@ -5874,7 +5881,7 @@
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [],
     "curatedProducts": [],
-    "imageCurationStatus": "requiere-seleccion-visual",
+    "imageCurationStatus": "fuente-oficial-disponible-por-curar",
     "imageSource": "https://picosaflame.com/"
   },
   {
