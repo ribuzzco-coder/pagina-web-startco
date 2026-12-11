@@ -36,7 +36,9 @@
         "Descubre stickers, flakes y glitters para jugar sin reglas."
       ],
       "note": "Concepto visual inspirado en la propuesta colorida de Aurora Pro Makeup."
-    }
+    },
+    "heroImage": "https://aurorapromakeup.com/cdn/shop/files/cover1-1.jpg?v=1769565460&width=900",
+    "imageSource": "https://aurorapromakeup.com/"
   },
   {
     "rank": 2,
@@ -76,7 +78,9 @@
         "Mira los shimmers y glosses para sumar luz a tu look."
       ],
       "note": "Recomendaciones de exploración basadas en el catálogo público; no son consejo médico."
-    }
+    },
+    "heroImage": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-duo-glow-tamarindo-bronze-hot-goji-a8720765.png?v=1796572272&width=1600",
+    "imageSource": "https://www.drglowly.com/products/duo-glow-shimmer-lip-gloss"
   },
   {
     "rank": 3,
@@ -325,7 +329,9 @@
         "Explora chaquetas y prendas donde el tejido y el detalle se encuentran."
       ],
       "note": "Concepto basado en la narrativa pública de Amézquita; no replica sus diseños."
-    }
+    },
+    "heroImage": "https://www.amezquitashop.com/cdn/shop/files/PRAGAKHAKIPERSA.webp?v=1784668198&width=900",
+    "imageSource": "https://www.amezquitashop.com/"
   },
   {
     "rank": 10,
@@ -365,7 +371,9 @@
         "Conoce el servicio Tailored y la experiencia en Casa Anarias."
       ],
       "note": "La ruta conecta con las colecciones y el servicio Tailored publicados por Anarias."
-    }
+    },
+    "heroImage": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-03.webp?quality=90&v=1795822477&width=960",
+    "imageSource": "https://www.anariasatelier.com/"
   },
   {
     "rank": 11,
@@ -416,7 +424,9 @@
         "Descubre las piezas atemporales y sus opciones de talla."
       ],
       "note": "Propuesta de recorrido sobre el catálogo público de Bolero & Olé."
-    }
+    },
+    "heroImage": "https://boleroyole.com/cdn/shop/files/BOLERO1335.jpg?v=1794602781&width=900",
+    "imageSource": "https://boleroyole.com/"
   },
   {
     "rank": 13,
@@ -447,12 +457,42 @@
     "name": "Della Terra",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/dellaterra.co/",
+    "website": "https://dellaterra.co/",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://dellaterra.co/",
+      "https://dellaterra.co/pages/tiendas",
+      "https://dellaterra.co/pages/preguntas-frecuentes"
+    ],
+    "heroImage": "https://dellaterra.co/cdn/shop/files/ClassicLinenShirt_GreenMint_01.jpg?width=1000",
+    "imageSource": "https://dellaterra.co/",
+    "landing": {
+      "layout": "earth",
+      "background": "#e8e4d8",
+      "ink": "#28352d",
+      "accent": "#6c7860",
+      "surface": "#f5f2e9",
+      "eyebrow": "Moda consciente · piezas atemporales",
+      "headline": "Vestir para moverte entre ciudad, montaña y mar.",
+      "body": "Texturas naturales, prendas versátiles y una historia que conecta diseño contemporáneo con una relación más consciente con el entorno.",
+      "cta": "Encuentra mi próxima pieza",
+      "experienceTitle": "¿En qué paisaje te imaginas?",
+      "experiencePrompt": "Elige el escenario y explora prendas que puedan acompañarlo.",
+      "options": [
+        "Ciudad y movimiento",
+        "Costa y días afuera",
+        "Capas para clima cambiante"
+      ],
+      "recommendations": [
+        "Explora básicos, tejidos y prendas fáciles de combinar.",
+        "Descubre piezas frescas y accesorios para días de sol.",
+        "Mira camisas, chaquetas y capas para moverte entre planes."
+      ],
+      "note": "Ruta inspirada en la narrativa de Della Terra y su catálogo de moda consciente; materiales y afirmaciones de sostenibilidad deben revisarse producto a producto."
+    }
   },
   {
     "rank": 16,
