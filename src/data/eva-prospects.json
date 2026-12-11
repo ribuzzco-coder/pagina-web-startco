@@ -509,26 +509,84 @@
   {
     "rank": 17,
     "name": "Divina Castidad",
-    "category": "Moda Mujer",
+    "category": "Accesorios",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/divinacastidadofficial/",
+    "website": "https://divinacastidadofficial.com/es",
+    "confidence": "alta",
+    "researchStatus": "verificada-parcial",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://divinacastidadofficial.com/es",
+      "https://www.pixnoy.com/es/profile/divinacastidadofficial/",
+      "https://divinacastidadofficial.com/es/pages/cambios-garantias"
+    ],
+    "landing": {
+      "layout": "gemstone",
+      "background": "#efece5",
+      "ink": "#1f201e",
+      "accent": "#6e654f",
+      "surface": "#faf8f2",
+      "eyebrow": "Bags & shoes · freedom made pieces",
+      "headline": "Piezas con carácter propio. ¿Cuál cuenta tu historia?",
+      "body": "Una ruta para descubrir bolsos y zapatos donde el color, las formas y los detalles se convierten en parte de la expresión personal.",
+      "cta": "Encontrar mi pieza",
+      "experienceTitle": "¿Qué quieres que haga sentir tu próxima pieza?",
+      "experiencePrompt": "Elige una intención y recorre la colección desde ahí.",
+      "options": [
+        "Que todos la miren",
+        "Que vaya conmigo a todas partes",
+        "Que rompa un poco las reglas"
+      ],
+      "recommendations": [
+        "Descubre las formas y colores que se vuelven el punto focal del look.",
+        "Explora bolsos y piezas para llevar a tus planes cotidianos.",
+        "Busca los diseños más expresivos, con texturas y detalles inesperados."
+      ],
+      "note": "Concepto basado en la narrativa pública de diseño y expresión de Divina Castidad."
+    }
   },
   {
     "rank": 18,
     "name": "Entresueños",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
-    "website": "",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "instagram": "https://www.instagram.com/taciteveryday/",
+    "website": "https://www.entresuenos.com.co/",
+    "confidence": "media",
+    "researchStatus": "parcial-rebrand",
     "attendanceStatus": "pendiente",
-    "evidence": []
+    "evidence": [
+      "https://www.entresuenos.com.co/",
+      "https://www.entresuenos.com.co/pages/quienes-somos",
+      "https://www.pixnoy.com/es/profile/entresuenoscol/"
+    ],
+    "heroImage": "https://www.entresuenos.com.co/cdn/shop/files/03_TACIT_STYLE_GUIDELINES.pdf_1.png?v=1796429181&width=2400",
+    "imageSource": "https://www.entresuenos.com.co/",
+    "landing": {
+      "layout": "timeless",
+      "background": "#f3ece4",
+      "ink": "#352a26",
+      "accent": "#a87468",
+      "surface": "#fffaf5",
+      "eyebrow": "Entresueños · nueva etapa Tacit",
+      "headline": "El look, resuelto. Tú solo eliges el plan.",
+      "body": "Looks curados para que vestirte sea más sencillo: combinaciones listas para el día, además de ropa de descanso y vestidos de baño.",
+      "cta": "Encuentra mi look",
+      "experienceTitle": "¿Qué necesitas resolver hoy?",
+      "experiencePrompt": "Escoge el momento y descubre una ruta de looks para explorar.",
+      "options": [
+        "Un look para salir",
+        "Quedarme cómoda",
+        "Tengo un viaje en mente"
+      ],
+      "recommendations": [
+        "Explora Chapter 01 de Tacit: sets, tops y pantalones ya combinados.",
+        "Mira pijamas y prendas de descanso para tus momentos sin afán.",
+        "Descubre vestidos de baño y piezas fáciles de empacar."
+      ],
+      "note": "La marca está atravesando una transición pública de Entresueños a Tacit · Everyday Style; valida nombre, handles y colección antes de entregar el concepto."
+    }
   },
   {
     "rank": 19,
