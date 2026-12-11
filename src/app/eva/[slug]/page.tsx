@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState, type FormEvent } from "react";
+import LamachamexScratchCard from "@/components/LamachamexScratchCard";
 import { useParams } from "next/navigation";
 import rawProspects from "@/data/eva-prospects.json";
 
@@ -72,6 +73,7 @@ export default function EvaBrandPage() {
   const [sent, setSent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [scratchPrize, setScratchPrize] = useState("");
   const [assets, setAssets] = useState<BrandAssets | null>(null);
 
   useEffect(() => {
@@ -113,7 +115,9 @@ export default function EvaBrandPage() {
     : profile.options.map(() => channels[0]?.href ?? "");
   const primaryCtaHref = brand.name === "NNT Lab"
     ? "https://www.nntlab.com.co/collections/perfumes"
-    : channels[0]?.href;
+    : brand.name === "LaMachaMex"
+      ? "#coleccion"
+      : channels[0]?.href;
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -128,6 +132,14 @@ export default function EvaBrandPage() {
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.message ?? "No se pudo guardar tu registro. Intenta más tarde.");
+      if (brand.name === "LaMachaMex") {
+        const samples = [
+          "Muestra de salsa de arándanos · Místico Nocturno",
+          "Muestra de salsa con cebolla asada · Rayo Asador",
+          "Muestra de salsa con habanero · Dragón Inmortal",
+        ];
+        setScratchPrize(samples[Math.max(0, Math.min(choice ?? 0, samples.length - 1))]);
+      }
       setSent(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : "No se pudo guardar tu registro. Intenta más tarde.");
@@ -159,7 +171,7 @@ export default function EvaBrandPage() {
                 
                 {primaryCtaHref&&<a href={primaryCtaHref} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 border border-white/70 px-3 py-2 text-[.62rem] font-bold uppercase tracking-[.16em] text-white transition hover:bg-white/10">{profile.cta || "Descubrir"} ↗</a>}
               </div>
-              <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">0{brand.rank} / EVA</span>
+              <span className="absolute right-3 top-3 text-[.62rem] font-bold uppercase tracking-[.18em] text-white/85">{String(brand.rank).padStart(2,"0")} / EVA</span>
             </div>
           </div>
         </div>
@@ -226,23 +238,31 @@ export default function EvaBrandPage() {
         </div>
         {choice!==null&&<div className="mt-4 border-l-2 px-4 py-3" style={{borderColor:profile.accent,background:`${profile.accent}0C`}}>
           <p className="text-sm leading-5">{profile.recommendations[choice]}</p>
-          {recommendationLinks[choice]&&<a href={recommendationLinks[choice]} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>{brand.name === "NNT Lab" ? "Ver esta ruta en NNT LAB ↗" : "Seguir explorando ↗"}</a>}
+          {recommendationLinks[choice]&&<a href={recommendationLinks[choice]} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>{brand.name === "NNT Lab" ? "Ver esta ruta en NNT LAB ↗" : brand.name === "LaMachaMex" ? "Ver sabores en la tienda ↗" : "Seguir explorando ↗"}</a>}
         </div>}
       </section>
 
       <section id="contacto" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="text-center">
-          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>Need help?</p>
-          <h2 className="mt-3 text-2xl font-bold leading-tight">¿Quieres saber más de {brand.name}?</h2>
-          <p className="mt-2 text-sm leading-5 opacity-70">Déjanos tus datos y te compartimos novedades y recomendaciones.</p>
+          <p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{brand.name === "LaMachaMex" ? "Raspa y descubre" : "Need help?"}</p>
+          <h2 className="mt-3 text-2xl font-bold leading-tight">{brand.name === "LaMachaMex" ? "Deja tus datos y descubre tu muestra." : `¿Quieres saber más de ${brand.name}?`}</h2>
+          <p className="mt-2 text-sm leading-5 opacity-70">{brand.name === "LaMachaMex" ? "Elige tu nivel de picante arriba. Al completar este formulario, podrás raspar la tarjeta y descubrir la muestra de esta propuesta." : "Déjanos tus datos y te compartimos novedades y recomendaciones."}</p>
         </div>
-        {sent?<p className="mt-5 text-center text-sm font-semibold">Gracias. Recibimos tu interés.</p>:<form onSubmit={submit} className="mt-5 grid gap-2">
+        {sent ? brand.name === "LaMachaMex"
+          ? <div className="mt-6 border-2 px-4 py-5" style={{borderColor:profile.ink,background:`${profile.accent}0B`}}>
+              <p className="text-center text-xs font-black uppercase tracking-[.16em]" style={{color:profile.accent}}>Registro confirmado · Ahora sí</p>
+              <LamachamexScratchCard prize={scratchPrize}/>
+              <p className="mt-5 text-[.62rem] leading-4 opacity-60">Prototipo de campaña de RiBuzz. Muestra, inventario, cobertura, vigencia, entrega y tratamiento de datos requieren aprobación de LaMachaMex antes de una activación real.</p>
+            </div>
+          : <p className="mt-5 text-center text-sm font-semibold">Gracias. Recibimos tu interés.</p>
+        : <form onSubmit={submit} className="mt-5 grid gap-2">
           <input name="name" required minLength={2} placeholder="Tu nombre" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:`${profile.accent}55`,color:profile.ink}}/>
           <input name="email" type="email" required placeholder="Tu correo" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:`${profile.accent}55`,color:profile.ink}}/>
           <input name="phone" type="tel" required placeholder="WhatsApp" className="border bg-transparent px-4 py-3 text-sm outline-none" style={{borderColor:`${profile.accent}55`,color:profile.ink}}/>
-          <label className="flex gap-2 py-1 text-[.66rem] leading-4 opacity-75"><input name="consent" type="checkbox" required className="mt-0.5"/>Autorizo a RiBuzz a tratar mis datos para contactarme sobre esta experiencia.</label>
+          <label className="flex gap-2 py-1 text-[.66rem] leading-4 opacity-75"><input name="consent" type="checkbox" required className="mt-0.5"/>{brand.name === "LaMachaMex" ? "Autorizo a RiBuzz a tratar mis datos y contactarme sobre este concepto de activación." : "Autorizo a RiBuzz a tratar mis datos para contactarme sobre esta experiencia."}</label>
+          {brand.name === "LaMachaMex" && choice === null && <p className="text-xs font-semibold" style={{color:profile.accent}}>Primero elige tu nivel de picante en la sección anterior.</p>}
           {error&&<p role="alert" className="text-sm">{error}</p>}
-          <button disabled={busy} className="w-full border px-5 py-4 text-sm font-bold uppercase tracking-[.14em] transition disabled:opacity-60" style={{borderColor:profile.ink,background:"transparent",color:profile.ink}}>{busy?"Guardando…":"Quiero recibir novedades"}</button>
+          <button disabled={busy || (brand.name === "LaMachaMex" && choice === null)} className="w-full border px-5 py-4 text-sm font-bold uppercase tracking-[.14em] transition disabled:opacity-60" style={{borderColor:profile.ink,background:profile.ink,color:profile.surface}}>{busy?"Guardando…":brand.name === "LaMachaMex"?"Continuar al raspa y gana":"Quiero recibir novedades"}</button>
         </form>}
         {channels.find((item)=>item.label==="Canales")&&<a href={channels.find((item)=>item.label==="Canales")!.href} target="_blank" rel="noreferrer" className="mt-3 inline-flex w-full items-center justify-center border px-5 py-4 text-sm font-bold uppercase tracking-[.14em]" style={{borderColor:profile.accent,color:profile.accent}}>Escríbenos ↗</a>}
       </section>
