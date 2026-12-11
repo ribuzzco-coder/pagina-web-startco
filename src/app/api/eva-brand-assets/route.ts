@@ -52,7 +52,7 @@ function readIdentity(html: string, sourceUrl: string) {
     if (item.url === heroImage || item.url === logoCandidate || galleryImages.some((image) => image.url === item.url)) continue;
     if (item.width > 0 && item.width < 180) continue;
     galleryImages.push({ url: item.url!, alt: item.alt.slice(0, 100) });
-    if (galleryImages.length === 8) break;
+    if (galleryImages.length === 14) break;
   }
   return { heroImage, logoImage: logoCandidate, galleryImages, title: title?.slice(0, 120), description, sourceUrl };
 }
