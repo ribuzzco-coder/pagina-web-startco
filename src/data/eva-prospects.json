@@ -3087,66 +3087,70 @@
     "name": "Ronner",
     "category": "Moda Mujer",
     "score": 85,
-    "instagram": "",
+    "instagram": "https://www.instagram.com/ronnerdesign/",
     "website": "https://ronnerdesign.com.co/",
-    "confidence": "preliminar",
-    "researchStatus": "pendiente",
+    "confidence": "alta",
+    "researchStatus": "verificada-en-fuente-oficial",
     "attendanceStatus": "confirmada-en-mapa-oficial-semana-1",
-    "evidence": [],
+    "evidence": [
+      "https://ronnerdesign.com/en-co/collections/new-in-clothing",
+      "https://ronnerdesign.com/en-co/pages/our-story",
+      "https://www.instagram.com/ronnerdesign/"
+    ],
     "landing": {
       "layout": "atelier",
-      "background": "#f1e5ed",
-      "ink": "#342430",
-      "accent": "#a55f83",
-      "surface": "#fff9fc",
-      "eyebrow": "Diseño para llevar a tu manera",
-      "headline": "Tu próximo look puede empezar aquí.",
-      "body": "Una experiencia breve para descubrir Ronner, explorar la propuesta y elegir una ruta que tenga sentido para ti.",
-      "cta": "Una ocasión especial",
-      "experienceTitle": "¿Qué te gustaría encontrar en Ronner?",
-      "experiencePrompt": "Elige una opción y recibe una recomendación para seguir explorando.",
+      "background": "#f2f0eb",
+      "ink": "#18334f",
+      "accent": "#a57b4f",
+      "surface": "#fffdf8",
+      "eyebrow": "El mundo ecuestre, en clave cotidiana",
+      "headline": "Una herencia ecuestre para vestir cada día.",
+      "body": "Diseño versátil, detalles cuidados y estampados inspirados en el universo ecuestre: piezas para acompañarte en la rutina y en los planes que merecen algo especial.",
+      "cta": "Explorar la colección",
+      "experienceTitle": "¿Qué te gustaría descubrir en Rönner?",
+      "experiencePrompt": "Elige el momento y encuentra una nueva forma de llevar el universo ecuestre.",
       "options": [
-        "Algo para todos los días",
-        "Una ocasión especial",
-        "Quiero descubrir novedades"
+        "Piezas para todos los días",
+        "Un look para una ocasión especial",
+        "Detalles inspirados en el mundo ecuestre"
       ],
       "recommendations": [
-        "Explora piezas versátiles para acompañar tu rutina.",
-        "Encuentra una opción para ese plan que ya tienes en mente.",
-        "Conoce las novedades y encuentra tu próxima favorita."
+        "Descubre camisas y capas versátiles para combinar a tu manera.",
+        "Explora vestidos, conjuntos y prendas con carácter para tu próximo plan.",
+        "Conoce estampados, bordados y accesorios que cuentan la herencia Rönner."
       ],
-      "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
+      "note": "Concepto independiente de RiBuzz, no aprobado por la marca. Confirmar enlaces, campaña y autorización de uso antes de presentarlo como experiencia oficial."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
     "curatedGallery": [
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/APPROVED_Holiday_Web_1920x800_Gift_Guide_2x_18c42e1a-a5ee-4e99-b29f-5ecf78ca5606.png?v=1796159853&amp;width=3840",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/FloraleHorsesSweater.png?v=1795629862&width=1100",
+        "alt": "Cardigan Florale Horses azul marino, con caballos y flores en jacquard, sobre camiseta blanca."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/Copy_of_version_mobil_nov_1.png?v=1793902555&amp;width=1500",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/13_ef1be4d7-973c-49c3-ab33-d266fba885b9.webp?v=1795490650&width=1100",
+        "alt": "Chaleco Aveline de lana color crema con bordado ecuestre, vista frontal."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/Colleciones_Pagina_1.png?v=1793905010&amp;width=1500",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/1.webp?v=1794008397&width=1100",
+        "alt": "Camisa Beatrice de algodón a rayas azul y blanco con pequeño caballo bordado."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/Copy_of_version_mobil_nov_4.png?v=1793904097&amp;width=1500",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/08E6C88F-A5A7-4F52-BB33-A17286A5AED1.png?v=1793992512&width=1100",
+        "alt": "Blazer Belmont de lana italiana a cuadros azul marino con bordados ecuestres, combinado con camiseta blanca y jeans."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/Colleciones_Pagina.png?v=1793904667&amp;width=1500",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/poise-mini-dressxsblackdress-2768837.png?v=1787804049&width=1100",
+        "alt": "Vestido Poise negro con estampado ecuestre, fotografiado junto a un caballo en una pista."
       },
       {
-        "url": "https://ronnerdesign.com/cdn/shop/files/Colleciones_Pagina_8.png?v=1793974109&amp;width=1500",
-        "alt": "Ronner"
+        "url": "https://ronnerdesign.com/cdn/shop/files/6_592dfd82-9185-45fe-9edc-35d0fd8e2023.png?v=1793992455&width=1100",
+        "alt": "Vestido Aros de lino blanco con estampado ecuestre azul marino y cuerpo fruncido."
       }
     ],
     "curatedProducts": [],
-    "imageSource": "https://ronnerdesign.com/",
-    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "imageSource": "https://ronnerdesign.com/en-co/collections/new-in-clothing",
+    "imageCurationStatus": "curada-manualmente-con-imagenes-oficiales-de-producto-y-campana",
     "curatedHeroImage": "https://ronnerdesign.com/cdn/shop/files/Copy_of_GOOGLE_BANNER_1200_x_628_px.png?v=1754598158&width=2048",
     "standNumber": 43,
     "standLabel": "Stand 43 - Parque la 93 Semana 1",
