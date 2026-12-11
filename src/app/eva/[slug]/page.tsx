@@ -152,7 +152,7 @@ export default function EvaBrandPage() {
         </div>
       </section>}
 
-      {officialImages.length>1 && <section id="coleccion" className="border-t border-current/15 py-14 sm:py-20">
+      {officialImages.length>1 && <section id="the-edit" className="border-t border-current/15 py-14 sm:py-20">
         <div className="mb-7 flex items-end justify-between gap-5"><div><p className="text-[10px] uppercase tracking-[.24em] opacity-55">03 / The edit</p><h2 className="mt-3 text-3xl tracking-tight sm:text-4xl">Un vistazo al universo {brand.name}.</h2></div><span className="hidden text-xs opacity-50 sm:block">Imágenes de sus canales públicos</span></div>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {officialImages.slice(0,4).map((image,index)=><figure key={image.url} className={`group relative overflow-hidden ${index===0?"col-span-2 row-span-2 min-h-[28rem]":"min-h-52 sm:min-h-64"}`} style={{background:profile.surface,borderRadius:profile.layout==="chromatic"?"1.5rem":"0.75rem"}}>
