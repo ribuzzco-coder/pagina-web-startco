@@ -1236,73 +1236,93 @@
       "https://dellaterra.co/pages/preguntas-frecuentes",
       "https://marieclairecolombia.com/feria-eva-2026-bogota-cuando-es-donde/"
     ],
-    "heroImage": "https://dellaterra.co/cdn/shop/files/Surf-Check-Tee-White-Front2.jpg?v=1795145505&width=1000",
+    "heroImage": "https://dellaterra.shop/cdn/shop/files/IMG_5359.jpg?width=1800",
     "imageSource": "https://dellaterra.co/",
     "landing": {
       "layout": "earth",
-      "background": "#e8e4d8",
-      "ink": "#28352d",
-      "accent": "#6c7860",
-      "surface": "#f5f2e9",
-      "eyebrow": "Moda consciente · piezas atemporales",
-      "headline": "Vestir para moverte entre ciudad, montaña y mar.",
-      "body": "Texturas naturales, prendas versátiles y una historia que conecta diseño contemporáneo con una relación más consciente con el entorno.",
-      "cta": "Encuentra mi próxima pieza",
-      "experienceTitle": "¿En qué paisaje te imaginas?",
-      "experiencePrompt": "Elige el escenario y explora prendas que puedan acompañarlo.",
+      "background": "#d8d2c3",
+      "ink": "#21352d",
+      "accent": "#8b7154",
+      "surface": "#f3efe5",
+      "eyebrow": "Vestir con intención · Colombia",
+      "headline": "Del páramo a la costa, a tu propio ritmo.",
+      "body": "Prendas atemporales para moverte entre ciudad, montaña y mar. Explora tejidos, siluetas y piezas que hacen espacio para una relación más consciente con lo que vestimos.",
+      "cta": "Explorar la colección",
+      "experienceTitle": "¿Qué paisaje te acompaña hoy?",
+      "experiencePrompt": "Elige el plan. Te llevamos a una parte de la colección para empezar.",
       "options": [
         "Ciudad y movimiento",
-        "Costa y días afuera",
-        "Capas para clima cambiante"
+        "Mar y días cálidos",
+        "Montaña y capas"
       ],
       "recommendations": [
-        "Explora básicos, tejidos y prendas fáciles de combinar.",
-        "Descubre piezas frescas y accesorios para días de sol.",
-        "Mira camisas, chaquetas y capas para moverte entre planes."
+        "Piezas versátiles y esenciales para recorrer la ciudad.",
+        "Siluetas ligeras, tejidos abiertos y prendas para días de costa.",
+        "Capas, tejidos y piezas cómodas para el clima cambiante."
       ],
-      "note": "Ruta inspirada en la narrativa de Della Terra y su catálogo de moda consciente; materiales y afirmaciones de sostenibilidad deben revisarse producto a producto."
+      "note": "Concepto de RiBuzz basado en la narrativa y el catálogo público de Della Terra. Las características de materiales corresponden a cada producto."
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
-    "curatedHeroImage": "https://dellaterra.co/cdn/shop/files/Surf-Check-Tee-White-Front2.jpg?v=1795145505&width=1000",
+    "curatedHeroImage": "https://dellaterra.shop/cdn/shop/files/IMG_5359.jpg?width=1800",
     "curatedGallery": [
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/Denim_Jacket.png?v=1795144941&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3548-2_copy.jpg?width=1200",
+        "alt": "Texturas y siluetas de Della Terra"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/IMG_5359.jpg?v=1716255816&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3631.jpg?width=1200",
+        "alt": "Colección Della Terra"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/14b0d61f-b4df-4ed3-b02c-c2fc1774c133.png?crop=center&height=11&v=1796690841&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3653.jpg?width=1200",
+        "alt": "Prendas Della Terra"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/30b991fb-3efe-49e7-95a1-f5671e4de170.png?crop=center&height=24&v=1796690771&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/DSC_0854.jpg?width=1200",
+        "alt": "Vestido de la colección"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3548-2_copy.jpg?v=1795114188&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/explorer-jacket-verde.jpg?width=1200",
+        "alt": "Explorer Cotton Jacket"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3631.jpg?v=1795114199&width=20",
-        "alt": "Della Terra"
+        "url": "https://dellaterra.shop/cdn/shop/files/Denim_Jacket.png?width=1200",
+        "alt": "Chaqueta de denim"
       }
     ],
     "curatedProducts": [
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/DSC_1076.jpg?v=1795058400&width=20",
-        "name": "\"Mountain to Sea\" Organic Cotton Graphic T-Shirt",
-        "href": "https://dellaterra.shop/products/camiseta-bordada-surf-check"
+        "url": "https://dellaterra.shop/cdn/shop/files/DSC_1076.jpg?width=1400",
+        "name": "Camiseta Surf Check",
+        "href": "https://dellaterra.co/products/camiseta-bordada-surf-check"
       },
       {
-        "url": "https://dellaterra.shop/cdn/shop/files/Bird_Watcher_Tee_White_Front.png?v=1795057895&width=20",
-        "name": "\"Mountain to Sea\" Organic Cotton Graphic T-Shirt",
-        "href": "https://dellaterra.shop/products/camiseta-bordada-bird-watcher"
+        "url": "https://dellaterra.shop/cdn/shop/files/Bird_Watcher_Tee_White_Front.png?width=1400",
+        "name": "Camiseta Bird Watcher",
+        "href": "https://dellaterra.co/products/camiseta-bordada-bird-watcher"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/explorer-jacket-verde.jpg?width=1400",
+        "name": "Explorer Cotton Jacket",
+        "href": "https://dellaterra.co/products/explorer-cotton-jacket"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/DSC_0854.jpg?width=1400",
+        "name": "Organic Jacquard Strapless Dress",
+        "href": "https://dellaterra.co/products/organic-brocade-strapless-dress"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/ElementalJacketGreen2.png?width=1400",
+        "name": "Elemental Organic Cotton Overshirt",
+        "href": "https://dellaterra.co/products/elemental-organic-cotton-overshirt-1"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/DSC_0734.jpg?width=1400",
+        "name": "Classic DT Chinos",
+        "href": "https://dellaterra.co/products/classic-dt-chinos-en-algodon-organico"
       }
     ],
-    "imageCurationStatus": "seleccionada-fuente-oficial",
+    "imageCurationStatus": "seleccionada-fuente-oficial-revisada",
     "standNumber": 5,
     "standLabel": "Stand 05 - Parque la 93 Semana 1",
     "standLocation": "Parque la 93",

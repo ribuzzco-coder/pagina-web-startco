@@ -124,14 +124,23 @@ export default function EvaBrandPage() {
     "https://www.nntlab.com.co/products/santal",
     "https://www.nntlab.com.co/products/signature-scents-discovery-set",
   ];
-  const recommendationLinks = brand.name === "NNT Lab"
-    ? nntRoutes
-    : profile.options.map(() => channels[0]?.href ?? "");
-  const primaryCtaHref = brand.name === "NNT Lab"
-    ? "https://www.nntlab.com.co/collections/perfumes"
-    : brand.name === "LaMachaMex"
-      ? "#coleccion"
-      : channels[0]?.href;
+  const dellaTerraRoutes = [
+    "https://dellaterra.co/collections/all",
+    "https://dellaterra.co/collections/biodegradable-fiber",
+    "https://dellaterra.co/collections/tierra-y-tiempo",
+  ];
+  const recommendationLinks = brand.name === "Della Terra"
+    ? dellaTerraRoutes
+    : brand.name === "NNT Lab"
+      ? nntRoutes
+      : profile.options.map(() => channels[0]?.href ?? "");
+  const primaryCtaHref = brand.name === "Della Terra"
+    ? "https://dellaterra.co/collections/all"
+    : brand.name === "NNT Lab"
+      ? "https://www.nntlab.com.co/collections/perfumes"
+      : brand.name === "LaMachaMex"
+        ? "#coleccion"
+        : channels[0]?.href;
   const art = layoutArt[profile.layout] ?? layoutArt.atelier;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -175,7 +184,7 @@ export default function EvaBrandPage() {
               {logoImage ? <img src={logoImage} alt={brand.name} className="h-auto max-h-12 w-auto max-w-32 object-contain" referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
             <div className={"relative col-span-2 min-h-[23rem] overflow-hidden "+art.shape} style={{background:profile.surface,borderRadius:art.radius}}>
-              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/> :
+              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":brand.name === "Della Terra"?"center 42%":profile.layout==="glow"||profile.layout==="bodycare"||profile.layout==="hairritual"?"center 35%":"center"}} loading="eager" referrerPolicy="no-referrer" onError={()=>setHeroImageIndex((index)=>index+1)}/> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-40 w-3/5 object-contain" referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
@@ -217,7 +226,7 @@ export default function EvaBrandPage() {
 
       {featuredProducts.length>0&&<section id="the-edit" className="border-t px-5 py-7" style={{borderColor:`${profile.accent}33`}}>
         <div className="flex items-end justify-between gap-4">
-          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{art.label}</p><h2 className="mt-2 text-2xl font-bold leading-none">{brand.name === "LaMachaMex" ? "Sabores para descubrir" : profile.cta || "Piezas para conocer"}</h2></div>
+          <div><p className="text-[.66rem] font-bold uppercase tracking-[.22em]" style={{color:profile.accent}}>{art.label}</p><h2 className="mt-2 text-2xl font-bold leading-none">{brand.name === "LaMachaMex" ? "Sabores para descubrir" : brand.name === "Della Terra" ? "Piezas para recorrer" : profile.cta || "Piezas para conocer"}</h2></div>
           {channels[0]&&<a href={channels[0].href} target="_blank" rel="noreferrer" className="text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>Ver todo ↗</a>}
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
@@ -253,7 +262,7 @@ export default function EvaBrandPage() {
         </div>
         {choice!==null&&<div className="mt-4 border-l-2 px-4 py-3" style={{borderColor:profile.accent,background:`${profile.accent}0C`}}>
           <p className="text-sm leading-5">{profile.recommendations[choice]}</p>
-          {recommendationLinks[choice]&&<a href={recommendationLinks[choice]} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>{brand.name === "NNT Lab" ? "Ver esta ruta en NNT LAB ↗" : brand.name === "LaMachaMex" ? "Ver sabores en la tienda ↗" : "Seguir explorando ↗"}</a>}
+          {recommendationLinks[choice]&&<a href={recommendationLinks[choice]} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[.62rem] font-bold uppercase tracking-[.14em]" style={{color:profile.accent}}>{brand.name === "NNT Lab" ? "Ver esta ruta en NNT LAB ↗" : brand.name === "LaMachaMex" ? "Ver sabores en la tienda ↗" : brand.name === "Della Terra" ? "Explorar esta ruta en Della Terra ↗" : "Seguir explorando ↗"}</a>}
         </div>}
       </section>
 
