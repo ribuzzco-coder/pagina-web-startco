@@ -76,7 +76,7 @@ export default function EvaBrandPage() {
   ].filter((item): item is {label:string;href:string} => Boolean(item));
   const officialImages = [
     ...(brand.heroImage ? [{url:brand.heroImage,alt:`Imagen de ${brand.name}`}] : []),
-    ...(assets?.heroImage && assets.heroImage !== brand.heroImage ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
+    ...(assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
     ...(assets?.galleryImages ?? []),
   ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const heroImage = brand.heroImage || assets?.heroImage;
@@ -103,7 +103,7 @@ export default function EvaBrandPage() {
   return <main style={{background:profile.background,color:profile.ink,fontFamily:"var(--font-jost), sans-serif"}} className="min-h-screen">
     <header className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-5 sm:px-10">
       <a href="#inicio" aria-label={`${brand.name} — inicio`} className="flex min-h-10 items-center rounded-full bg-white px-3 py-1.5 shadow-sm">
-        {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-10 max-w-36 object-contain" referrerPolicy="no-referrer"/> : <span className="text-lg font-semibold uppercase tracking-[.16em]" style={{color:profile.ink}}>{brand.name}</span>}
+        {logoImage ? <img src={logoImage} alt={brand.name} className="max-h-10 max-w-36 object-contain brightness-0" referrerPolicy="no-referrer"/> : <span className="text-lg font-semibold uppercase tracking-[.16em]" style={{color:profile.ink}}>{brand.name}</span>}
       </a>
       <nav aria-label="Navegación de marca" className="flex items-center gap-2 text-[10px] uppercase tracking-[.14em] sm:gap-6 sm:text-xs">
         <a href="#inicio" className="opacity-70 hover:opacity-100">01 / Home</a>
