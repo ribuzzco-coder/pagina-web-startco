@@ -37,7 +37,7 @@ const fallbacks: Record<string, LandingProfile> = {
   "Gastronomía": { layout:"bodycare", background:"#f4eadb", ink:"#39281d", accent:"#a95c30", surface:"#fff9f0", eyebrow:"Un antojo merece su momento", headline:"¿Qué sabor te gustaría descubrir?", body:"Explora una ruta rápida para encontrar tu próximo favorito.", cta:"Elegir mi antojo", experienceTitle:"¿Qué se te antoja?", experiencePrompt:"Elige una pista para conocer la propuesta.", options:["Algo picante","Algo para compartir","Quiero probar lo nuevo"], recommendations:["Descubre los productos con más carácter.","Encuentra opciones para poner al centro de la mesa.","Mira las novedades de la marca."], note:"Concepto digital de RiBuzz; productos y enlaces pendientes de validación." }
 };
 function slugify(value: string) {
-  return value.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 }
 const btn = "inline-flex items-center gap-2 rounded-full border border-current/20 px-4 py-2.5 text-sm transition hover:-translate-y-0.5 hover:bg-white/70";
 const channelNames: Record<string, string> = {
