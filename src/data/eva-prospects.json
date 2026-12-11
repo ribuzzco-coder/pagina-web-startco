@@ -38,8 +38,68 @@
       "note": "Concepto visual inspirado en la propuesta colorida de Aurora Pro Makeup."
     },
     "heroImage": "https://aurorapromakeup.com/cdn/shop/files/853255_3d06294672a14e428a223d82305979cc_mv2.jpg?v=1764884999&width=535",
-    "imageSource": "https://aurorapromakeup.com/products/drops",
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "imageSource": "https://aurorapromakeup.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://aurorapromakeup.com/cdn/shop/files/853255_3d06294672a14e428a223d82305979cc_mv2.jpg?v=1764884999&width=535",
+    "curatedGallery": [
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/853255_cdde164b8dd9484c889083d6a323ae30_mv2.jpg84c889083d6a323ae30_mv2.jpg?v=1771443472&width=535",
+        "alt": "Labial Mate Raven"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/IMG_1791.jpg?v=1771444438&width=535",
+        "alt": "Lip Gloss Frappe"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/IMG_9263.jpg?v=1784749440&width=535",
+        "alt": "Pestañina Cabaret"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/853255_78f5950e80f548b69e6e4fde5fd967d7_mv2.jpg?v=1764885427&width=535",
+        "alt": "Paletas Magneticas"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/546FA9D5-9C21-4196-9A99-46504D24F3F5.png?v=1785353368&width=535",
+        "alt": "Lumi Face Stickers"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/IMG_5472.jpg?v=1778274699&width=535",
+        "alt": "Labial Mate Frappe"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/853255_3d06294672a14e428a223d82305979cc_mv2.jpg?v=1764884999&width=535",
+        "name": "Drops",
+        "href": "https://aurorapromakeup.com/products/drops"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/853255_cdde164b8dd9484c889083d6a323ae30_mv2.jpg84c889083d6a323ae30_mv2.jpg?v=1771443472&width=535",
+        "name": "Labial Mate Raven",
+        "href": "https://aurorapromakeup.com/products/raven-labial-mate"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/IMG_1791.jpg?v=1771444438&width=535",
+        "name": "Lip Gloss Frappe",
+        "href": "https://aurorapromakeup.com/products/lip-gloss-frappe"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/IMG_9263.jpg?v=1784749440&width=535",
+        "name": "Pestañina Cabaret",
+        "href": "https://aurorapromakeup.com/products/pestanina-cabaret"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/853255_78f5950e80f548b69e6e4fde5fd967d7_mv2.jpg?v=1764885427&width=535",
+        "name": "Paletas Magneticas",
+        "href": "https://aurorapromakeup.com/products/paletas-magneticas"
+      },
+      {
+        "url": "https://aurorapromakeup.com/cdn/shop/files/546FA9D5-9C21-4196-9A99-46504D24F3F5.png?v=1785353368&width=535",
+        "name": "Lumi Face Stickers",
+        "href": "https://aurorapromakeup.com/products/lumi-face-stickers"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 2,
@@ -81,8 +141,68 @@
       "note": "Recomendaciones de exploración basadas en el catálogo público; no son consejo médico."
     },
     "heroImage": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-duo-glow-tamarindo-bronze-hot-goji-a8720765.png?v=1796572272&width=1600",
-    "imageSource": "https://www.drglowly.com/products/duo-glow-shimmer-lip-gloss",
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "imageSource": "https://www.drglowly.com/",
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.drglowly.com/cdn/shop/files/dr-glowly-hero-alejandra-desktop.webp?v=1792028646&width=2400",
+    "curatedGallery": [
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-duo-glow-mangostino-pearl-ice-mangostino-932e1318.png?v=1796572272&width=1600",
+        "alt": "Dr. Glowly · Dúo Glow · Mangostino Pearl + Ice Mangostino + Blueberry"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-serum-goji-arandano-rojo-c5abdbea.png?v=1796572272&width=1600",
+        "alt": "Sérum Goji & Arándano Rojo"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-shimmer-guava-rose-57413aee.png?v=1796562545&width=1600",
+        "alt": "Shimmer Guava Rosé"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-gloss-hot-goji-cranberry-7fdab16f.png?v=1796572272&width=1600",
+        "alt": "Gloss Hot Goji + Cranberry"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-crema-facial-iluminadora-50g-53fc8f83.png?v=1796572870&width=1600",
+        "alt": "Crema Hidratante Iluminadora Ácido Hialurónico + Baobab Milk + Lychees"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-serum-zanahoria-lychees-8cb74f6a.png?v=1796572272&width=1600",
+        "alt": "Sérum Zanahoria & Lychees"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-serum-goji-arandano-rojo-c5abdbea.png?v=1796572272&width=1600",
+        "name": "Sérum Goji & Arándano Rojo",
+        "href": "https://www.drglowly.com/products/serum-antioxidante-glow-goji-arandano-rojo-con-acido-tranexamico-5"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-shimmer-guava-rose-57413aee.png?v=1796562545&width=1600",
+        "name": "Shimmer Guava Rosé",
+        "href": "https://www.drglowly.com/products/shimmer-guava-rose"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-gloss-hot-goji-cranberry-7fdab16f.png?v=1796572272&width=1600",
+        "name": "Gloss Hot Goji + Cranberry",
+        "href": "https://www.drglowly.com/products/hot-goji-cranberry"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-crema-facial-iluminadora-50g-53fc8f83.png?v=1796572870&width=1600",
+        "name": "Crema Hidratante Iluminadora Ácido Hialurónico + Baobab Milk + Lychees",
+        "href": "https://www.drglowly.com/products/crema-hidratante-iluminadora-baobab-milk-lychees-acido-hialuronico"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-serum-zanahoria-lychees-8cb74f6a.png?v=1796572272&width=1600",
+        "name": "Sérum Zanahoria & Lychees",
+        "href": "https://www.drglowly.com/products/serum-hidratante-glow-zanahoria-lychees-con-acido-hialuronico"
+      },
+      {
+        "url": "https://www.drglowly.com/cdn/shop/files/dr-glowly-v9-shimmer-mangostino-pearl-972da944.png?v=1796562545&width=1600",
+        "name": "Shimmer Mangostino Pearl",
+        "href": "https://www.drglowly.com/products/shimmer-mangostino-pearl"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 3,
@@ -119,7 +239,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 4,
@@ -159,7 +282,37 @@
       ],
       "note": "El vínculo de 6:21 con Kika Nieto se conserva en la fuente oficial del producto; asistencia EVA sigue pendiente."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.621.com.co/cdn/shop/files/Navidad_con_poder_para_tu_cabello.png?v=1796660183&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/banner-charm-1.jpg?v=1788794314&width=3840",
+        "alt": "Kika Nieto Beauty"
+      },
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/Banner.jpg?v=1788794335&width=3840",
+        "alt": "Kika Nieto Beauty"
+      },
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/MG_9228-Edit.jpg?v=1749477751&width=1500",
+        "alt": "Kika Nieto Beauty"
+      },
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/navidad-621-4701.jpg?v=1796660454&width=533",
+        "alt": "Perfume Capilar-termoprotector"
+      },
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/navidad-621-4697.jpg?v=1796660453&width=533",
+        "alt": "Perfume Capilar-termoprotector"
+      },
+      {
+        "url": "https://www.621.com.co/cdn/shop/files/freepik__une-los-dos-productos-en-una-sola-imagen-elegante-__72999.jpg?v=1770819211&width=533",
+        "alt": "Charm + Mini Serum"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://www.621.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 5,
@@ -199,7 +352,68 @@
       ],
       "note": "La experiencia no promete resultados ni sustituye orientación profesional."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://lacobell.com/cdn/shop/files/imgi_42_BannerPrincipal1.webp?v=1769605665&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://lacobell.com/cdn/shop/files/imgi_43_BannerPrincipal2.webp?v=1769605665&width=3840",
+        "alt": "Lacobell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/Jabon_Black_Bell_de_carbon_activado.png?v=1795220589&width=900",
+        "alt": "BlackBell - Pack 2"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/30.png?v=1780327477&width=900",
+        "alt": "SlimmyBell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/28.png?v=1780327435&width=900",
+        "alt": "OrangyBell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/26.png?v=1780327418&width=900",
+        "alt": "GluttyBell: Crema Reafirmante para Glúteos Firmes, Tonificados y con Mayor Volumen"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/27.png?v=1780327448&width=900",
+        "alt": "BubbyBell"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://lacobell.com/cdn/shop/files/Jabon_Black_Bell_de_carbon_activado.png?v=1795220589&width=900",
+        "name": "BlackBell - Pack 2",
+        "href": "https://lacobell.com/products/blackbell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/30.png?v=1780327477&width=900",
+        "name": "SlimmyBell",
+        "href": "https://lacobell.com/products/slimmybell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/28.png?v=1780327435&width=900",
+        "name": "OrangyBell",
+        "href": "https://lacobell.com/products/orangy-bell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/26.png?v=1780327418&width=900",
+        "name": "GluttyBell: Crema Reafirmante para Glúteos Firmes, Tonificados y con Mayor Volumen",
+        "href": "https://lacobell.com/products/glutty-bell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/27.png?v=1780327448&width=900",
+        "name": "BubbyBell",
+        "href": "https://lacobell.com/products/bubby-bell"
+      },
+      {
+        "url": "https://lacobell.com/cdn/shop/files/29.png?v=1780327463&width=900",
+        "name": "PowerBell",
+        "href": "https://lacobell.com/products/powerbell"
+      }
+    ],
+    "imageSource": "https://lacobell.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 6,
@@ -244,7 +458,57 @@
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
     "heroImage": "https://www.nntlab.com.co/cdn/shop/files/SANTAL_WOOD_BANNER.jpg?v=1730385330&width=1400",
-    "imageSource": "https://www.nntlab.com.co/products/santal"
+    "imageSource": "https://www.nntlab.com.co/",
+    "curatedHeroImage": "https://www.nntlab.com.co/cdn/shop/files/SANTAL_WOOD_BANNER.jpg?v=1730385330&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/BEST-SELLERS.jpg?v=1730289256&width=1100",
+        "alt": "NNT Lab"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/NEW-IN.jpg?v=1730289276&width=1100",
+        "alt": "NNT Lab"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/image00004_ff36a1e3-f36f-4020-8e49-baabafd5b6f2.jpg?v=1680289407&width=3840",
+        "alt": "NNT Lab"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/image00004.jpg?v=1680289370&width=3840",
+        "alt": "NNT Lab"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/image00022.jpg?v=1680289523&width=3840",
+        "alt": "NNT Lab"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/image00023.jpg?v=1680289523&width=3840",
+        "alt": "NNT Lab"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/Portada1.jpg?v=1758321133&width=1100",
+        "name": "MEDELLÍN THE BOOK",
+        "href": "https://www.nntlab.com.co/collections/perfumes/products/medellin-the-book"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/SANTAL_WOOD_100ML.jpg?v=1730292039&width=1100",
+        "name": "SANTAL WOOD",
+        "href": "https://www.nntlab.com.co/collections/perfumes/products/santal"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/INNANo.7100ML.jpg?v=1730291746&width=1100",
+        "name": "INNA No. 7",
+        "href": "https://www.nntlab.com.co/collections/perfumes/products/inna-7"
+      },
+      {
+        "url": "https://www.nntlab.com.co/cdn/shop/files/MEDELLIN_100ML.jpg?v=1730290541&width=1100",
+        "name": "MEDELLÍN",
+        "href": "https://www.nntlab.com.co/collections/perfumes/products/medellin"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 7,
@@ -286,7 +550,68 @@
       ],
       "note": "Una ruta de descubrimiento inspirada en el universo Agybo."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://agybo.com/cdn/shop/files/Mesa_de_trabajo_3_2ca2ee7f-cd57-478c-bdd2-8f8ca7bf59d3.png?crop=center&height=1200&v=1793821777&width=1200",
+    "curatedGallery": [
+      {
+        "url": "https://agybo.com/cdn/shop/files/Mesa_de_trabajo_2_41e2a6fe-b726-419f-9bfb-4b026d7293b3.png?crop=center&height=1200&v=1792099898&width=1200",
+        "alt": "Mesa_de_trabajo_2_41e2a6fe-b726-419f-9bfb-4b026d7293b3.png"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard_29_137712a7-c69a-4618-95cd-753a5dd57ceb.png?crop=center&height=1200&v=1796163821&width=1200",
+        "alt": "Artboard_29_137712a7-c69a-4618-95cd-753a5dd57ceb.png"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Mesa_de_trabajo_5_0b8abaf7-4074-4925-b242-6d539ffb71cb.png?crop=center&height=1200&v=1793821777&width=1200",
+        "alt": "Mesa_de_trabajo_5_0b8abaf7-4074-4925-b242-6d539ffb71cb.png"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Mesa_de_trabajo_8_58967c62-0de9-46f0-a99c-cb543b6dd579.png?crop=center&height=1200&v=1792099602&width=1200",
+        "alt": "Mesa_de_trabajo_8_58967c62-0de9-46f0-a99c-cb543b6dd579.png"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard_1_0858a36d-4240-4b4d-9d33-5739d3814812.jpg?crop=center&height=1200&v=1788989981&width=1200",
+        "alt": "Artboard_1_0858a36d-4240-4b4d-9d33-5739d3814812.jpg"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Mesa_de_trabajo_1811_12.png?crop=center&height=1200&v=1788540026&width=1200",
+        "alt": "Mesa_de_trabajo_1811_12.png"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard3_6adae663-b182-4dfb-94b4-5664cbc2960b.png?crop=center&height=1559&v=1796151046&width=1200",
+        "name": "Artboard3_6adae663-b182-4dfb-94b4-5664cbc2960b.png",
+        "href": "https://agybo.com/en-en/products/benito-sweater"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard_1_9102e98d-302b-43d1-ba1f-7e7125cc5189.png?crop=center&height=1559&v=1793991262&width=1200",
+        "name": "Artboard_1_9102e98d-302b-43d1-ba1f-7e7125cc5189.png",
+        "href": "https://agybo.com/en-en/products/new-year-new-me-panties"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard_2_e951371f-563d-4973-bcf0-22782e018e9b.png?crop=center&height=1559&v=1796162692&width=1200",
+        "name": "Artboard_2_e951371f-563d-4973-bcf0-22782e018e9b.png",
+        "href": "https://agybo.com/en-en/products/candy-cane-dog-sweater"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard1_77dcd504-31b7-4f87-ad82-1a09be0761d2.png?crop=center&height=1559&v=1796151046&width=1200",
+        "name": "Artboard1_77dcd504-31b7-4f87-ad82-1a09be0761d2.png",
+        "href": "https://agybo.com/en-en/products/xmas-tree-sweater"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard7_c91e2c5b-9ebe-4ff8-99c9-1b0197d4102e.png?crop=center&height=1559&v=1796151046&width=1200",
+        "name": "Artboard7_c91e2c5b-9ebe-4ff8-99c9-1b0197d4102e.png",
+        "href": "https://agybo.com/en-en/products/fireside-fleece"
+      },
+      {
+        "url": "https://agybo.com/cdn/shop/files/Artboard_14_91196baf-cca1-4486-ae84-0844388fd1d2.png?crop=center&height=1559&v=1796166055&width=1200",
+        "name": "Artboard_14_91196baf-cca1-4486-ae84-0844388fd1d2.png",
+        "href": "https://agybo.com/en-en/products/woof-socks"
+      }
+    ],
+    "imageSource": "https://agybo.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 8,
@@ -326,7 +651,37 @@
       ],
       "note": "La marca se escribe Alda&Romera; la categoría correcta es joyería."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://aldayromera.co/cdn/shop/files/banner_par_web.png?v=1785879557&width=2400",
+    "curatedGallery": [
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/2G4A2601.jpg?v=1661275416&width=1000",
+        "alt": "Alda&Romera"
+      },
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/banner_par_web.png?v=1785879557&width=4800",
+        "alt": "Alda&Romera"
+      },
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/Copia_de_Blue_Yellow_Minimalist_Dreamy_Fashion_Costumer_Review_Instagram_Story_US_carta_2.png?v=1779738984&width=2400",
+        "alt": "Alda&Romera"
+      },
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/Copia_de_Blue_Yellow_Minimalist_Dreamy_Fashion_Costumer_Review_Instagram_Story_US_carta_2.png?v=1779738984&width=5760",
+        "alt": "Alda&Romera"
+      },
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/UN-0279_1.jpg?v=1756929357&width=1080",
+        "alt": "Alda&Romera"
+      },
+      {
+        "url": "https://aldayromera.co/cdn/shop/files/funky_sagrario_earrings_8b84b5d3-2676-44eb-992e-49649404e577.png?v=1792772457&width=1080",
+        "alt": "Alda&Romera"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://aldayromera.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 9,
@@ -369,7 +724,36 @@
     },
     "heroImage": "https://www.amezquitashop.com/cdn/shop/files/PRAGAKHAKIPERSA.webp?v=1784668198&width=900",
     "imageSource": "https://www.amezquitashop.com/",
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.amezquitashop.com/cdn/shop/files/BANNER_PALM_2-100.jpg?v=1795291196&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/AUSTIN_AZUL_MULTI.jpg?v=1795292418&width=1500",
+        "alt": "Amézquita"
+      },
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/S.PRAGA_VERDE.jpg?v=1795292695&width=1500",
+        "alt": "Amézquita"
+      },
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/FOTO_1_5d4c5720-6dfa-45df-a1a8-c1a36607eb23.jpg?v=1796835001&width=533",
+        "alt": "ABRIGO CAPA REGULAR PRAGA CAQUI PERSA"
+      },
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/FOTO_2_387394b7-ceba-46b1-a228-389e0df0a450.jpg?v=1796835017&width=533",
+        "alt": "ABRIGO CAPA REGULAR PRAGA CAQUI PERSA"
+      },
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/PRAGA_AZUL_1.webp?v=1784311649&width=533",
+        "alt": "ABRIGO CAPA REGULAR PRAGA AZUL OSCURO ROMBOS TERRACOTA"
+      },
+      {
+        "url": "https://www.amezquitashop.com/cdn/shop/files/PRAGA_AZUL_2.webp?v=1795625036&width=533",
+        "alt": "ABRIGO CAPA REGULAR PRAGA AZUL OSCURO ROMBOS TERRACOTA"
+      }
+    ],
+    "curatedProducts": [],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 10,
@@ -412,7 +796,67 @@
     },
     "heroImage": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-03.webp?quality=90&v=1795822477&width=960",
     "imageSource": "https://www.anariasatelier.com/",
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-mobil-03.webp?v=1795822478&width=960",
+    "curatedGallery": [
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-03.webp?v=1795822477&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-mobil-03.webp?v=1795822478&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-02.webp?v=1795822475&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-mobil-02.webp?v=1795822476&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-01.webp?v=1795822462&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-close-up-banner-mobil-01.webp?v=1795822474&width=960&quality=90",
+        "alt": "Anarias Atelier"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-top-vuelve-chocolate-de-frente-con-pantalon-navy.jpg?v=1795547361&width=600",
+        "name": "Top Vuelve chocolate, de frente con pantalón navy. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/top-vuelve-copia"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-camisa-sigue-black-con-cinturon-de-cuerda.jpg?v=1795547325&width=600",
+        "name": "Camisa Sigue black, con cinturón de cuerda. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/camisa-sigue-navy-black"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-camisa-sigue-navy-anudada-al-frente-con-falda-kaky.jpg?v=1795547344&width=600",
+        "name": "Camisa Sigue navy, anudada al frente con falda kaky. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/camisa-sigue-navy"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-top-hilada-black-de-frente-con-pantalon-navy.jpg?v=1795547362&width=600",
+        "name": "Top Hilada black, de frente con pantalón navy. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/top-hilada-black"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-camisa-para-cotton-anudada-al-frente.jpg?v=1795547307&width=600",
+        "name": "Camisa Para cotton, anudada al frente. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/camisa-para"
+      },
+      {
+        "url": "https://www.anariasatelier.com/cdn/shop/files/anarias-top-vuelve-beige-de-frente-escote-en-v.jpg?v=1795547307&width=600",
+        "name": "Top Vuelve beige, de frente, escote en V. ANARIAS Atelier",
+        "href": "https://www.anariasatelier.com/products/top-vuelve"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 11,
@@ -453,7 +897,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://amobethel.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 12,
@@ -496,7 +945,67 @@
     },
     "heroImage": "https://boleroyole.com/cdn/shop/files/BOLERO1335.jpg?v=1794602781&width=900",
     "imageSource": "https://boleroyole.com/",
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://boleroyole.com/cdn/shop/files/BOLERO1335.jpg?v=1794602781&width=900",
+    "curatedGallery": [
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO1505_c9cc020a-9c16-44b1-afe8-5a5a1122bd3e.jpg?v=1790353222&width=128",
+        "alt": "Bolero y Olé"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO1124.jpg?v=1794603462&width=128",
+        "alt": "Bolero y Olé"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0988.jpg?v=1790354071&width=128",
+        "alt": "Bolero y Olé"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0986.jpg?v=1790354685&width=128",
+        "alt": "Bolero y Olé"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO15961.jpg?v=1790603788&width=128",
+        "alt": "Bolero y Olé"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0619-2.jpg?v=1790604060&width=128",
+        "alt": "Bolero y Olé"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO1335.jpg?v=1794602781&width=128",
+        "name": "Blusa Okavango",
+        "href": "https://boleroyole.com/products/blusa-okavango?variant=50959094153409"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO1096.jpg?v=1794603453&width=128",
+        "name": "Blusa Salina",
+        "href": "https://boleroyole.com/products/blusa-salina-pre-venta?variant=50959103623361"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0737_92b0dac8-79c2-4d87-a077-d844ad6ce767.jpg?v=1790352359&width=128",
+        "name": "Blusa Emily Verde",
+        "href": "https://boleroyole.com/products/blusa-emily-verde?variant=50598626197697"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0645.jpg?v=1790352912&width=128",
+        "name": "Blazer Etosha",
+        "href": "https://boleroyole.com/products/blazer-etosha?variant=50609061920961"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO15781.jpg?v=1790603960&width=128",
+        "name": "Blusa Alma",
+        "href": "https://boleroyole.com/products/blusa-alma-1?variant=50440534393025"
+      },
+      {
+        "url": "https://boleroyole.com/cdn/shop/files/BOLERO0634.jpg?v=1790604059&width=128",
+        "name": "Blusa Alma Azul",
+        "href": "https://boleroyole.com/products/blusa-alma?variant=50440519286977"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 13,
@@ -533,7 +1042,37 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://casaalba.shop/cdn/shop/files/BANNERHERENCIA01.png?v=1796182934&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/IMG_0926.jpg?v=1793538082&width=1500",
+        "alt": "Casa Alba"
+      },
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/BANNER_HERENCIA02.png?v=1796182935&width=500",
+        "alt": "Casa Alba"
+      },
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/BANNER_HERENCIA02.png?v=1796182935&width=1000",
+        "alt": "Casa Alba"
+      },
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/Banner_-67.webp?v=1794218975&width=3840",
+        "alt": "Casa Alba"
+      },
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/Banner_-68.webp?v=1794218972&width=500",
+        "alt": "Casa Alba"
+      },
+      {
+        "url": "https://casaalba.shop/cdn/shop/files/Banner_-68.webp?v=1794218972&width=1000",
+        "alt": "Casa Alba"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://casaalba.shop/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 14,
@@ -574,7 +1113,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fclosetup.co%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 15,
@@ -618,7 +1162,47 @@
       ],
       "note": "Ruta inspirada en la narrativa de Della Terra y su catálogo de moda consciente; materiales y afirmaciones de sostenibilidad deben revisarse producto a producto."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://dellaterra.co/cdn/shop/files/Surf-Check-Tee-White-Front2.jpg?v=1795145505&width=1000",
+    "curatedGallery": [
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/Denim_Jacket.png?v=1795144941&width=20",
+        "alt": "Della Terra"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/IMG_5359.jpg?v=1716255816&width=20",
+        "alt": "Della Terra"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/14b0d61f-b4df-4ed3-b02c-c2fc1774c133.png?crop=center&height=11&v=1796690841&width=20",
+        "alt": "Della Terra"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/30b991fb-3efe-49e7-95a1-f5671e4de170.png?crop=center&height=24&v=1796690771&width=20",
+        "alt": "Della Terra"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3548-2_copy.jpg?v=1795114188&width=20",
+        "alt": "Della Terra"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/DSCF3631.jpg?v=1795114199&width=20",
+        "alt": "Della Terra"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/DSC_1076.jpg?v=1795058400&width=20",
+        "name": "\"Mountain to Sea\" Organic Cotton Graphic T-Shirt",
+        "href": "https://dellaterra.shop/products/camiseta-bordada-surf-check"
+      },
+      {
+        "url": "https://dellaterra.shop/cdn/shop/files/Bird_Watcher_Tee_White_Front.png?v=1795057895&width=20",
+        "name": "\"Mountain to Sea\" Organic Cotton Graphic T-Shirt",
+        "href": "https://dellaterra.shop/products/camiseta-bordada-bird-watcher"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 16,
@@ -660,7 +1244,52 @@
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
     "heroImage": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_abr2022_93_edit.jpg?v=1759533302&width=1600",
-    "imageSource": "https://diluvioraincoats.com/"
+    "imageSource": "https://diluvioraincoats.com/",
+    "curatedHeroImage": "https://diluvioraincoats.com/cdn/shop/files/Diluvio_sep25_413_banner.jpg?v=1759524092&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/files/Diluvio_sep25_205_banner.jpg?v=1759524092&width=3840",
+        "alt": "Diluvio Raincoats"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_ene25_181_web_c2a657fe-da85-4a54-ab84-ae33aab9748c.webp?v=1766173253&width=3840",
+        "alt": "PRECOLOMBINA"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_abr2022_93_edit.jpg?v=1759533302&width=3840",
+        "alt": "VIAJE POR COLOMBIA"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_abr2022_817_DELANTERO.jpg?v=1759533122&width=3840",
+        "alt": "ANALÍA"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_jun24_178_edit.jpg?v=1759533294&width=3840",
+        "alt": "MATIZ"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/collections/Diluvio_ene25_72_web.jpg?v=1739313546&width=3840",
+        "alt": "TROPICAL"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/files/Diluvio_nov23_25_28_web.jpg?v=1765319671&width=3840",
+        "name": "ECOCUERO MALTA NEGRA",
+        "href": "https://diluvioraincoats.com/products/ecocuero-malta-negra?variant=51375934701700"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/files/Diluvio_nov23_25_95_web.jpg?v=1765319642&width=3840",
+        "name": "ECOCUERO PORTO NEGRA",
+        "href": "https://diluvioraincoats.com/products/ecocuero-porto-negra?variant=51375914975364"
+      },
+      {
+        "url": "https://diluvioraincoats.com/cdn/shop/files/DELANTERO4.jpg?v=1761597057&width=3840",
+        "name": "ECOCUERO PORTO CAFÉ",
+        "href": "https://diluvioraincoats.com/products/ecocuero-porto-cafe?variant=51228789899396"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 17,
@@ -701,7 +1330,68 @@
       ],
       "note": "Concepto basado en la narrativa pública de diseño y expresión de Divina Castidad."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://divinacastidadofficial.com/cdn/shop/files/Banner-navidad.png?v=1796827087&width=3200",
+    "curatedGallery": [
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/Auto_vintage_regalos_y_bolso_de_gamuza.png?v=1796829901&width=1024",
+        "alt": "Divina Castidad"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_6125_1.jpg?v=1796827444&width=1365",
+        "alt": "Divina Castidad"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_6099.jpg?v=1796827680&width=1365",
+        "alt": "Divina Castidad"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/B22BE30D-94C0-4429-887B-1A20A94E839F.png?v=1783543608&width=1023",
+        "alt": "Divina Castidad"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/7255A6E3-A758-4695-8490-32DBF6917F46.png?v=1793579161&width=1254",
+        "alt": "HOBO FRINGE BAG MIDI - taupe"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/595CBD59-9A8C-42B6-B811-E0ADC503DBD2.png?v=1793833147&width=1254",
+        "alt": "HOBO FRINGE BAG MIDI - taupe"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/7255A6E3-A758-4695-8490-32DBF6917F46.png?v=1793579161&width=1254",
+        "name": "HOBO FRINGE BAG MIDI - taupe",
+        "href": "https://divinacastidadofficial.com/products/hobo-fringe-bag-midi-taupe"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/E969C3DF-4074-4E76-B524-79DDD11F9D74.png?v=1794192442&width=1024",
+        "name": "MOUNSTRO MULE - miel x blanco",
+        "href": "https://divinacastidadofficial.com/products/mounstro-mule-miel-x-blanco"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_9378.jpg?v=1788229093&width=4000",
+        "name": "MOUNSTRO bag - Taupe x naranja Neón",
+        "href": "https://divinacastidadofficial.com/products/mounstro-bag-taupe"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_1008.jpg?v=1785182664&width=4000",
+        "name": "CHUNKIE MARY JANE ciruela nocturna",
+        "href": "https://divinacastidadofficial.com/products/chunkie-mary-jane-ciruela-nocturna"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_0892.jpg?v=1785182595&width=4000",
+        "name": "MAXY GYOSA BAG - Black",
+        "href": "https://divinacastidadofficial.com/products/gyosa-bag-blackcap"
+      },
+      {
+        "url": "https://divinacastidadofficial.com/cdn/shop/files/IMG_1029.jpg?v=1785182625&width=4000",
+        "name": "AMEBA BOOTS - Verde Botella x Taupe + Celeste Fresco",
+        "href": "https://divinacastidadofficial.com/products/ameba-boots-verde-botella-x-taupe-celeste-fresco-capsula-1"
+      }
+    ],
+    "imageSource": "https://divinacastidadofficial.com/es",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 18,
@@ -744,7 +1434,36 @@
       ],
       "note": "La marca está atravesando una transición pública de Entresueños a Tacit · Everyday Style; valida nombre, handles y colección antes de entregar el concepto."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.entresuenos.com.co/cdn/shop/files/BANNER_HOME_PC_38.png?v=1796141508&width=2400",
+    "curatedGallery": [
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/03_TACIT_STYLE_GUIDELINES.pdf_1.png?v=1796429181&width=2400",
+        "alt": "El look, resuelto."
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/6125.jpg?v=1794324610&width=800",
+        "alt": "Pantalones y jeans"
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/6133-6132_8.jpg?v=1793997994&width=800",
+        "alt": "Blusas y bodys"
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/1441_12.jpg?v=1793908755&width=800",
+        "alt": "Vestidos de baño"
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/5484-459-368_12.jpg?v=1793375829&width=800",
+        "alt": "Pijamas"
+      },
+      {
+        "url": "https://www.entresuenos.com.co/cdn/shop/files/preview_images/6319967a0ed042cf8620e46e4fd5e674.thumbnail.0000000000_1600x.jpg?v=1796245201",
+        "alt": "Entresueños"
+      }
+    ],
+    "curatedProducts": [],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 19,
@@ -781,7 +1500,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 20,
@@ -818,7 +1540,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.vivianagrondona.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 21,
@@ -855,7 +1582,68 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://inthebodies.com/cdn/shop/files/Banner_inthe_bodies10.webp?v=1787351491&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/Fotos_Sec2-01.jpg?v=1785357312&width=3840",
+        "alt": "In the Bodies"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/Fotos_Sec2-02.jpg?v=1785357490&width=3840",
+        "alt": "In the Bodies"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/Bodie.webp?v=1785359752&width=3840",
+        "alt": "In the Bodies"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/IMG_4294.jpg?v=1785202527&width=3840",
+        "alt": "ALMA"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/IMG_4293.jpg?v=1785202527&width=3840",
+        "alt": "ALMA"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/IMG_4264.jpg?v=1785369220&width=3840",
+        "alt": "AURORA"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/IMG_4294.jpg?v=1785202527&width=3840",
+        "name": "ALMA",
+        "href": "https://inthebodies.com/products/alma"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/IMG_4264.jpg?v=1785369220&width=3840",
+        "name": "AURORA",
+        "href": "https://inthebodies.com/products/aurora"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/Cosmosuvasdest_Isa_1.jpg?v=1785197865&width=3840",
+        "name": "COSMOS",
+        "href": "https://inthebodies.com/products/cosmos"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/cretaitb.png?v=1788999094&width=3840",
+        "name": "Creta",
+        "href": "https://inthebodies.com/products/creta"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/Gemini_Generated_Image_qx0rpyqx0rpyqx0r.jpg?v=1789351368&width=3840",
+        "name": "CRYSTAL",
+        "href": "https://inthebodies.com/products/crystal"
+      },
+      {
+        "url": "https://inthebodies.com/cdn/shop/files/nata_bodys2980_1.jpg?v=1785201861&width=3840",
+        "name": "GALAXY",
+        "href": "https://inthebodies.com/products/galaxy"
+      }
+    ],
+    "imageSource": "https://inthebodies.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 22,
@@ -898,7 +1686,68 @@
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
     "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
-    "socialHub": ""
+    "socialHub": "",
+    "curatedHeroImage": "https://julianasanchez.co/cdn/shop/files/11.20.2024-JS-DICIEMBRE5251-Large.jpg?v=1765054172&width=700",
+    "curatedGallery": [
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/FONDO-TIMER-WEB-BW_jpg.jpg?v=1795699166&width=3000",
+        "alt": "Juliana Sánchez"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/DSC9052.jpg?v=1773976733&width=700",
+        "alt": "Top Beautiful life - Vinotinto [Venta de Garaje]"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/imresizer-1725642222795-1.jpg?v=1773976733&width=700",
+        "alt": "Top Beautiful life - Vinotinto [Venta de Garaje]"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/JulianaSanchez_5826.jpg?v=1765054298&width=700",
+        "alt": "Camiseta Made of love - Marfil [Venta de Garaje]"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/JulianaSanchez_5803.jpg?v=1765054298&width=700",
+        "alt": "Camiseta Made of love - Marfil [Venta de Garaje]"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/11.20.2024-JS-DICIEMBRE5285-Large.jpg?v=1765054172&width=700",
+        "alt": "Camiseta Feel like home - Marfil [Venta de Garaje]"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/DSC9052.jpg?v=1773976733&width=700",
+        "name": "Top Beautiful life - Vinotinto [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/top-beautiful-life-vinotinto"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/JulianaSanchez_5826.jpg?v=1765054298&width=700",
+        "name": "Camiseta Made of love - Marfil [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/camiseta-made-of-love"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/11.20.2024-JS-DICIEMBRE5251-Large.jpg?v=1765054172&width=700",
+        "name": "Camiseta Feel like home - Marfil [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/camiseta-feel-like-home-marfil"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/181JS-2.jpg?v=1765054245&width=700",
+        "name": "Camiseta La vida es ahora - Negro [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/camiseta-la-vida-es-ahora-negro"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/download_f8bc0e17-d5e7-4b8c-872d-e866df4068d6.jpg?v=1778193784&width=700",
+        "name": "Chaleco Love - Caqui [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/chaleco-love-caqui"
+      },
+      {
+        "url": "https://julianasanchez.co/cdn/shop/files/download_7e2a8325-08b5-422a-a88a-72059ed80194.jpg?v=1782171487&width=700",
+        "name": "Chaqueta Never ends - Marfil [Venta de Garaje]",
+        "href": "https://julianasanchez.co/products/chaqueta-never-ends-marfil"
+      }
+    ],
+    "imageSource": "https://julianasanchez.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 23,
@@ -939,7 +1788,68 @@
       ],
       "note": "Concepto inspirado en la narrativa pública de Kitara sobre transformar el estilo y desafiar la moda tradicional."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://kitara.com.co/cdn/shop/files/ESCENCIA_ZUL_1.jpg?v=1791994533&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/Diseno_sin_titulo_2.jpg?v=1791912077&width=3840",
+        "alt": "Kitara"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIAZUL.jpg?v=1791994158&width=3840",
+        "alt": "CHALECO ESCENCIA AZUL"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIA_ZUL_1_af75c07d-0936-415d-b409-f3d7942177bd.jpg?v=1792001667&width=3840",
+        "alt": "CHALECO ESCENCIA AZUL"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIA_ZUL_1_1.jpg?v=1792001667&width=3840",
+        "alt": "CHALECO ESCENCIA AZUL"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIACRUDO_1.jpg?v=1791934209&width=3840",
+        "alt": "CHALECO ESCENCIA CRUDO"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIACRUDO.jpg?v=1791934209&width=3840",
+        "alt": "CHALECO ESCENCIA CRUDO"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIA_ZUL_1.jpg?v=1791994533&width=3840",
+        "name": "CHALECO ESCENCIA AZUL",
+        "href": "https://kitara.com.co/products/escencia-azul"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/ESCENCIACRUDO_1.jpg?v=1791934209&width=3840",
+        "name": "CHALECO ESCENCIA CRUDO",
+        "href": "https://kitara.com.co/products/escencia-crudo"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/Disenosintitulo_1.jpg?v=1791903835&width=3840",
+        "name": "CHALECO ESCENCIA OLIVA",
+        "href": "https://kitara.com.co/products/escencia"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/WEBAGAFFAYAZUL_3.jpg?v=1791930193&width=3840",
+        "name": "CHAQUETA AGAFFAY AZUL",
+        "href": "https://kitara.com.co/products/agaffay-azul"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/WEBAGAFFAY2.jpg?v=1791927946&width=3840",
+        "name": "CHAQUETA AGAFFAY CAFE",
+        "href": "https://kitara.com.co/products/agaffay"
+      },
+      {
+        "url": "https://kitara.com.co/cdn/shop/files/WEBAGAFFAYAZUL_4.jpg?v=1791933865&width=3840",
+        "name": "CHAQUETA AGAFFAY NEGRA",
+        "href": "https://kitara.com.co/products/agaffay-negra"
+      }
+    ],
+    "imageSource": "https://kitara.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 24,
@@ -976,7 +1886,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 25,
@@ -1017,7 +1930,43 @@
       ],
       "note": "Concepto basado en el universo público de La Oculta; no se atribuyen certificaciones ni beneficios que no estén validados."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://laocultalw.com/cdn/shop/files/LAOCULTA3321.jpg?v=1790880393&width=20",
+    "curatedGallery": [
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA2903.jpg?crop=center&height=30&v=1791230666&width=20",
+        "alt": "La Oculta"
+      },
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/MOVIL.jpg?crop=center&height=24&v=1791237746&width=20",
+        "alt": "La Oculta"
+      },
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA3364.jpg?v=1791220993&width=20",
+        "alt": "La Oculta"
+      },
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA3399.jpg?v=1791228953&width=20",
+        "alt": "La Oculta"
+      },
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA2903.jpg?v=1791230666&width=20",
+        "alt": "La Oculta"
+      },
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA2127.jpg?crop=center&height=30&v=1791238360&width=20",
+        "alt": "La Oculta"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://laocultalw.com/cdn/shop/files/LAOCULTA3321.jpg?v=1790880393&width=20",
+        "name": "Cosecha Jumpsuit",
+        "href": "https://laocultalw.com/products/cosecha-jumpsuit-1"
+      }
+    ],
+    "imageSource": "https://laocultalw.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 26,
@@ -1058,7 +2007,37 @@
       ],
       "note": "La tienda pública cuenta con catálogo activo y tallas/productos por categoría; la personalización final debe seguir la guía visual oficial."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.livineasywear.com/cdn/shop/files/BANNER_LANZAMIENTO_efc6506e-9d6e-4a88-b972-8389a29f9958_1500x.png?v=1796406402",
+    "curatedGallery": [
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/RIONEGRO1_533x.png?v=1796221507",
+        "alt": "Baby Tee Rio Negro"
+      },
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/RIONEGRO2_533x.png?v=1796221508",
+        "alt": "Baby Tee Rio Negro"
+      },
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/RIOGUM1_533x.png?v=1796221475",
+        "alt": "Baby Tee Rio Gum"
+      },
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/RIOGUM2_533x.png?v=1796221475",
+        "alt": "Baby Tee Rio Gum"
+      },
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/TULUMCHOCOLATE1_533x.png?v=1796221417",
+        "alt": "Body Tulum Dark Chocolate"
+      },
+      {
+        "url": "https://www.livineasywear.com/cdn/shop/files/TULUMCHOCOLATE2_533x.png?v=1796221417",
+        "alt": "Body Tulum Dark Chocolate"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://co.lvneasy.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 27,
@@ -1066,7 +2045,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
+    "website": "https://magdalena1721.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -1095,7 +2074,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 28,
@@ -1132,7 +2114,58 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-06-01at12.15.12PM.jpg?v=1780334191&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/preview_images/39d2e4b25cf84ef4bbe5de44ebd29314.thumbnail.0000000000.jpg?v=1787540686&width=3840",
+        "alt": "Maho"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/preview_images/39d2e4b25cf84ef4bbe5de44ebd29314.thumbnail.0000000000_small.jpg?v=1787540686",
+        "alt": "Maho"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsApp_Image_2026-08-23_at_9.39.22_PM.jpg?height=4160&v=1787539177",
+        "alt": "Maho"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-06-01at12.15.12PM_1.jpg?v=1780334191&width=3840",
+        "alt": "set vela"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/preview_images/ab1eb98a08474cfab214792fbf362146.thumbnail.0000000000.jpg?v=1780334205&width=3840",
+        "alt": "set vela"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-08-23at8.51.17PM_2_0f8ebccd-30ea-40aa-9379-9a22382714ba.jpg?v=1787538046&width=3840",
+        "alt": "FALDA MAREA"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-06-01at12.15.12PM.jpg?v=1780334191&width=3840",
+        "name": "set vela",
+        "href": "https://mahothebrand.com/products/set-vela?variant=48498712608868"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-08-23at8.51.17PM_2_0f8ebccd-30ea-40aa-9379-9a22382714ba.jpg?v=1787538046&width=3840",
+        "name": "FALDA MAREA",
+        "href": "https://mahothebrand.com/products/falda-marea?variant=49055124848740"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-08-23at8.19.51PM_1.jpg?v=1787534475&width=3840",
+        "name": "FALDA LUNAR",
+        "href": "https://mahothebrand.com/products/falda-lunar?variant=49055039914084"
+      },
+      {
+        "url": "https://mahothebrand.com/cdn/shop/files/WhatsAppImage2026-08-23at5.37.28PM.jpg?v=1787526869&width=3840",
+        "name": "BLUSA NOCTURNA",
+        "href": "https://mahothebrand.com/products/blusa-nocturna?variant=49055023923300"
+      }
+    ],
+    "imageSource": "https://mahothebrand.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 29,
@@ -1169,7 +2202,68 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://www.manosagrada.com/cdn/shop/files/EA31E214-6582-4733-9C6B-542102E23BFC.png?v=1796102099&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/614_SACO_DAKAR_1.png?v=1785085412&width=3840",
+        "alt": "Mano Sagrada"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/PEKIN1.png?v=1785085031&width=3840",
+        "alt": "Mano Sagrada"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/E18D3508-EA2E-43FF-9022-F6AD148D0FA4_adc01c1a-f419-499b-a535-71cb14a51ecd.png?v=1785118378&width=3840",
+        "alt": "Mano Sagrada"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/3EC448CE-8E02-40C3-BF8B-4C36F47CE3A2.jpg?v=1757271031&width=3840",
+        "alt": "Mano Sagrada"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/73630E80-D3B4-4A0F-ACE4-4C4328A6A729_487f6749-1ed3-4fce-9bbf-bb1ffcd95964.png?v=1785086536&width=3840",
+        "alt": "Mano Sagrada"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/4AA9B13C-B982-44F0-89BA-B4520C8A084E.png?v=1789698898&width=3840",
+        "alt": "CAMISETA FIBRAS DEL CORAZON COLORS"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/619C2BA3-A87E-452D-BCC5-A9244F61BB88.png?v=1793240082&width=3840",
+        "name": "BLUSA NUEVA DELHI",
+        "href": "https://www.manosagrada.com/products/blu35?variant=43345570070665"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/IMG-5625.png?v=1793188973&width=3840",
+        "name": "BODY ARTEMISA",
+        "href": "https://www.manosagrada.com/products/bod3?variant=44734734205065"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/98A888A4-BD6E-43A3-A882-1A6F83CA71EA.png?v=1785106779&width=3840",
+        "name": "BODY JUNO",
+        "href": "https://www.manosagrada.com/products/bod2?variant=44734732337289"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/2C49960B-7E07-4927-8851-DFF5E61C369F.png?v=1793357360&width=3840",
+        "name": "BODY MINERVA",
+        "href": "https://www.manosagrada.com/products/bod1?variant=44734670078089"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/1612ADCE-7AB0-414F-9096-F7581B202B3E.png?v=1788462218&width=3840",
+        "name": "BODY PERSEFONE",
+        "href": "https://www.manosagrada.com/products/bod7?variant=46879696289929"
+      },
+      {
+        "url": "https://www.manosagrada.com/cdn/shop/files/rn-image_picker_lib_temp_312f443a-b381-4c07-95ac-87b96829e8d1.jpg?v=1760896846&width=3840",
+        "name": "BODY VENUS",
+        "href": "https://www.manosagrada.com/products/bod5?variant=44734983438473"
+      }
+    ],
+    "imageSource": "https://www.manosagrada.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 30,
@@ -1210,7 +2304,58 @@
       ],
       "note": "Concepto basado en la tienda pública de Marea Magdalena; las afirmaciones de materiales se deben validar con la ficha de cada producto."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://mareamagdalena.com/cdn/shop/files/10-Photoroom.png?v=1792006444&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/preview_images/2613f688749d4c3fab866efda9e6fa4c.thumbnail.0000000000_small.jpg?v=1793393997",
+        "alt": "Marea Magdalena"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/12-Photoroom.png?v=1792006448&width=3840",
+        "alt": "ANNA"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/5_29271ec5-07b0-4085-9ff4-084ab3ab85c3.jpg?v=1785595942&width=3840",
+        "alt": "Carmen"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/6.jpg?v=1785595942&width=3840",
+        "alt": "Carmen"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/IMG_9568.jpg?v=1785595966&width=3840",
+        "alt": "Carmen"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/BurgundyLeatherFringeSkirt-2.png?v=1792007674&width=3840",
+        "alt": "CARMEN BLOOD"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/10-Photoroom.png?v=1792006444&width=3840",
+        "name": "ANNA",
+        "href": "https://mareamagdalena.com/products/anna?variant=67769405800733"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/5_29271ec5-07b0-4085-9ff4-084ab3ab85c3.jpg?v=1785595942&width=3840",
+        "name": "Carmen",
+        "href": "https://mareamagdalena.com/products/carmen?variant=52668169453853"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/BurgundyLeatherFringeSkirt-2.png?v=1792007674&width=3840",
+        "name": "CARMEN BLOOD",
+        "href": "https://mareamagdalena.com/products/carmen-blood?variant=67778642608413"
+      },
+      {
+        "url": "https://mareamagdalena.com/cdn/shop/files/BurgundyLeatherFringeSkirt_615d1f4c-469f-4622-a8fd-e61f1bc4cbe7.png?v=1792002975&width=3840",
+        "name": "CARMEN BLOOD EXTRA",
+        "href": "https://mareamagdalena.com/products/carmen-blood-extra?variant=67769406947613"
+      }
+    ],
+    "imageSource": "https://mareamagdalena.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 31,
@@ -1252,7 +2397,12 @@
       ],
       "note": "La información pública encontrada describe a Marmara Swimwear como una marca colombiana; sitio oficial y vigencia de Instagram quedan por validar."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmarmara.swimwear%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 32,
@@ -1296,7 +2446,58 @@
       ],
       "note": "La tienda incluye múltiples formas, colores y colecciones; las recomendaciones no sustituyen una asesoría de salud visual."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://maroloeyewear.co/cdn/shop/files/DSC09860_f1a8306b-9cf8-4d83-8fb2-33486129ee67.jpg?crop=center&height=5760&v=1792690746&width=4000",
+    "curatedGallery": [
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/DSC00416.jpg?crop=center&height=5760&v=1792699465&width=4000",
+        "alt": "DSC00416.jpg"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/Diseno_sin_titulo_3.jpg?crop=center&height=3375&v=1792700386&width=2250",
+        "alt": "Diseno_sin_titulo_3.jpg"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/DSC09883_a17d9894-6962-4479-bd93-2326a3663a93.jpg?crop=center&height=5055&v=1792622906&width=3370",
+        "alt": "DSC09883_a17d9894-6962-4479-bd93-2326a3663a93.jpg"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/DSC00511.jpg?crop=center&height=5760&v=1792686601&width=4000",
+        "alt": "DSC00511.jpg"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_8873_bc02bb00-7a77-4c90-92da-39d634196800.jpg?crop=center&height=2599&v=1792686790&width=1733",
+        "alt": "IMG_8873_bc02bb00-7a77-4c90-92da-39d634196800.jpg"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_7447.jpg?crop=center&height=2599&v=1792686823&width=1733",
+        "alt": "IMG_7447.jpg"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_3472.jpg?crop=center&height=5760&v=1792600208&width=4000",
+        "name": "ESCOCIA EYEWEAR",
+        "href": "https://maroloeyewear.co/products/escocia-eyewear"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_3617.jpg?crop=center&height=5760&v=1792622380&width=4000",
+        "name": "MADRID EYEWEAR",
+        "href": "https://maroloeyewear.co/products/madrid-eyewear"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_3410.jpg?crop=center&height=267&v=1785897172&width=178",
+        "name": "DUBLIN EYEWEAR",
+        "href": "https://maroloeyewear.co/products/dublin-eyewear"
+      },
+      {
+        "url": "https://maroloeyewear.co/cdn/shop/files/IMG_3643.jpg?crop=center&height=267&v=1792704154&width=178",
+        "name": "LISBOA EYEWEAR",
+        "href": "https://maroloeyewear.co/products/lisboa"
+      }
+    ],
+    "imageSource": "https://maroloeyewear.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 33,
@@ -1304,7 +2505,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
+    "website": "https://mascincuentaysiete.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
@@ -1335,7 +2536,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 34,
@@ -1377,7 +2581,37 @@
       ],
       "note": "Concepto inspirado en el lenguaje público de ORBON y sus colecciones de ropa."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://orbonlegacy.com/cdn/shop/files/ORBON_Denim_Favorites_banner_negro_2000x792_d58cd6c2-28a9-4407-b01f-36f51d3bcc6d.jpg?v=1791849272&width=3840",
+    "curatedGallery": [
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/CapturadePantalla2026-12-07ala_s_12.29.26p.m..png?v=1796664576&width=533",
+        "alt": "Skyline jeans"
+      },
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/CapturadePantalla2026-12-07ala_s_12.29.46p.m..png?v=1796664593&width=533",
+        "alt": "Orbon"
+      },
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/IMG_8067.heic?v=1791837596&width=533",
+        "alt": "Black Ribbon Jacket"
+      },
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/IMG_8077.heic?v=1791837626&width=533",
+        "alt": "Orbon"
+      },
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/IMG_82292.heic?v=1791843185&width=533",
+        "alt": "Low Key Gray Jeans"
+      },
+      {
+        "url": "https://orbonlegacy.com/cdn/shop/files/IMG_8237.heic?v=1791843607&width=533",
+        "alt": "Orbon"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://orbonlegacy.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 35,
@@ -1418,7 +2652,37 @@
       ],
       "note": "Concepto basado en las categorías y narrativa pública de Palms Capra; ajustar el catálogo a las colecciones vigentes al entregar."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.palmscapra.com/cdn/shop/files/HorsesLightBlueFullZipKnitespalda.jpg?v=1796312789&width=1984",
+    "curatedGallery": [
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/preview_images/9b85855c53384f44aea4993beab812c1.thumbnail.0000000000.jpg?v=1796406883&width=1600",
+        "alt": "Palms Capra"
+      },
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/Horseslightblue3.jpg?v=1796313504&width=1686",
+        "alt": "Horses Light Blue Full Zip Knit"
+      },
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/Horseslightblue1.jpg?v=1796313503&width=1686",
+        "alt": "Horses Light Blue Full Zip Knit"
+      },
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/WesterViewBlueKnitespalda.jpg?v=1796312041&width=2150",
+        "alt": "Western Life Blue Knit"
+      },
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/westernview5.jpg?v=1796312042&width=1686",
+        "alt": "Western Life Blue Knit"
+      },
+      {
+        "url": "https://www.palmscapra.com/cdn/shop/files/Westernviewazul1.jpg?v=1796312049&width=1686",
+        "alt": "Western Life Blue Knit"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://www.palmscapra.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 36,
@@ -1455,7 +2719,68 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://www.renasce.co/cdn/shop/collections/1_efecf655-ea8d-4eab-a4e5-2028bb62e20c.png?crop=center&height=1537&v=1796240265&width=1281",
+    "curatedGallery": [
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/3Artboard_6_copy_6.png?crop=center&height=1296&v=1720583920&width=1080",
+        "alt": "SUPERIORES"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/3Artboard_6_copy_9.png?crop=center&height=1296&v=1720583942&width=1080",
+        "alt": "INFERIORES"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/3Artboard_6_copy_5.png?crop=center&height=1296&v=1720583883&width=1080",
+        "alt": "VESTIDOS & SETS"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/3Artboard_6_copy.png?crop=center&height=1296&v=1720583961&width=1080",
+        "alt": "ACCESORIOS"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/Tezza-1750.jpg?crop=center&height=1939&v=1718304291&width=1616",
+        "alt": "SUMMER VIBES"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/collections/BC8078A8-D19D-403C-B2AF-BA0F5937CFE7.jpg?crop=center&height=1021&v=1718652168&width=851",
+        "alt": "BEST SELLERS"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Gemini_Generated_Image_hmb29lhmb29lhmb2.jpg?crop=center&height=1164&v=1796228321&width=896",
+        "name": "Gemini_Generated_Image_hmb29lhmb29lhmb2.jpg",
+        "href": "https://www.renasce.co/products/vestido-venus"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Gemini_Generated_Image_94zn8794zn8794zn_6dfc0099-2ba0-40e8-99ef-143a462a125e.jpg?crop=center&height=1164&v=1796229456&width=896",
+        "name": "Gemini_Generated_Image_94zn8794zn8794zn_6dfc0099-2ba0-40e8-99ef-143a462a125e.jpg",
+        "href": "https://www.renasce.co/products/top-salvaje"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Gemini_Generated_Image_vnh9lvnh9lvnh9lv_83d46a19-edf3-422a-95df-383e4c2cd942.jpg?crop=center&height=1164&v=1796229821&width=896",
+        "name": "Gemini_Generated_Image_vnh9lvnh9lvnh9lv_83d46a19-edf3-422a-95df-383e4c2cd942.jpg",
+        "href": "https://www.renasce.co/products/falda-salvaje"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Gemini_Generated_Image_fcqcn4fcqcn4fcqc.jpg?crop=center&height=1164&v=1796231126&width=896",
+        "name": "Gemini_Generated_Image_fcqcn4fcqcn4fcqc.jpg",
+        "href": "https://www.renasce.co/products/top-astral"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Gemini_Generated_Image_rn6fn8rn6fn8rn6f_45069ec4-69c1-413c-9ffc-85877b5ce1cd.jpg?crop=center&height=1164&v=1796232932&width=896",
+        "name": "Gemini_Generated_Image_rn6fn8rn6fn8rn6f_45069ec4-69c1-413c-9ffc-85877b5ce1cd.jpg",
+        "href": "https://www.renasce.co/products/falda-astral"
+      },
+      {
+        "url": "https://www.renasce.co/cdn/shop/files/Renasce_26-9.png?crop=center&height=1665&v=1796341740&width=1281",
+        "name": "Renasce_26-9.png",
+        "href": "https://www.renasce.co/products/set-top-y-falda-astral"
+      }
+    ],
+    "imageSource": "https://www.renasce.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 37,
@@ -1492,7 +2817,11 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://ronnerdesign.com.co/",
+    "imageCurationStatus": "fuente-oficial-sin-imagen-capturada"
   },
   {
     "rank": 38,
@@ -1533,7 +2862,37 @@
       ],
       "note": "Concepto basado en la historia pública de SENDA y la sensibilidad artística de Nelly Rojas."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://senda.com.co/cdn/shop/files/Banner_nueva_coleccion-02_1088017c-8c35-48f3-988b-594c8e4987d9.jpg?v=1796587247&width=2250",
+    "curatedGallery": [
+      {
+        "url": "https://senda.com.co/cdn/shop/files/Foto_cuadrada_pw_jpg.jpg?crop=center&height=1200&v=1774390882&width=1200",
+        "alt": "Senda Nelly Rojas"
+      },
+      {
+        "url": "https://senda.com.co/cdn/shop/files/preview_images/e194131e23164897a5116b415cdf304b.thumbnail.0000000000.jpg?v=1796587984&width=1920",
+        "alt": "Senda Nelly Rojas"
+      },
+      {
+        "url": "https://senda.com.co/cdn/shop/files/preview_images/e194131e23164897a5116b415cdf304b.thumbnail.0000000000_1085x.jpg?v=1796587984",
+        "alt": "Senda Nelly Rojas"
+      },
+      {
+        "url": "https://senda.com.co/cdn/shop/files/preview_images/84dd4eb6e0364d9d813c5b3c2ef7cfa2.thumbnail.0000000000_1085x.jpg?v=1796587987",
+        "alt": "Senda Nelly Rojas"
+      },
+      {
+        "url": "https://senda.com.co/cdn/shop/files/31A.png?crop=center&height=2400&v=1796396561&width=2000",
+        "alt": "Senda Nelly Rojas"
+      },
+      {
+        "url": "https://senda.com.co/cdn/shop/files/27A_2.png?crop=center&height=2400&v=1796396633&width=2000",
+        "alt": "Senda Nelly Rojas"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://senda.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 39,
@@ -1570,7 +2929,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 40,
@@ -1578,7 +2940,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
+    "website": "https://solyneptuno.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
@@ -1609,7 +2971,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 41,
@@ -1653,7 +3018,68 @@
       ],
       "note": "La marca se describe como moda íntima hecha en Colombia con foco en diseño, sensualidad y sostenibilidad; cada producto mantiene sus propias características y garantías."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.thenylonclub.com/cdn/shop/files/5966983E-AE55-42D4-BC60-92230ED422A6.png?v=1748531252&width=1200",
+    "curatedGallery": [
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/IMG_6784.png?v=1787698701&width=2160",
+        "alt": "The Nylon Club"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/IMG_2733.png?v=1733879644&width=1800",
+        "alt": "The Nylon Club"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/IMG_4978.jpg?v=1714575041&width=1800",
+        "alt": "The Nylon Club"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/IMG_9494.png?v=1670679487&width=1800",
+        "alt": "The Nylon Club"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/Ilustracion_sin_titulo_40.jpg?v=1762535290&width=3200",
+        "alt": "The Nylon Club"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/E99BC4D5-6BE7-44C6-8B3E-A95CE9F7E89D.png?v=1773665516&width=1200",
+        "alt": "Rebeca"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/5966983E-AE55-42D4-BC60-92230ED422A6.png?v=1748531252&width=1200",
+        "name": "Rebeca",
+        "href": "https://www.thenylonclub.com/products/rebeca"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/93D00652-ABF2-47DB-A1A4-3BF1AB59B7DD.png?v=1776436119&width=2048",
+        "name": "Abril Tights Para el Frio",
+        "href": "https://www.thenylonclub.com/products/frio"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/IMG-1435.jpg?v=1792640682&width=1706",
+        "name": "What -ifs tights",
+        "href": "https://www.thenylonclub.com/products/tights-verdes"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/TNC51989.jpg?v=1788560506&width=1000",
+        "name": "La vida tights",
+        "href": "https://www.thenylonclub.com/products/tights-la-vida"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/E21908E7-8A7D-476A-A29F-E1FA707E1F08.jpg?v=1771621839&width=1200",
+        "name": "Magdalena",
+        "href": "https://www.thenylonclub.com/products/magdalena"
+      },
+      {
+        "url": "https://www.thenylonclub.com/cdn/shop/files/13850E3D-BBD6-4815-9EB7-0DB781488869.jpg?v=1733933092&width=2657",
+        "name": "Rebeca Moca",
+        "href": "https://www.thenylonclub.com/products/rebeca-mocha"
+      }
+    ],
+    "imageSource": "https://www.thenylonclub.com/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 42,
@@ -1694,7 +3120,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftriskelactive%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 43,
@@ -1735,7 +3166,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Futopicoclothes%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 44,
@@ -1776,7 +3212,68 @@
       ],
       "note": "La tienda organiza swimwear, resortwear, accesorios y líneas infantiles; el concepto ayuda a navegar por el plan de uso."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://verdelimon.com.co/product/image.jpg",
+    "curatedGallery": [
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/8_1275cabd-b4fe-48e0-a4b2-218da190d9ed_550x.jpg?v=1717622747",
+        "alt": "Verdelimón"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/8_1275cabd-b4fe-48e0-a4b2-218da190d9ed_1445x.jpg?v=1717622747",
+        "alt": "Verdelimón"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/sol.navy.stripes.pareo.mini.navy.swans_59de62dc-ddf8-4859-a20f-e05d105cf833_550x.jpg?v=1717622767",
+        "alt": "Verdelimón"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/sol.navy.stripes.pareo.mini.navy.swans_59de62dc-ddf8-4859-a20f-e05d105cf833_1445x.jpg?v=1717622767",
+        "alt": "Verdelimón"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/2_74396562-f029-4ad5-90d0-66077fa14de3_550x.png?v=1794928464",
+        "alt": "Verdelimón"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/2_74396562-f029-4ad5-90d0-66077fa14de3_1445x.png?v=1794928464",
+        "alt": "Verdelimón"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/10_f7322a86-293a-4926-af79-322324050b47_550x.png?v=1793105735",
+        "name": "Pareo Barbie",
+        "href": "https://verdelimon.com.co/products/pareo-barbie"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/2_29046436-5a3b-4b1a-b0e1-a8286f763d91_550x.png?v=1795141340",
+        "name": "Bikini Pink Stripes Barbie",
+        "href": "https://verdelimon.com.co/products/bikini-pink-stripes"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/3_c4767be6-3def-4e17-b435-618bfcc879de_550x.png?v=1795141320",
+        "name": "Enterizo Pink Stripes Barbie",
+        "href": "https://verdelimon.com.co/products/enterizo-pink-stripes-barbie"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/12_589d1d9a-fc46-4d91-89e1-e9795294efed_550x.png?v=1793111790",
+        "name": "Salida B Monogram Barbie",
+        "href": "https://verdelimon.com.co/products/salida-blue-monogram"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/13_66255b94-5a0a-43f3-9f3f-d05e7a5d23e7_550x.png?v=1793200280",
+        "name": "Bikini B Monogram Barbie",
+        "href": "https://verdelimon.com.co/products/bikini-blue-monogram-1"
+      },
+      {
+        "url": "https://verdelimon.com.co/cdn/shop/files/7_9aa89c62-09a1-4fc4-90a6-3d0be78b329f_550x.png?v=1793116397",
+        "name": "Tank Top B Monogram",
+        "href": "https://verdelimon.com.co/products/bikini-blue-monogram"
+      }
+    ],
+    "imageSource": "https://verdelimon.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 45,
@@ -1784,7 +3281,7 @@
     "category": "Moda Mujer",
     "score": 85,
     "instagram": "",
-    "website": "",
+    "website": "https://vibesbytiv.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
@@ -1815,7 +3312,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 46,
@@ -1855,7 +3355,68 @@
       ],
       "note": "La dirección visual se basa en la descripción pública de VORN como marca de knitwear con comodidad y elegancia natural."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://vorndesign.com.co/cdn/shop/files/IMG-5992.png?v=1792161978&width=1024",
+    "curatedGallery": [
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/page0_40db5d1c-5141-4d21-8c9d-8b2d12e6632e.jpg?v=1792175983&width=1080",
+        "alt": "Vorn"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETMONSOON.jpg?v=1785887914&width=1281",
+        "alt": "ATHENA SET MONSOON"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETMONSOON2.jpg?v=1785887914&width=1281",
+        "alt": "ATHENA SET MONSOON"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETGARDEN.jpg?v=1785871516&width=1281",
+        "alt": "ATHENA SET GARDEN"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETGARDEN2.jpg?v=1785871516&width=1281",
+        "alt": "ATHENA SET GARDEN"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/NOASETGRANADE.jpg?v=1785864158&width=1281",
+        "alt": "NOA SET GRANADE"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/IMG-5992.png?v=1792161978&width=1024",
+        "name": "LORIA BLOOM SET",
+        "href": "https://vorndesign.com.co/products/loria-bloom-set"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETMONSOON.jpg?v=1785887914&width=1281",
+        "name": "ATHENA SET MONSOON",
+        "href": "https://vorndesign.com.co/products/athena-set-monsoon"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/ATHENASETGARDEN.jpg?v=1785871516&width=1281",
+        "name": "ATHENA SET GARDEN",
+        "href": "https://vorndesign.com.co/products/athena-set-garden"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/NOASETGRANADE.jpg?v=1785864158&width=1281",
+        "name": "NOA SET GRANADE",
+        "href": "https://vorndesign.com.co/products/noa-set-granade"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/AITANADRESS.jpg?v=1785859264&width=1025",
+        "name": "AITANA DRESS BLOOM",
+        "href": "https://vorndesign.com.co/products/aitana-dress"
+      },
+      {
+        "url": "https://vorndesign.com.co/cdn/shop/files/AITANADRESSMONSOON.jpg?v=1785871249&width=1281",
+        "name": "AITANA DRESS MONSOON",
+        "href": "https://vorndesign.com.co/products/aitana-dress-monsoon"
+      }
+    ],
+    "imageSource": "https://vorndesign.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 47,
@@ -1892,7 +3453,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 48,
@@ -1929,7 +3493,21 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://dcdn-us.mitiendanube.com/stores/005/544/376/themes/morelia/2-slide-1763577247795-914246560-fbbf157650c70f7fce14284f6557cc7a1763577249-480-0.webp?6620996430682983003",
+    "curatedGallery": [
+      {
+        "url": "https://dcdn-us.mitiendanube.com/stores/005/544/376/themes/morelia/2-img-1993868631-1740939163-6648ce05e0e2b5cdebd2a788af4fd9a31740939163-480-0.webp?6620996430682983003",
+        "alt": "Video de Ariché"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+        "alt": "Ariché"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://ariche.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 49,
@@ -1937,7 +3515,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
+    "website": "https://www.byanaplata.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "mencionada-como-participante-en-prensa",
@@ -1968,7 +3546,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 50,
@@ -2005,7 +3586,37 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://www.danielamadrid.co/wp-content/uploads/2026/04/AAA-scaled.jpg",
+    "curatedGallery": [
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2025/10/24-marcados-scaled-1-683x1024.jpg",
+        "alt": "Daniela Madrid"
+      },
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2026/04/ETIQUETA8-scaled.jpg",
+        "alt": "ETIQUETA8"
+      },
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2026/04/ETIQUETA11-scaled.jpg",
+        "alt": "ETIQUETA11"
+      },
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2026/04/ETIQUETA5-scaled.jpg",
+        "alt": "ETIQUETA5"
+      },
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2026/04/ETIQUETA10-scaled.jpg",
+        "alt": "ETIQUETA10"
+      },
+      {
+        "url": "https://www.danielamadrid.co/wp-content/uploads/2026/04/ETIQUETA-4-scaled.jpg",
+        "alt": "ETIQUETA 4"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://www.danielamadrid.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 51,
@@ -2046,7 +3657,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fkarrouseljewelry%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 52,
@@ -2087,7 +3703,68 @@
       ],
       "note": "La marca habla de joyas para celebrar momentos importantes y ofrece personalización; diseños, piedras y tiempos deben confirmarse con su equipo."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://www.kellybellodesign.com/cdn/shop/files/DiamondHeartChainRing.jpg?v=1714056981&width=660",
+    "curatedGallery": [
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/preview_images/e0540438cee24b2aa642e3e9133c1cb4.thumbnail.0000000000_2048x.jpg?v=1777662471",
+        "alt": "Kelly Bello Design"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/Lab-GrownDiamondHeartChainRingWG.jpg?v=1763743977&width=660",
+        "alt": "Diamond Heart Chain Ring"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/EARCUFFWITHDANGLINGMARQUISE-SHAPEDDIAMOND0.50CTYG.jpg?v=1716045113&width=660",
+        "alt": "Ear Cuff with Dangling Marquise-Shaped Diamond 0.50ct"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/NoaEmeral_EmeraldChanel_DiamondTrio_EarCuffDangling.jpg?v=1769786401&width=660",
+        "alt": "Ear Cuff with Dangling Marquise-Shaped Diamond 0.50ct"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/EARCUFFWITHDANGLINGMARQUISE-SHAPEDDIAMOND0.50CT_RGjpg.jpg?v=1769786219&width=660",
+        "alt": "Ear Cuff with Dangling Marquise-Shaped Diamond 0.50ct"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/EARCUFFWITHDANGLINGMARQUISE-SHAPEDDIAMOND0.50CTWG_3492730c-f305-408b-807b-88e08b519f6e.jpg?v=1769786219&width=660",
+        "alt": "Ear Cuff with Dangling Marquise-Shaped Diamond 0.50ct"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/DiamondHeartChainRing.jpg?v=1714056981&width=660",
+        "name": "Diamond Heart Chain Ring",
+        "href": "https://www.kellybellodesign.com/products/diamond-heart-chain-ring"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/EARCUFFWITHDANGLINGMARQUISE-SHAPEDDIAMOND0.50CTYG.jpg?v=1716045113&width=660",
+        "name": "Ear Cuff with Dangling Marquise-Shaped Diamond 0.50ct",
+        "href": "https://www.kellybellodesign.com/products/ear-cuff-with-dangling-marquise-shaped-diamond-0-50ct"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/FloatingDiamondStationNecklaceYG.jpg?v=1701120288&width=660",
+        "name": "Floating Diamond Station Necklace",
+        "href": "https://www.kellybellodesign.com/products/floating-diamond-station-necklace"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/MiniRoundDiamondBezelRing.jpg?v=1702566852&width=660",
+        "name": "Mini Round Diamond Bezel Ring",
+        "href": "https://www.kellybellodesign.com/products/mini-round-diamond-bezel-ring"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/FloatingDiamondHeartNecklaceYGcopy.jpg?v=1701172907&width=660",
+        "name": "Floating Diamond Heart Necklace",
+        "href": "https://www.kellybellodesign.com/products/floating-diamond-heart-necklace-1"
+      },
+      {
+        "url": "https://www.kellybellodesign.com/cdn/shop/files/MiniDiamondTennisChainRing_YG.jpg?v=1710685447&width=660",
+        "name": "Mini Diamond Tennis Chain Ring",
+        "href": "https://www.kellybellodesign.com/products/mini-diamond-tennis-chain-ring"
+      }
+    ],
+    "imageSource": "https://www.kellybellodesign.com.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 53,
@@ -2095,7 +3772,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
+    "website": "https://www.luisalopez.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -2124,7 +3801,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 54,
@@ -2132,7 +3812,7 @@
     "category": "Joyerías",
     "score": 84,
     "instagram": "",
-    "website": "",
+    "website": "https://www.musae.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -2161,7 +3841,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 55,
@@ -2198,7 +3881,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 56,
@@ -2239,7 +3925,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsodhana_jewerly%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 57,
@@ -2280,7 +3971,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fluciejewelry_%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 58,
@@ -2319,7 +4015,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 59,
@@ -2356,7 +4055,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 60,
@@ -2393,7 +4095,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 61,
@@ -2430,7 +4135,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 62,
@@ -2467,7 +4175,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 63,
@@ -2508,7 +4219,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhandellsoficial%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 64,
@@ -2545,7 +4261,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 65,
@@ -2586,7 +4305,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fredflagswimwear%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 66,
@@ -2628,7 +4352,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Frenesme_hairclips%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 67,
@@ -2665,7 +4394,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 68,
@@ -2707,7 +4439,37 @@
       ],
       "note": "El perfil de Instagram enlaza a sofiadelmar.co; confirmar que esa web sigue activa y corresponde al catálogo de la marca antes de entregar."
     },
-    "landingStatus": "concepto-personalizado-con-investigacion-parcial"
+    "landingStatus": "concepto-personalizado-con-investigacion-parcial",
+    "curatedHeroImage": "https://sofiadelmar.co/cdn/shop/files/520382AA-7D37-435C-80C1-66FE87C58C1E.jpg?v=1791242433&width=533",
+    "curatedGallery": [
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/A98A9343.jpg?v=1789079999&width=3840",
+        "alt": "Sofía del Mar"
+      },
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/6EA42529-01C5-4B97-AB4B-D1D1641ED2EA.jpg?v=1791503633&width=533",
+        "alt": "MAREA"
+      },
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/1674f0f8-b29a-489d-ba03-77294801a2c5.jpg?v=1796769625&width=533",
+        "alt": "VINEA"
+      },
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/94754BC7-8A0F-4594-82C6-A3195B1AAF51.png?v=1796769743&width=533",
+        "alt": "VINEA"
+      },
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/6DE52A8E-4446-4DDD-AEFC-E9705441256F.jpg?v=1791401553&width=533",
+        "alt": "VELA"
+      },
+      {
+        "url": "https://sofiadelmar.co/cdn/shop/files/9B19A6D2-F99A-4348-A7B5-334A5C062763_2.jpg?v=1791401923&width=533",
+        "alt": "VELA"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://sofiadelmar.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 69,
@@ -2748,7 +4510,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Flovetreeleather%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 70,
@@ -2790,7 +4557,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmiclottdesign%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 71,
@@ -2827,7 +4599,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 72,
@@ -2864,7 +4639,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 73,
@@ -2901,7 +4679,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 74,
@@ -2938,7 +4719,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 75,
@@ -2983,7 +4767,37 @@
       "note": "Concepto basado en la información publicada por PLÜG-E. Verificar tono visual y orientación del producto con la marca antes de presentar."
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
-    "tiktok": ""
+    "tiktok": "",
+    "curatedHeroImage": "https://www.pluge.co/cdn/shop/files/DSC08277.jpg?v=1754720738&width=2624",
+    "curatedGallery": [
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/preview_images/b1353d83747444bebca696a9e664f571.thumbnail.0000000000.jpg?v=1736976202&width=1920",
+        "alt": "Cargar video:"
+      },
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/preview_images/b1353d83747444bebca696a9e664f571.thumbnail.0000000000_800x.jpg?v=1736976202",
+        "alt": "PLÜG-E"
+      },
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/image_6a449e5f-2c25-4f1d-92a4-673a026be575.png?v=1791779843&width=900",
+        "alt": "DELTA+ (-33dB) [SNR]"
+      },
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/7_a6cd0f7b-a02b-4e13-aa85-86828835dc59.png?v=1792180231&width=900",
+        "alt": "Bass Experience (-18dB) [SNR]"
+      },
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/image_fc9c260a-b6f0-4be4-bc44-f6475c979898.png?v=1791779842&width=900",
+        "alt": "Le Petit Prince (-18dB) [SNR]"
+      },
+      {
+        "url": "https://www.pluge.co/cdn/shop/files/image_27dfe266-5790-47a4-8283-c6eeac98a62b.png?v=1791779842&width=900",
+        "alt": "Sigma (-26dB) [SNR]"
+      }
+    ],
+    "curatedProducts": [],
+    "imageSource": "https://www.pluge.co/",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 76,
@@ -3024,7 +4838,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fsakros.co%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 77,
@@ -3061,7 +4880,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 78,
@@ -3102,7 +4924,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Falu_baby.co%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 79,
@@ -3143,7 +4970,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Felanimalario%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 80,
@@ -3184,7 +5016,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgooms_co%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 81,
@@ -3225,7 +5062,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fmungospet%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 82,
@@ -3267,7 +5109,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftrupetkitchen%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 83,
@@ -3304,7 +5151,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 84,
@@ -3312,7 +5162,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://artesaniasdeboyaca.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3341,7 +5191,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 85,
@@ -3349,7 +5202,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://www.artree.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3378,7 +5231,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 86,
@@ -3386,7 +5242,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://besosalma.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3415,7 +5271,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 87,
@@ -3456,7 +5315,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fbogota_chirriada%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 88,
@@ -3464,7 +5328,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://www.decoraices.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3493,7 +5357,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 89,
@@ -3534,7 +5401,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgoat_design%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 90,
@@ -3542,7 +5414,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://www.havenandhush.com.co/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3571,7 +5443,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 91,
@@ -3579,7 +5454,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://lepetitperfumes.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3608,7 +5483,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 92,
@@ -3653,7 +5531,67 @@
     },
     "landingStatus": "concepto-personalizado-con-investigacion-parcial",
     "heroImage": "https://www.makeitburn.co/cdn/shop/collections/Portada1_1_fb9bfb21-d036-4509-9921-21ac17fc9d26.jpg?v=1793163811&width=1200",
-    "imageSource": "https://www.makeitburn.co/"
+    "imageSource": "https://www.makeitburn.co/",
+    "curatedHeroImage": "https://www.makeitburn.co/cdn/shop/collections/Portada1_1_fb9bfb21-d036-4509-9921-21ac17fc9d26.jpg?v=1793163811&width=1200",
+    "curatedGallery": [
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/collections/DOG_SET_BF_1_26d8284b-d06a-41a8-a6ce-e97062dadbd7.jpg?v=1793163608&width=1200",
+        "alt": "Sets"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/Vela_de_chile_rojo_en_la_mesa.png?v=1796878458&width=3840",
+        "alt": "Make It Burn"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/mini-chile-acetato.png?v=1796661462&width=3840",
+        "alt": "Mini Chile en su caja de acetato"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/mini-chile-2.jpg?v=1796661462&width=3840",
+        "alt": "Mini Chile visto de lado"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/Velitadechilesobreplatillovintage.png?v=1796792238&width=3840",
+        "alt": "Chilesito"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/mini-chile-1.jpg?v=1796661462&width=3840",
+        "alt": "Mini Chile, vela escultórica con base"
+      }
+    ],
+    "curatedProducts": [
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/mini-chile-acetato.png?v=1796661462&width=3840",
+        "name": "Mini Chile en su caja de acetato",
+        "href": "https://www.makeitburn.co/products/chilesito"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/chile-mediano-acetato.png?v=1796661462&width=3840",
+        "name": "Chile en su caja de acetato",
+        "href": "https://www.makeitburn.co/products/chile-vela"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/Chilerojobrillantecontalloverde.png?v=1796991569&width=3840",
+        "name": "Chilesote",
+        "href": "https://www.makeitburn.co/products/chilesote"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/Redsculpturalcandlewitholive-greenwickstem.png?v=1796906770&width=3840",
+        "name": "Chile con Todo: chile rojo con verde sobre plato naranja",
+        "href": "https://www.makeitburn.co/products/chile-con-todo"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/minimono-silla-roja.jpg?v=1796901378&width=3840",
+        "name": "Mini Mono, vela en forma de silla Rimax roja",
+        "href": "https://www.makeitburn.co/products/mini-mono"
+      },
+      {
+        "url": "https://www.makeitburn.co/cdn/shop/files/DINO_CUMLE_VERDE.jpg?v=1792604215&width=3840",
+        "name": "Vela Dino Cumple en verde en su empaque \"Créeme, no estás viejo\"",
+        "href": "https://www.makeitburn.co/products/dino-cumple"
+      }
+    ],
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 93,
@@ -3690,7 +5628,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 94,
@@ -3731,7 +5672,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fnuebephotobooth%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 95,
@@ -3739,7 +5685,7 @@
     "category": "Hogar",
     "score": 74,
     "instagram": "",
-    "website": "",
+    "website": "https://modapoetica.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3768,7 +5714,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 96,
@@ -3809,7 +5758,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yR/r/92ZsVHNkyvf.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftabiclean%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 97,
@@ -3850,7 +5804,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fvisanto.atelier%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 98,
@@ -3887,7 +5846,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 99,
@@ -3928,7 +5890,12 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedHeroImage": "https://static.cdninstagram.com/rsrc.php/yJ/r/53X3pk-t2Gn.webp",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageSource": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fhiggsfoods%2F&is_from_rle",
+    "imageCurationStatus": "seleccionada-fuente-oficial"
   },
   {
     "rank": 100,
@@ -3936,7 +5903,7 @@
     "category": "Gastronomía",
     "score": 56,
     "instagram": "",
-    "website": "",
+    "website": "https://picosaflame.com/",
     "confidence": "preliminar",
     "researchStatus": "pendiente",
     "attendanceStatus": "pendiente",
@@ -3965,7 +5932,10 @@
       ],
       "note": "Concepto RiBuzz de prospección, no aprobado por la marca. Paleta, productos, enlaces y afirmaciones de marca requieren validación directa."
     },
-    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad"
+    "landingStatus": "concepto-listo-pendiente-validacion-de-identidad",
+    "curatedGallery": [],
+    "curatedProducts": [],
+    "imageCurationStatus": "pendiente-fuente-oficial"
   },
   {
     "rank": 101,
@@ -4031,6 +6001,7 @@
         "href": "https://www.lamachamex.com/",
         "price": "$27.900"
       }
-    ]
+    ],
+    "imageCurationStatus": "curada-productos-oficiales"
   }
 ]
