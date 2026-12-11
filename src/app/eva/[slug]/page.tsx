@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { useParams } from "next/navigation";
 import rawProspects from "@/data/eva-prospects.json";
 
@@ -15,6 +15,13 @@ type Prospect = {
   instagram?: string; website?: string; tiktok?: string; socialHub?: string; heroImage?: string; imageSource?: string;
   confidence: string; researchStatus?: string; attendanceStatus?: string;
   evidence?: string[]; landing?: LandingProfile;
+};
+type BrandAssets = {
+  heroImage?: string;
+  logoImage?: string;
+  title?: string;
+  description?: string;
+  sourceUrl?: string;
 };
 const prospects = rawProspects as unknown as Prospect[];
 
@@ -44,6 +51,22 @@ export default function EvaBrandPage() {
   const [sent, setSent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [assets, setAssets] = useState<BrandAssets | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    setAssets(null);
+    fetch(`/api/eva-brand-assets?slug=${encodeURIComponent(params.slug)}`)
+      .then((response) => response.ok ? response.json() : null)
+      .then((result: BrandAssets | null) => {
+        if (active && result) setAssets(result);
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, [params.slug]);
+
   if (!brand) return <main className="min-h-screen bg-[#171717] p-10 text-white">Esta página no está disponible.</main>;
 
   const brandName = brand.name;
@@ -56,6 +79,9 @@ export default function EvaBrandPage() {
     brand.socialHub ? { label:"Canales", href:brand.socialHub } : null,
   ].filter((item): item is {label:string;href:string} => Boolean(item));
   const isDark = ["chromatic","olfactive"].includes(profile.layout);
+  const heroImage = brand.heroImage || assets?.heroImage;
+  const logoImage = assets?.logoImage;
+  const imageSource = brand.imageSource || assets?.sourceUrl;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -85,6 +111,7 @@ export default function EvaBrandPage() {
           <p className="text-xs uppercase tracking-[.22em]" style={{color:profile.accent}}>{profile.eyebrow}</p>
           <h1 className={`mt-5 max-w-3xl text-5xl leading-[.98] sm:text-7xl ${profile.layout === "chromatic" ? "font-black tracking-[-.06em]" : "tracking-[-.04em]"}`}>{profile.headline}</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed opacity-75">{profile.body}</p>
+          {assets?.description && <p className="mt-4 max-w-xl text-sm leading-relaxed opacity-60"><span className="font-semibold">Desde su canal oficial: </span>{assets.description}</p>}
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#experiencia" style={{background:profile.accent,color:isDark?"#181515":"#fff"}} className="rounded-full px-6 py-3 text-sm font-semibold shadow-lg">{profile.cta} <span aria-hidden>↗</span></a>
             {brand.website && <a href={brand.website} target="_blank" rel="noreferrer" className={external}>Visitar tienda oficial <span aria-hidden>↗</span></a>}
@@ -93,10 +120,11 @@ export default function EvaBrandPage() {
           <p className="mt-8 max-w-lg text-xs leading-relaxed opacity-55">Concepto independiente creado por RiBuzz. No es un sitio oficial ni implica afiliación o aprobación de {brand.name}.</p>
         </div>
         <div className={`relative min-h-[360px] overflow-hidden rounded-[2rem] p-6 shadow-2xl sm:p-9 ${profile.layout === "olfactive" ? "border border-white/10" : "border border-black/5"}`} style={{background:profile.surface}}>
-          {brand.heroImage && <img src={brand.heroImage} alt={`Imagen de referencia de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer" />}
-          {brand.heroImage && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />}
+          {heroImage && <img src={heroImage} alt={`Imagen de referencia de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="lazy" referrerPolicy="no-referrer" />}
+          {heroImage && <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />}
           <div aria-hidden className="absolute right-[-40px] top-[-40px] h-48 w-48 rounded-full opacity-20" style={{background:profile.accent}}/>
           <div className="relative flex h-full min-h-[310px] flex-col justify-between" style={brand.heroImage ? {color:"#fff"} : undefined}>
+            {logoImage && <div className="relative z-10 mb-5 inline-flex max-h-14 max-w-44 items-center rounded-xl bg-white/90 p-2"><img src={logoImage} alt={`Logo de ${brand.name}`} className="max-h-10 max-w-40 object-contain" loading="lazy" referrerPolicy="no-referrer" /></div>}
             <div className="flex items-center justify-between text-[10px] uppercase tracking-[.2em] opacity-50"><span>{profile.layout === "olfactive" ? "Scent notes" : "Brand edit"}</span><span>0{brand.rank}</span></div>
             <div className="py-10">
               <span className="text-xs uppercase tracking-[.18em] opacity-55">{brand.category}</span>
@@ -105,7 +133,7 @@ export default function EvaBrandPage() {
             </div>
             <div className="flex items-end justify-between gap-4 text-xs opacity-65"><span>Descubrimiento<br/>personalizado</span><span className="text-3xl" style={{color:profile.accent}}>✳</span></div>
           </div>
-        {brand.imageSource && <a href={brand.imageSource} target="_blank" rel="noreferrer" className="absolute bottom-3 right-5 text-[9px] text-white/70">Imagen: fuente oficial ↗</a>}</div>
+        {imageSource && <a href={imageSource} target="_blank" rel="noreferrer" className="absolute bottom-3 right-5 text-[9px] text-white/70">Imagen: fuente oficial ↗</a>}</div>
       </section>
 
       <section id="experiencia" className="grid gap-6 border-y border-current/15 py-12 md:grid-cols-[.75fr_1.25fr] md:py-16">
