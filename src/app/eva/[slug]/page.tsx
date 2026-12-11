@@ -102,7 +102,8 @@ export default function EvaBrandPage() {
     ...(assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
     ...(assets?.galleryImages ?? []),
   ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
-  const heroImage = brand.heroImage || assets?.heroImage;
+  const liveHero = assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? assets.heroImage : undefined;
+  const heroImage = brand.heroImage || liveHero;
   const logoImage = assets?.logoImage;
   const featuredProducts: { url: string; name: string; href: string; price?: string }[] = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
   const nntRoutes = [
