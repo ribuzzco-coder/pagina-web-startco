@@ -55,6 +55,25 @@ export default function LandingsPage() {
 
             <LandingCarousel />
 
+            <section className="mx-auto mt-10 max-w-4xl rounded-[24px] border border-[#6939E2]/25 bg-[#6939E2]/[.08] p-6 text-left sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#b9a7ff]">
+                Proyecto especial · Feria EVA · Diciembre 2026
+              </p>
+              <div className="mt-3 flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
+                <div>
+                  <h2 className="text-2xl font-semibold text-[#E4DFF7] sm:text-3xl">
+                    100 marcas, 100 experiencias para explorar
+                  </h2>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#98A0B3]">
+                    Reunimos las propuestas digitales creadas para las marcas priorizadas de Feria EVA.
+                  </p>
+                </div>
+                <Button href="/eva" size="lg" variant="secondary">
+                  Explorar las marcas
+                </Button>
+              </div>
+            </section>
+
             <p className="mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-[#7f8798]">
               Ejemplos previos
             </p>
