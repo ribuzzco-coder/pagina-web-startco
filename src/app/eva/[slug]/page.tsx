@@ -15,6 +15,7 @@ type Prospect = {
   rank: number; name: string; category: string; score: number;
   instagram?: string; website?: string; tiktok?: string; socialHub?: string;
   heroImage?: string; imageSource?: string; confidence: string;
+  curatedProducts?: { url: string; name: string; href: string; price?: string }[];
   researchStatus?: string; attendanceStatus?: string; evidence?: string[];
   landing?: LandingProfile;
 };
@@ -97,15 +98,20 @@ export default function EvaBrandPage() {
     brand.tiktok ? { label:"TikTok", href:brand.tiktok } : null,
     brand.socialHub ? { label:"Canales", href:brand.socialHub } : null,
   ].filter((item): item is {label:string;href:string} => Boolean(item));
-  const officialImages = [
-    ...(brand.heroImage ? [{url:brand.heroImage,alt:`Imagen de ${brand.name}`}] : []),
-    ...(assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
-    ...(assets?.galleryImages ?? []),
-  ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
+  const curatedImages = brand.name === "LaMachaMex" ? (brand.curatedProducts ?? []).map((product) => ({url:product.url,alt:product.name})) : [];
+  const officialImages = brand.name === "LaMachaMex"
+    ? [...(brand.heroImage ? [{url:brand.heroImage,alt:`Campaña de ${brand.name}`}] : []), ...curatedImages]
+    : [
+        ...(brand.heroImage ? [{url:brand.heroImage,alt:`Imagen de ${brand.name}`}] : []),
+        ...(assets?.heroImage && assets.heroImage !== brand.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? [{url:assets.heroImage,alt:`Imagen destacada de ${brand.name}`}] : []),
+        ...(assets?.galleryImages ?? []),
+      ].filter((item,index,array) => array.findIndex((other) => other.url === item.url) === index);
   const liveHero = assets?.heroImage && assets.heroImage !== assets.logoImage && !/logo|wordmark/i.test(assets.heroImage) ? assets.heroImage : undefined;
   const heroImage = brand.heroImage || liveHero;
   const logoImage = assets?.logoImage;
-  const featuredProducts: { url: string; name: string; href: string; price?: string }[] = assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
+  const featuredProducts: { url: string; name: string; href: string; price?: string }[] = brand.name === "LaMachaMex" && brand.curatedProducts?.length
+    ? brand.curatedProducts
+    : assets?.products?.length ? assets.products.slice(0,6) : officialImages.slice(0,6).map((image,index)=>({url:image.url,name:image.alt || `${brand.name} · ${String(index+1).padStart(2,"0")}`,href:channels[0]?.href || image.url}));
   const nntRoutes = [
     "https://www.nntlab.com.co/collections/colombia",
     "https://www.nntlab.com.co/products/santal",
@@ -162,7 +168,7 @@ export default function EvaBrandPage() {
               {logoImage ? <img src={logoImage} alt={brand.name} className={`h-auto w-16 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="text-xs font-bold uppercase tracking-[.18em]">{brand.name}</span>}
             </div>
             <div className="relative col-span-2 min-h-[23rem] overflow-hidden" style={{background:profile.surface}}>
-              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" loading="eager" referrerPolicy="no-referrer"/> :
+              {heroImage ? <img src={heroImage} alt={`Campaña de ${brand.name}`} className="absolute inset-0 h-full w-full object-cover" style={{objectPosition:brand.name === "LaMachaMex"?"68% center":"center"}} loading="eager" referrerPolicy="no-referrer"/> :
                 <div className="absolute inset-0 flex items-center justify-center" style={{background:`radial-gradient(circle at 70% 28%, ${profile.accent}88, transparent 35%), linear-gradient(145deg, ${profile.background}, ${profile.surface})`}}>
                   {logoImage ? <img src={logoImage} alt={brand.name} className={`w-3/5 object-contain ${isDarkColor(profile.background)?"brightness-0 invert":"brightness-0"}`} referrerPolicy="no-referrer"/> : <span className="px-8 text-center text-5xl font-semibold tracking-tight">{brand.name}</span>}
                 </div>}
@@ -209,8 +215,8 @@ export default function EvaBrandPage() {
         </div>
         <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6">
           {featuredProducts.map((product,index)=><a key={product.href} href={product.href} target="_blank" rel="noreferrer" className="group block">
-            <div className="relative aspect-[3/4] overflow-hidden" style={{background:profile.background}}>
-              <img src={product.url} alt={product.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" loading="lazy" referrerPolicy="no-referrer"/>
+            <div className={brand.name === "LaMachaMex" ? "relative aspect-square overflow-hidden p-2" : "relative aspect-[3/4] overflow-hidden"} style={{background:brand.name === "LaMachaMex"?"#fff4bd":profile.background}}>
+              <img src={product.url} alt={product.name} className={brand.name === "LaMachaMex" ? "h-full w-full object-contain transition duration-500 group-hover:scale-[1.02]" : "h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"} loading="lazy" referrerPolicy="no-referrer"/>
             </div>
             <p className="mt-3 text-[.68rem] font-bold uppercase leading-4 tracking-[.08em]">{product.name}</p>{product.price&&<p className="mt-1 text-xs opacity-65">{product.price}</p>}
           </a>)}
