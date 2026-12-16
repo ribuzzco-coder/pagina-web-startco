@@ -105,21 +105,27 @@ export async function POST(request: Request) {
       redemptionUrl: shopifyCode ? nunaDiscountUrl(shopifyCode) : undefined,
     } : null;
 
-    const biondaAssignment = parsed.data.brand === "biondaymora"
-      ? createHmac("sha256", env.SENSITIVE_FIELD_ENCRYPTION_KEY)
-          .update(`bionda-gift-v2:${parsed.data.phone.replace(/\D/g, "")}`).digest("hex")
-      : null;
     const biondaPrizes = [
       { id: "scarf", label: "Pañoleta de regalo", validationCode: "BYM-PANOLETA-2027" },
-      { id: "accessory", label: "Accesorio de regalo", validationCode: "BYM-ACCESORIO-2027" },
-      { id: "voucher-50000", label: "Bono de $50.000 para tu siguiente compra", validationCode: "BYM-BONO50-2027" },
+      { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" },
+      { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
     ] as const;
-    // A stable draw per phone: one winning bucket out of five (20%).
-    // A separate slice chooses the prize without changing the win rate.
-    const biondaPrize = biondaAssignment && parseInt(biondaAssignment.slice(0, 8), 16) % 5 === 0
-      ? biondaPrizes[parseInt(biondaAssignment.slice(8, 16), 16) % biondaPrizes.length]
-      : null;
-    const awardedPrize = biondaAssignment ? biondaPrize : prize;
+    // Every participant wins. Rejection sampling gives each prize the same
+    // probability, and HMAC keeps the result stable for each normalized phone.
+    const biondaPhone = parsed.data.phone.replace(/\D/g, "").replace(/^3(?=\d{9}$)/, "573");
+    let biondaPrize: (typeof biondaPrizes)[number] | null = null;
+    if (parsed.data.brand === "biondaymora") {
+      const range = 0x100000000;
+      const limit = range - range % biondaPrizes.length;
+      let attempt = 0;
+      let draw: number;
+      do {
+        draw = createHmac("sha256", env.SENSITIVE_FIELD_ENCRYPTION_KEY)
+          .update(`bionda-gift-v3:${biondaPhone}:${attempt++}`).digest().readUInt32BE(0);
+      } while (draw >= limit);
+      biondaPrize = biondaPrizes[draw % biondaPrizes.length];
+    }
+    const awardedPrize = parsed.data.brand === "biondaymora" ? biondaPrize : prize;
 
     const payload = {
       submittedAt: new Date().toISOString(),
@@ -127,7 +133,7 @@ export async function POST(request: Request) {
       brandLabel: BRAND_LABELS[parsed.data.brand],
       name: parsed.data.name,
       email: parsed.data.email ?? "",
-      phone: parsed.data.phone,
+      phone: parsed.data.brand === "biondaymora" ? `+${biondaPhone}` : parsed.data.phone,
       birthday: parsed.data.birthday ?? "",
       productInterest: parsed.data.productInterest ?? "",
       shoeSize: parsed.data.brand === "biondaymora" ? parsed.data.shoeSize ?? "" : "",
@@ -136,8 +142,8 @@ export async function POST(request: Request) {
       whatsappConsent: parsed.data.brand === "biondaymora" ? parsed.data.whatsappConsent === true : false,
       whatsappConsentAt: parsed.data.brand === "biondaymora" && parsed.data.whatsappConsent ? new Date().toISOString() : "",
       consentAt: new Date().toISOString(),
-      consentVersion: parsed.data.brand === "biondaymora" ? "feria-bym-2026-12-v2" : "",
-      prize: awardedPrize?.label ?? (parsed.data.brand === "biondaymora" ? "Sin premio" : ""),
+      consentVersion: parsed.data.brand === "biondaymora" ? "feria-bym-2026-12-v3" : "",
+      prize: awardedPrize?.label ?? "",
       validationCode: awardedPrize?.validationCode ?? "",
       shopifyCode: awardedPrize && "shopifyCode" in awardedPrize ? awardedPrize.shopifyCode ?? "" : "",
       sourcePath: parsed.data.sourcePath ?? "",
@@ -185,6 +191,10 @@ export async function POST(request: Request) {
     const confirmedPrize = confirmation?.duplicate && parsed.data.brand === "biondaymora"
       ? priorPrize ? { ...priorPrize, validationCode: confirmation.validationCode || priorPrize.validationCode } : null
       : awardedPrize;
+
+    if (parsed.data.brand === "biondaymora" && !confirmedPrize) {
+      return apiError(502, "PRIZE_CONFIRMATION_FAILED", "No pudimos confirmar tu premio. Intenta de nuevo.");
+    }
 
     return apiOk({ saved: true, prize: confirmedPrize }, { status: 202 });
   } catch (error) {
