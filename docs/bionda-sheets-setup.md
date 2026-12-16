@@ -21,7 +21,7 @@ La URL está configurada localmente. El 7 de diciembre de 2026 el receptor respo
 
 ## Raspa y gana de feria (diciembre 2026)
 
-La landing ahora asigna uno de tres premios confirmados por el cliente: pañoleta, accesorio o bono de $50.000 para la siguiente compra. La asignación se hace en el servidor de forma estable por celular (versión 2). Los códigos BYM-... sirven para validación manual; todavía no son cupones Shopify. Definir vigencia, mínimo de compra, exclusiones, acumulación y existencias antes de anunciar las condiciones de redención.
+La landing asigna un premio a cada participante: pañoleta de regalo, 10% de descuento en la compra o 20% de descuento en la compra. Cada uno tiene una probabilidad de 1/3 y no hay resultados perdedores. La asignación se hace en el servidor de forma estable por celular normalizado (versión 3, consentimiento `feria-bym-2026-12-v3`). Se abre una nueva ronda para que quienes participaron en la versión anterior también puedan participar; los registros anteriores se conservan. Los códigos BYM-... sirven para validación manual por WhatsApp; no son cupones Shopify. Definir mínimo de compra, exclusiones, acumulación y existencias antes de anunciar condiciones adicionales de redención.
 
 La autorización promocional por WhatsApp es opcional, independiente del consentimiento para participar y aparece desmarcada. El receptor de Apps Script debe actualizarse y volver a implementarse para guardar seis columnas nuevas después de `submittedAt`:
 
@@ -36,7 +36,7 @@ La autorización promocional por WhatsApp es opcional, independiente del consent
 
 Antes de lanzar la feria, actualiza `docs/bionda-gift-leads.gs` en Apps Script, publica una nueva versión de la aplicación web y verifica un registro con WhatsApp autorizado y otro sin autorización. **No se debe activar una campaña de WhatsApp con la hoja anterior porque allí no queda el permiso.**
 
-Para el flash sale, filtra únicamente `Autorización WhatsApp = Sí`. El correo, el producto de interés y la relación con la marca permiten segmentar. La fecha de nacimiento es opcional para reducir fricción de registro. El script continúa deduplicando por código; celulares distintos pueden generar más de un premio para la misma persona, por lo que el equipo debe validar los códigos al redimir.
+Para el flash sale, filtra únicamente `Autorización WhatsApp = Sí`. El correo, el producto de interés y la relación con la marca permiten segmentar. La fecha de nacimiento es opcional para reducir fricción de registro. El script deduplica por celular y versión del consentimiento; celulares distintos pueden generar más de un premio para la misma persona, por lo que el equipo debe verificar el registro al redimir.
 
 El botón de redención abre el WhatsApp de la marca (+57 315 382 7248) con premio, código y fecha límite prellenados. La persona debe enviar el mensaje. La vigencia comunicada es desde la participación hasta el 31 de enero de 2027.
 
