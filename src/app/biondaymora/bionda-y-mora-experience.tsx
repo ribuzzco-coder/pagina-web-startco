@@ -16,16 +16,17 @@ type LeadForm = {
 };
 type Prize = { id: string; label: string; validationCode: string; shopifyCode?: string; redemptionUrl?: string };
 const EMPTY_FORM: LeadForm = { name: "", email: "", phone: "", birthday: "", shoeSize: "", purchaseStatus: "interested", productInterest: "", consent: false, whatsappConsent: false };
-const SYMBOLS: Record<string, string> = { scarf: "PAÑOLETA", "discount-10": "10%", "discount-20": "20%" };
+const SYMBOLS: Record<string, string> = { bracelet: "MANILLA", scarf: "PAÑOLETA", "discount-10": "10%", "discount-20": "20%" };
 const PRIZES = [
   { id: "scarf", name: "Pañoleta", detail: "Un detalle para llevar contigo" },
-  { id: "discount-10", name: "10% OFF", detail: "De descuento en tu compra" },
+  { id: "bracelet", name: "Manilla", detail: "Un accesorio de regalo" },
   { id: "discount-20", name: "20% OFF", detail: "De descuento en tu compra" },
 ] as const;
 
 function PrizeIcon({ kind, className = "" }: { kind: string; className?: string }) {
   return <svg className={className} viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    {kind === "scarf" ? <><path d="M13 8c4 3 18 3 22 0l-5 15 4 17-10-6-10 6 4-17-5-15Z"/><path d="M18 23c4 3 8 3 12 0M19 13l5 4 5-4"/></>
+    {kind === "bracelet" ? <><circle cx="24" cy="24" r="14"/><circle cx="24" cy="10" r="3"/><circle cx="38" cy="24" r="3"/><circle cx="24" cy="38" r="3"/><circle cx="10" cy="24" r="3"/></>
+      : kind === "scarf" ? <><path d="M13 8c4 3 18 3 22 0l-5 15 4 17-10-6-10 6 4-17-5-15Z"/><path d="M18 23c4 3 8 3 12 0M19 13l5 4 5-4"/></>
       : <><path d="M8 13h32v8c-3 0-5 2-5 3s2 3 5 3v8H8v-8c3 0 5-2 5-3s-2-3-5-3v-8Z"/><path d="M24 13v22" strokeDasharray="2 3"/><path d="M17 19v10M31 19v10"/></>}
   </svg>;
 }
@@ -162,7 +163,7 @@ export function BiondaYMoraExperience() {
     {step === "form" ? <section className={styles.formStage}>
       <div className={styles.photoPanel}><Image src="/images/biondaymora/site/hero-2026-mobile.jpg" alt="Botas y accesorios Bionda y Mora" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.photo} /><div className={styles.photoShade} /><div className={styles.photoCopy}><p className={styles.eyebrowLight}>Experiencia de feria</p><h1>Raspa y descubre <span>tu suerte.</span></h1><p>Regístrate, revela tres casillas y descubre tu par ganador. ¡Todas las personas tienen premio!</p><a href="#bionda-form" className={styles.heroAction}>Quiero participar ↓</a></div></div>
       <div className={styles.formPanel} id="bionda-form"><div className={styles.formCard}><span className={styles.formNumber}>01</span><p className={styles.eyebrow}>Tu entrada al juego</p><h2>Queremos conocerte</h2><p className={styles.formIntro}>Una participación por celular. Descubre tu premio en menos de un minuto.</p>
-        <div className={styles.prizeShowcase}><div className={styles.prizeShowcaseHeading}><span>Premios en juego</span><span aria-hidden="true">✳</span></div><div className={styles.prizeCards}>{PRIZES.map(item => <div className={styles.prizeCard} key={item.id}><PrizeIcon kind={item.id} className={styles.prizeIcon} /><strong>{item.name}</strong><small>{item.detail}</small></div>)}</div><p>¡Todos ganan! Cada premio tiene la misma probabilidad (1 de 3). Redime hasta el 31 de enero de 2027.</p></div>
+        <div className={styles.prizeShowcase}><div className={styles.prizeShowcaseHeading}><span>Premios en juego</span><span aria-hidden="true">✳</span></div><div className={styles.prizeCards}>{PRIZES.map(item => <div className={styles.prizeCard} key={item.id}><PrizeIcon kind={item.id} className={styles.prizeIcon} /><strong>{item.name}</strong><small>{item.detail}</small></div>)}</div><p>¡Todos ganan! Cada premio tiene la misma probabilidad (1 de 3). Redime tu regalo con una compra hasta el 31 de enero de 2027.</p></div>
         <form className={styles.form} onSubmit={submit} noValidate>
           <label className={styles.field}><span>Nombre</span><input autoComplete="name" value={form.name} onChange={e => update("name", e.target.value)} placeholder="¿Cómo te llamas?" aria-invalid={!!errors.name} />{errors.name && <small>{errors.name}</small>}</label>
           <label className={styles.field}><span>WhatsApp / celular</span><input type="tel" inputMode="tel" autoComplete="tel" value={form.phone} onChange={e => update("phone", e.target.value)} placeholder="+57 300 000 0000" aria-invalid={!!errors.phone} />{errors.phone && <small>{errors.phone}</small>}</label>
@@ -185,9 +186,9 @@ export function BiondaYMoraExperience() {
         {complete && prize && <div className={styles.resultCard} ref={resultRef} aria-live="polite">
           <p className={styles.resultKicker}>Tu par ganador</p>
           <PrizeIcon kind={prize.id} className={styles.resultIcon} /><h2>{prize.label}</h2>
-          <p>Redime tu premio hasta el 31 de enero de 2027. Escríbenos por WhatsApp; verificaremos tu premio con el celular que registraste.</p>
+          <p>Redime tu premio únicamente con una compra hasta el 31 de enero de 2027. Escríbenos por WhatsApp para verificarlo con el celular que registraste.</p>
           <strong>{prize.validationCode}</strong>
-          <a className={styles.redemptionAction} href={`https://wa.me/573153827248?text=${encodeURIComponent(`Hola, soy ${form.name.trim() || firstName}. Gané ${prize.label} en el raspa y gana de Bionda y Mora. El código del premio es ${prize.validationCode}. Quiero redimirlo antes del 31 de enero de 2027.`)}`} target="_blank" rel="noopener noreferrer">Enviar mensaje para redimir →</a>
+          <a className={styles.redemptionAction} href={`https://wa.me/573153827248?text=${encodeURIComponent(`Hola, soy ${form.name.trim() || firstName}. Gané ${prize.label} en el raspa y gana de Bionda y Mora. El código del premio es ${prize.validationCode}. Quiero redimirlo con mi compra hasta el 31 de enero de 2027.`)}`} target="_blank" rel="noopener noreferrer">Enviar mensaje para redimir →</a>
         </div>}
       </div>
     </section>}

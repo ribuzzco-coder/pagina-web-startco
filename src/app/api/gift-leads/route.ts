@@ -107,7 +107,7 @@ export async function POST(request: Request) {
 
     const biondaPrizes = [
       { id: "scarf", label: "Pañoleta de regalo", validationCode: "BYM-PANOLETA-2027" },
-      { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" },
+      { id: "bracelet", label: "Manilla de regalo", validationCode: "BYM-MANILLA-2027" },
       { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
     ] as const;
     // Every participant wins. Rejection sampling gives each prize the same
@@ -185,8 +185,10 @@ export async function POST(request: Request) {
       );
     }
 
+    // Honor the discount already recorded for participants who played before the prize update.
+    const previousBiondaPrize = { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" };
     const priorPrize = parsed.data.brand === "biondaymora" && confirmation?.duplicate
-      ? biondaPrizes.find((item) => item.label === confirmation.prize)
+      ? [...biondaPrizes, previousBiondaPrize].find((item) => item.label === confirmation.prize)
       : null;
     const confirmedPrize = confirmation?.duplicate && parsed.data.brand === "biondaymora"
       ? priorPrize ? { ...priorPrize, validationCode: confirmation.validationCode || priorPrize.validationCode } : null
