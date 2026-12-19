@@ -18,8 +18,8 @@ type Prize = { id: string; label: string; validationCode: string; shopifyCode?: 
 const EMPTY_FORM: LeadForm = { name: "", email: "", phone: "", birthday: "", shoeSize: "", purchaseStatus: "interested", productInterest: "", consent: false, whatsappConsent: false };
 const SYMBOLS: Record<string, string> = { bracelet: "MANILLA", scarf: "PAÑOLETA", "discount-10": "10%", "discount-20": "20%", "discount-25": "25%" };
 const PRIZES = [
-  { id: "scarf", name: "Pañoleta gratis", detail: "1 de cada 5 oportunidades" },
-  { id: "discount-25", name: "25% de descuento", detail: "4 de cada 5 oportunidades" },
+  { id: "scarf", name: "Pañoleta gratis" },
+  { id: "discount-25", name: "25% de descuento" },
 ] as const;
 
 function PrizeIcon({ kind, className = "" }: { kind: string; className?: string }) {
@@ -131,7 +131,7 @@ export function BiondaYMoraExperience() {
       const response = await fetch("/api/gift-leads", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...form, phone: normalizePhone(form.phone), birthday: form.birthday || undefined, brand: "biondaymora", sourcePath }) });
       const payload = await response.json();
       const assigned = payload.data?.prize as Prize | null | undefined;
-      if (!response.ok || !payload.ok || payload.data?.saved !== true || !assigned || !assigned.id || !Object.hasOwn(SYMBOLS, assigned.id) || !assigned.validationCode) throw new Error("No pudimos guardar tus datos. Intenta de nuevo.");
+      if (!response.ok || !payload.ok || payload.data?.saved !== true || !assigned || !assigned.id || !Object.hasOwn(SYMBOLS, assigned.id) || !assigned.validationCode) throw new Error("No pudimos guardar tus datos. Vuelve a enviar el formulario.");
       setPrize(assigned); setRevealed([]); setStep("game");
       try { localStorage.setItem("bionda-gift-v3", JSON.stringify({ name: form.name.trim().split(/\s+/)[0], prize: assigned, revealed: false })); } catch { /* Optional. */ }
     } catch (error) { setSubmitError(error instanceof Error ? error.message : "No pudimos completar el registro."); }
@@ -160,9 +160,9 @@ export function BiondaYMoraExperience() {
     <div className={styles.announcement}>Diseñado y hecho en Colombia <span>Un detalle para acompañarte</span></div>
     <header className={styles.header}><a href="/biondaymora" className={styles.brand}><Image src="/images/biondaymora/site/wordmark.png" alt="Bionda y Mora" width={220} height={52} priority className={styles.logo} /></a><a href="/biondaymora" className={styles.headerNote}>Volver a Bionda y Mora</a></header>
     {step === "form" ? <section className={styles.formStage}>
-      <div className={styles.photoPanel}><Image src="/images/biondaymora/site/hero-2026-mobile.jpg" alt="Botas y accesorios Bionda y Mora" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.photo} /><div className={styles.photoShade} /><div className={styles.photoCopy}><p className={styles.eyebrowLight}>Experiencia de feria</p><h1>Raspa y descubre <span>tu suerte.</span></h1><p>Regístrate, revela tres casillas y descubre tu par ganador. ¡Todas las personas tienen premio!</p><a href="#bionda-form" className={styles.heroAction}>Quiero participar ↓</a></div></div>
+      <div className={styles.photoPanel}><Image src="/images/biondaymora/site/hero-2026-mobile.jpg" alt="Botas y accesorios Bionda y Mora" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.photo} /><div className={styles.photoShade} /><div className={styles.photoCopy}><p className={styles.eyebrowLight}>Experiencia de feria</p><h1>Raspa y descubre <span>tu suerte.</span></h1><p>Regístrate y raspa las tres casillas para ver tu resultado.</p><a href="#bionda-form" className={styles.heroAction}>Quiero participar ↓</a></div></div>
       <div className={styles.formPanel} id="bionda-form"><div className={styles.formCard}><span className={styles.formNumber}>01</span><p className={styles.eyebrow}>Tu entrada al juego</p><h2>Queremos conocerte</h2><p className={styles.formIntro}>Una participación por celular. Descubre tu premio en menos de un minuto.</p>
-        <div className={styles.prizeShowcase}><div className={styles.prizeShowcaseHeading}><span>Premios en juego</span><span aria-hidden="true">✳</span></div><div className={styles.prizeCards}>{PRIZES.map(item => <div className={styles.prizeCard} key={item.id}><PrizeIcon kind={item.id} className={styles.prizeIcon} /><strong>{item.name}</strong><small>{item.detail}</small></div>)}</div><p>¡Todas las personas ganan! Redime tu regalo con una compra hasta el 31 de enero de 2027.</p></div>
+        <div className={styles.prizeShowcase}><div className={styles.prizeShowcaseHeading}><span>Premios en juego</span><span aria-hidden="true">✳</span></div><div className={styles.prizeCards}>{PRIZES.map(item => <div className={styles.prizeCard} key={item.id}><PrizeIcon kind={item.id} className={styles.prizeIcon} /><strong>{item.name}</strong></div>)}</div><p>Redime tu premio con una compra hasta el 31 de enero de 2027.</p></div>
         <form className={styles.form} onSubmit={submit} noValidate>
           <label className={styles.field}><span>Nombre</span><input autoComplete="name" value={form.name} onChange={e => update("name", e.target.value)} placeholder="¿Cómo te llamas?" aria-invalid={!!errors.name} />{errors.name && <small>{errors.name}</small>}</label>
           <label className={styles.field}><span>WhatsApp / celular</span><input type="tel" inputMode="tel" autoComplete="tel" value={form.phone} onChange={e => update("phone", e.target.value)} placeholder="+57 300 000 0000" aria-invalid={!!errors.phone} />{errors.phone && <small>{errors.phone}</small>}</label>
@@ -180,7 +180,7 @@ export function BiondaYMoraExperience() {
         </form><p className={styles.privacy}>Solo usaremos WhatsApp para promociones si marcas la autorización anterior.</p>
       </div></div>
     </section> : <section className={styles.scratchStage}>
-      <div className={styles.scratchIntro}><p className={styles.eyebrow}>Tu momento de suerte</p><h1>Hola, {firstName}. <span>Descubre tu suerte.</span></h1><p>Desliza el dedo sobre cada casilla. Encuentra los dos símbolos iguales y descubre tu premio. ¡Siempre hay un par ganador!</p><div className={styles.scratchLegend}><span>01. Raspa tres casillas</span><span>02. Busca un par</span><span>03. Descubre el resultado</span></div></div>
+      <div className={styles.scratchIntro}><p className={styles.eyebrow}>Tu momento de suerte</p><h1>Hola, {firstName}. <span>Descubre tu suerte.</span></h1><p>Raspa las tres casillas para revelar los símbolos y ver tu resultado.</p><div className={styles.scratchLegend}><span>01. Raspa tres casillas</span><span>02. Busca un par</span><span>03. Descubre el resultado</span></div></div>
       <div className={styles.scratchArea}><div className={styles.scratchBoard}><p>BIONDA &amp; MORA <span>RASPA Y GANA</span></p><div className={styles.scratchProgress} role="progressbar" aria-label="Casillas reveladas" aria-valuenow={revealed.length} aria-valuemin={0} aria-valuemax={3}><span style={{ width: `${revealed.length / 3 * 100}%` }} /></div><div className={styles.scratchGrid}>{symbols.map((symbol, index) => <ScratchTile key={index} symbol={symbol} index={index} revealed={revealed.includes(index)} onReveal={() => reveal(index)} />)}</div><small>{complete ? "¡Encontraste el par!" : `${revealed.length} de 3 casillas reveladas · Desliza o toca «Revelar casilla»`}</small></div>
         {complete && prize && <div className={styles.resultCard} ref={resultRef} aria-live="polite">
           <p className={styles.resultKicker}>Tu par ganador</p>
