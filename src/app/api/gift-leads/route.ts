@@ -107,23 +107,22 @@ export async function POST(request: Request) {
 
     const biondaPrizes = [
       { id: "scarf", label: "Pañoleta de regalo", validationCode: "BYM-PANOLETA-2027" },
-      { id: "bracelet", label: "Manilla de regalo", validationCode: "BYM-MANILLA-2027" },
-      { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
+      { id: "discount-25", label: "25% de descuento en tu compra", validationCode: "BYM-DESCUENTO25-2027" },
     ] as const;
-    // Every participant wins. Rejection sampling gives each prize the same
-    // probability, and HMAC keeps the result stable for each normalized phone.
+    // One of five equally likely outcomes awards a scarf. The other four award the discount.
     const biondaPhone = parsed.data.phone.replace(/\D/g, "").replace(/^3(?=\d{9}$)/, "573");
     let biondaPrize: (typeof biondaPrizes)[number] | null = null;
     if (parsed.data.brand === "biondaymora") {
       const range = 0x100000000;
-      const limit = range - range % biondaPrizes.length;
+      const outcomes = 5;
+      const limit = range - range % outcomes;
       let attempt = 0;
       let draw: number;
       do {
         draw = createHmac("sha256", env.SENSITIVE_FIELD_ENCRYPTION_KEY)
           .update(`bionda-gift-v3:${biondaPhone}:${attempt++}`).digest().readUInt32BE(0);
       } while (draw >= limit);
-      biondaPrize = biondaPrizes[draw % biondaPrizes.length];
+      biondaPrize = biondaPrizes[draw % outcomes === 0 ? 0 : 1];
     }
     const awardedPrize = parsed.data.brand === "biondaymora" ? biondaPrize : prize;
 
@@ -185,10 +184,14 @@ export async function POST(request: Request) {
       );
     }
 
-    // Honor the discount already recorded for participants who played before the prize update.
-    const previousBiondaPrize = { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" };
+    // Keep already recorded prizes redeemable after the prize lineup changes.
+    const previousBiondaPrizes = [
+      { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" },
+      { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
+      { id: "bracelet", label: "Manilla de regalo", validationCode: "BYM-MANILLA-2027" },
+    ];
     const priorPrize = parsed.data.brand === "biondaymora" && confirmation?.duplicate
-      ? [...biondaPrizes, previousBiondaPrize].find((item) => item.label === confirmation.prize)
+      ? [...biondaPrizes, ...previousBiondaPrizes].find((item) => item.label === confirmation.prize)
       : null;
     const confirmedPrize = confirmation?.duplicate && parsed.data.brand === "biondaymora"
       ? priorPrize ? { ...priorPrize, validationCode: confirmation.validationCode || priorPrize.validationCode } : null
