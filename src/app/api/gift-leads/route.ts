@@ -107,7 +107,7 @@ export async function POST(request: Request) {
 
     const biondaPrizes = [
       { id: "scarf", label: "Pañoleta de regalo", validationCode: "BYM-PANOLETA-2027" },
-      { id: "discount-25", label: "25% de descuento en tu compra", validationCode: "BYM-DESCUENTO25-2027" },
+      { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
     ] as const;
     // One of five equally likely outcomes awards a scarf. The other four award the discount.
     const biondaPhone = parsed.data.phone.replace(/\D/g, "").replace(/^3(?=\d{9}$)/, "573");
@@ -187,7 +187,7 @@ export async function POST(request: Request) {
     // Keep already recorded prizes redeemable after the prize lineup changes.
     const previousBiondaPrizes = [
       { id: "discount-10", label: "10% de descuento en tu compra", validationCode: "BYM-DESCUENTO10-2027" },
-      { id: "discount-20", label: "20% de descuento en tu compra", validationCode: "BYM-DESCUENTO20-2027" },
+      { id: "discount-25", label: "25% de descuento en tu compra", validationCode: "BYM-DESCUENTO25-2027" },
       { id: "bracelet", label: "Manilla de regalo", validationCode: "BYM-MANILLA-2027" },
     ];
     const priorPrize = parsed.data.brand === "biondaymora" && confirmation?.duplicate

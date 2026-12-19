@@ -19,7 +19,7 @@ const EMPTY_FORM: LeadForm = { name: "", email: "", phone: "", birthday: "", sho
 const SYMBOLS: Record<string, string> = { bracelet: "MANILLA", scarf: "PAÑOLETA", "discount-10": "10%", "discount-20": "20%", "discount-25": "25%" };
 const PRIZES = [
   { id: "scarf", name: "Pañoleta gratis" },
-  { id: "discount-25", name: "25% de descuento" },
+  { id: "discount-20", name: "20% de descuento" },
 ] as const;
 
 function PrizeIcon({ kind, className = "" }: { kind: string; className?: string }) {
